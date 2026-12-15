@@ -1,0 +1,10 @@
+[2026-12-15 16:48:35 UTC] [INFO    ] [STEP 040B] LOGGER INITIALIZED: step_040b_widened_w_scan (Step 040B)
+[2026-12-15 16:48:35 UTC] [DEBUG   ] [STEP 040B] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_040b_widened_w_scan.log
+[2026-12-15 16:48:35 UTC] [DEBUG   ] [STEP 040B] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
+[2026-12-15 16:48:35 UTC] [INFO    ] [STEP 040B] ================================================================================
+[2026-12-15 16:48:35 UTC] [INFO    ] [STEP 040B] STEP 040B: WIDENED COSMOGRAPHIC WEIGHT SCAN
+[2026-12-15 16:48:35 UTC] [INFO    ] [STEP 040B] ================================================================================
+[2026-12-15 16:48:36 UTC] [INFO    ] [STEP 040B] ✓ Saved widened scan to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step040b_widened_w_scan.json
+[2026-12-15 16:48:36 UTC] [INFO    ] [STEP 040B]   Interior optimum: w = -2.35, r = 0.960810
+[2026-12-15 16:48:36 UTC] [INFO    ] [STEP 040B]   Grid-rescanning permutation p = 0.007200
+[2026-12-15 16:48:36 UTC] [INFO    ] [STEP 040B] ✓ STEP 040B COMPLETE

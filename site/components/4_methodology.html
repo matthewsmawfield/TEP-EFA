@@ -20,7 +20,7 @@
     </ul>
 </div>
 
-  <p>Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley &amp; Budnik 2007; Müller et al. 2008, 2010) and Juno (Aksenov &amp; Tuchin 2020). All values were measured by NASA/JPL using Deep Space Network Doppler tracking with the Orbit Determination Program. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040a / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.</p>
+  <p>Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley &amp; Budnik 2007; Müller et al. 2008, 2010) and Juno (Aksenov &amp; Tuchin 2020). All values were measured by NASA/JPL using Deep Space Network Doppler tracking with the Orbit Determination Program. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040 / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.</p>
 
   <h2>3.2 TEP Temporal Topology Model</h2>
 
@@ -95,7 +95,7 @@
     \end{equation}
   </div>
 
-  <p>The pipeline's field-amplitude normalization is the canonical amplitude-sector excursion of Paper 0 v0.16. The pipeline carries the excursion complement $\phi(r)$ — zero at the pinned interior floor, rising to the ambient reference $\phi_{\rm space}$ — so that the physical excursion $\psi(r) = \phi_{\rm space} - \phi(r) \geq 0$ is the temporal-well depth sampled by a transported clock: positive inside the well and relaxing to zero at the ambient baseline, matching the corpus convention $\phi &gt; 0$ in wells, $\phi \to 0$ ambient (Paper 0 Rule 4). The normalization is the unscreened linear response of the source computed in the Paper 0 radial-ODE closure (<code>TEP/results/step_01_radial_ode.json</code>, Earth entry):</p>
+  <p>The pipeline's field-amplitude normalization is the canonical amplitude-sector excursion of Paper 0 v0.19. The pipeline carries the excursion complement $\phi(r)$ — zero at the pinned interior floor, rising to the ambient reference $\phi_{\rm space}$ — so that the physical excursion $\psi(r) = \phi_{\rm space} - \phi(r) \geq 0$ is the temporal-well depth sampled by a transported clock: positive inside the well and relaxing to zero at the ambient baseline, matching the corpus convention $\phi &gt; 0$ in wells, $\phi \to 0$ ambient (Paper 0 Rule 4). The normalization is the unscreened linear response of the source computed in the Paper 0 radial-ODE closure (<code>TEP/results/step_01_radial_ode.json</code>, Earth entry):</p>
 
   <div class="equation">
     \begin{equation}

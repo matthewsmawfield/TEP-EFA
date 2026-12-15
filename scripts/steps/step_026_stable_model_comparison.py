@@ -9,10 +9,10 @@ Model Tiers:
 ------------
 1. Null (M_0): 0 parameters, predicts Δv = 0 for all flybys.
 
-2. Anderson Empirical (M_A): 2 parameters. Fitted amplitude on trajectory
-   asymmetry (cos δ_in - cos δ_out) plus offset. This is the empirical
-   latitude/asymmetry formula from Anderson et al. (2008) simplified to
-   asymmetry-only because perigee latitude data are not catalogued.
+2. Anderson-shaped empirical comparator (M_A): 1 fitted amplitude on
+   v_infinity * (cos delta_in - cos delta_out), with zero additive offset.
+   The published fixed coefficient is also reported as a zero-parameter
+   benchmark; fitting its amplitude is explicitly a separate comparison.
 
 3. TEP Restricted (M_T^res): 1 parameter. Universal coupling β is the sole
    fitted parameter. All other TEP quantities are pre-specified:
@@ -96,7 +96,7 @@ from scripts.utils.flyby_ensemble import (
     flyby_snr,
     strict_sign_gate_from_config,
 )
-from scripts.utils.physics import CHARACTERISTIC_SUPPRESSION
+from scripts.utils.physics import CHARACTERISTIC_SUPPRESSION, GM_EARTH
 from scripts.utils.step_logger import StepLogger
 
 
@@ -137,6 +137,17 @@ class StableModelComparison:
             if name:
                 out[str(name)] = fb
         return out
+
+    def asymptotic_speed(self, name):
+        """Hyperbolic energy from the archived Step 038 geocentric state."""
+        path = PROJECT_ROOT / 'results' / 'step038_3d_state_vectors.json'
+        state = json.loads(path.read_text())[name]
+        speed2 = sum(float(state[k]) ** 2 for k in ('vx_km_s', 'vy_km_s', 'vz_km_s'))
+        radius = np.linalg.norm([state[k] for k in ('rx_km', 'ry_km', 'rz_km')])
+        vinf2 = speed2 - 2 * (GM_EARTH / 1e9) / radius
+        if not np.isfinite(vinf2) or vinf2 <= 0:
+            raise ValueError(f'Invalid hyperbolic energy for {name}: {vinf2}')
+        return float(np.sqrt(vinf2))
 
     def load_data(self):
         """
@@ -199,6 +210,8 @@ class StableModelComparison:
                 'dv_grad_base': tep_pred.get('dv_grad_mm_s', 0.0),
                 'dv_disf_base': tep_pred.get('dv_disf_mm_s', 0.0),
                 'cos_asymmetry': geometry.get('cos_dec_asymmetry', 0.0),
+                'vinf_km_s': self.asymptotic_speed(name),
+                'vinf_source': 'step038 geocentric energy: sqrt(v^2 - 2GM/r)',
                 'snr': snr,
                 'archival_anomaly_reference': cat.get('anomaly_reference'),
             })
@@ -255,6 +268,8 @@ class StableModelComparison:
                 'dv_grad_base': tep_pred.get('dv_grad_mm_s', 0.0),
                 'dv_disf_base': tep_pred.get('dv_disf_mm_s', 0.0),
                 'cos_asymmetry': geometry.get('cos_dec_asymmetry', 0.0),
+                'vinf_km_s': self.asymptotic_speed(name),
+                'vinf_source': 'step038 geocentric energy: sqrt(v^2 - 2GM/r)',
                 'snr': snr,
             })
 
@@ -274,35 +289,25 @@ class StableModelComparison:
             raise ValueError(f"sigma_sys vector must have length {n}, got {arr.shape}")
         return arr
 
-    def log_likelihood_anderson(self, flybys, A, B, sigma_sys=0.0):
-        """
-        Anderson empirical model: Δv = A * cos_asymmetry + B.
-        
-        This captures the core empirical finding of Anderson et al. (2008)
-        that the anomaly correlates with trajectory asymmetry. Perigee
-        latitude is not included because it is not catalogued.
-        """
+    def log_likelihood_anderson(self, flybys, A, B=0.0, sigma_sys=0.0):
+        """Fitted Anderson-shaped law in mm/s; A multiplies v_inf in km/s."""
+        if B != 0:
+            raise ValueError('The Anderson-shaped law has no additive offset')
         sigma_extra = self._sigma_sys_vec(sigma_sys, len(flybys))
-        log_like = 0.0
-        for i, fb in enumerate(flybys):
-            dv_pred = A * fb['cos_asymmetry'] + B
-            sigma_total = np.sqrt(fb['dv_unc']**2 + sigma_extra[i]**2)
-            residual = fb['dv_obs'] - dv_pred
-            log_like += self._gauss_loglike(residual, sigma_total)
-        return log_like
+        return sum(self._gauss_loglike(
+            fb['dv_obs'] - A * fb['vinf_km_s'] * fb['cos_asymmetry'],
+            np.hypot(fb['dv_unc'], sigma_extra[i])) for i, fb in enumerate(flybys))
 
     def fit_anderson(self, flybys, sigma_sys=0.0):
-        """Least-squares fit of Anderson empirical model to data."""
+        """One fitted amplitude; return fixed B=0 for existing output compatibility."""
         sigma_extra = self._sigma_sys_vec(sigma_sys, len(flybys))
-        X = np.array([[fb['cos_asymmetry'], 1.0] for fb in flybys])
+        x = np.array([fb['vinf_km_s'] * fb['cos_asymmetry'] for fb in flybys])
         y = np.array([fb['dv_obs'] for fb in flybys])
-        # Weighted least squares with measurement uncertainty
-        w = np.array([1.0 / (fb['dv_unc']**2 + sigma_extra[i]**2) for i, fb in enumerate(flybys)])
-        W = np.diag(w)
-        beta_hat = np.linalg.lstsq(X.T @ W @ X, X.T @ W @ y, rcond=None)[0]
-        A_fit, B_fit = beta_hat[0], beta_hat[1]
-        log_like = self.log_likelihood_anderson(flybys, A_fit, B_fit, sigma_sys)
-        return A_fit, B_fit, log_like
+        w = 1 / (np.array([fb['dv_unc'] for fb in flybys]) ** 2 + sigma_extra ** 2)
+        if np.sum(w * x*x) <= 0:
+            raise ValueError('Anderson design has no leverage')
+        amplitude = float(np.sum(w*x*y) / np.sum(w*x*x))
+        return amplitude, 0.0, self.log_likelihood_anderson(flybys, amplitude, sigma_sys=sigma_sys)
 
     def log_likelihood_tep_restricted(self, flybys, beta, sigma_sys=0.0):
         """
@@ -519,7 +524,7 @@ class StableModelComparison:
         aic_null, aicc_null, bic_null = self.compute_aic_bic(log_like_null, 0, n_data)
 
         A_fit, B_fit, log_like_anderson = self.fit_anderson(flybys, sigma_sys)
-        aic_anderson, aicc_anderson, bic_anderson = self.compute_aic_bic(log_like_anderson, 2, n_data)
+        aic_anderson, aicc_anderson, bic_anderson = self.compute_aic_bic(log_like_anderson, 1, n_data)
 
         beta_fit, log_like_tep_res, tep_res_meta = self.fit_tep_restricted(flybys, sigma_sys)
         aic_tep_res, aicc_tep_res, bic_tep_res = self.compute_aic_bic(log_like_tep_res, 1, n_data)
@@ -553,7 +558,7 @@ class StableModelComparison:
 
         # Bayes factors (all relative to Null)
         bf_anderson_null, dbic_anderson_null, log10_bf_anderson_null, valid_anderson_null = self.bayes_factor_approx(
-            log_like_anderson, log_like_null, 2, 0, n_data)
+            log_like_anderson, log_like_null, 1, 0, n_data)
         bf_tep_res_null, dbic_tep_res_null, log10_bf_tep_res_null, valid_tep_res_null = self.bayes_factor_approx(
             log_like_tep_res, log_like_null, 1, 0, n_data)
         bf_tep_flex_null, dbic_tep_flex_null, log10_bf_tep_flex_null, valid_tep_flex_null = self.bayes_factor_approx(
@@ -561,7 +566,7 @@ class StableModelComparison:
 
         # Anderson vs TEP restricted
         bf_tep_res_anderson, dbic_tep_res_anderson, log10_bf_tep_res_anderson, valid_tep_res_anderson = self.bayes_factor_approx(
-            log_like_tep_res, log_like_anderson, 1, 2, n_data)
+            log_like_tep_res, log_like_anderson, 1, 1, n_data)
 
         if log_details:
             self.logger.info("")
@@ -617,6 +622,8 @@ class StableModelComparison:
         results = {
             'n_data': n_data,
             'extra_sigma_sys_quadrature_mm_s': float(sigma_sys),
+            'anderson_fixed_coefficient_benchmark': {'A_mm_s_per_km_s': 3.099, 'n_fitted': 0,
+                'log_likelihood': self.log_likelihood_anderson(flybys, 3.099, sigma_sys=sigma_sys)},
             'log_likelihoods': {
                 'Null': float(log_like_null),
                 'Anderson': float(log_like_anderson),
@@ -624,7 +631,9 @@ class StableModelComparison:
                 'TEP_flexible': float(log_like_tep_flex)
             },
             'fitted_parameters': {
-                'Anderson': {'A': float(A_fit), 'B': float(B_fit)},
+                'Anderson': {'A': float(A_fit), 'B': 0.0, 'n_fitted': 1,
+                             'formula': 'A * vinf_km_s * cos_asymmetry',
+                             'vinf_km_s': {fb['name']: fb['vinf_km_s'] for fb in flybys}},
                 'TEP_restricted': {
                     'beta': float(beta_fit) if beta_fit is not None else None,
                     'fit_diagnostics': tep_res_meta,
@@ -724,6 +733,10 @@ class StableModelComparison:
             primary["systematic_uncertainty_model"] = "geometry_prediction_spread_std_ddof1"
         primary["geometry_prediction_spread_mm_s"] = sigma_geom
         primary["reference_scale_spread_mm_s_anchor_dependent"] = sigma_geom
+
+        # Model-independent shared empirical heterogeneity floor (identical covariance across Null, Anderson, TEP)
+        primary["shared_heterogeneity_model_comparison"] = \
+            self.shared_heterogeneity_model_comparison(flybys)
 
         # Sensitivity: published uncertainties only (sigma_sys = 0)
         # These produce extremely large BIC values because tiny published
@@ -912,6 +925,10 @@ class StableModelComparison:
             "n_nulls": sum(1 for fb in full_catalog_flybys if fb["snr"] < 2),
         }
 
+        # Model-independent shared empirical heterogeneity floor (identical covariance across all four tiers)
+        result["shared_heterogeneity_model_comparison"] = \
+            self.shared_heterogeneity_model_comparison(full_catalog_flybys)
+
         # Sensitivity: legacy anchor-dependent constant floor
         legacy = self._evaluate_four_tiers(
             full_catalog_flybys, sigma_geom, log_details=False)
@@ -1010,7 +1027,7 @@ class StableModelComparison:
         cv = het["cv_amp"]
         n_data = len(flybys)
         base = np.array([fb["dv_pred_base"] for fb in flybys], dtype=float)
-        asym = np.array([fb["cos_asymmetry"] for fb in flybys], dtype=float)
+        asym = np.array([fb["vinf_km_s"] * fb["cos_asymmetry"] for fb in flybys], dtype=float)
         grad = np.array([fb["dv_grad_base"] for fb in flybys], dtype=float)
         disf = np.array([fb["dv_disf_base"] for fb in flybys], dtype=float)
         obs = np.array([fb["dv_obs"] for fb in flybys], dtype=float)
@@ -1062,20 +1079,20 @@ class StableModelComparison:
             self.fit_tep_flexible(flybys, floor_tf)
 
         aic_null, aicc_null, bic_null = self.compute_aic_bic(log_like_null, 0, n_data)
-        aic_and, aicc_and, bic_and = self.compute_aic_bic(log_like_and, 2, n_data)
+        aic_and, aicc_and, bic_and = self.compute_aic_bic(log_like_and, 1, n_data)
         aic_tr, aicc_tr, bic_tr = self.compute_aic_bic(log_like_tr, 1, n_data)
         aic_tf, aicc_tf, bic_tf = self.compute_aic_bic(log_like_tf, 3, n_data)
 
         bf_tr_null, dbic_tr_null, l10_tr_null, valid_tr_null = \
             self.bayes_factor_approx(log_like_tr, log_like_null, 1, 0, n_data)
         bf_and_null, dbic_and_null, l10_and_null, valid_and_null = \
-            self.bayes_factor_approx(log_like_and, log_like_null, 2, 0, n_data)
+            self.bayes_factor_approx(log_like_and, log_like_null, 1, 0, n_data)
         bf_tf_null, dbic_tf_null, l10_tf_null, valid_tf_null = \
             self.bayes_factor_approx(log_like_tf, log_like_null, 3, 0, n_data)
         bf_tr_and, dbic_tr_and, l10_tr_and, valid_tr_and = \
-            self.bayes_factor_approx(log_like_tr, log_like_and, 1, 2, n_data)
+            self.bayes_factor_approx(log_like_tr, log_like_and, 1, 1, n_data)
         bf_tf_and, dbic_tf_and, l10_tf_and, valid_tf_and = \
-            self.bayes_factor_approx(log_like_tf, log_like_and, 3, 2, n_data)
+            self.bayes_factor_approx(log_like_tf, log_like_and, 3, 1, n_data)
 
         bic_values = {
             'Null': bic_null, 'Anderson': bic_and,
@@ -1120,7 +1137,9 @@ class StableModelComparison:
                 'TEP_flexible': float(log_like_tf),
             },
             "fitted_parameters": {
-                'Anderson': {'A': float(A_fit), 'B': float(B_fit)},
+                'Anderson': {'A': float(A_fit), 'B': 0.0, 'n_fitted': 1,
+                             'formula': 'A * vinf_km_s * cos_asymmetry',
+                             'vinf_km_s': {fb['name']: fb['vinf_km_s'] for fb in flybys}},
                 'TEP_restricted': {
                     'beta': float(beta_tr) if beta_tr is not None else None,
                     'fit_diagnostics': meta_tr,
@@ -1172,6 +1191,35 @@ class StableModelComparison:
                 'akaike_weights': akaike_weights,
                 'interpretation': f"BIC selects {best_model_bic} model",
             },
+        }
+
+    def shared_heterogeneity_model_comparison(self, flybys):
+        """
+        Model-independent four-tier comparison using a single shared empirical
+        between-flyby heterogeneity dispersion sigma_sys = tau_obs (DerSimonian-Laird
+        random-effects dispersion of the observed flyby anomalies in mm/s).
+        Because sigma_tot,i^2 = sigma_i^2 + tau_obs^2 is identical across Null,
+        Anderson, TEP restricted, and TEP flexible, the likelihood measure is
+        strictly invariant across all compared hypotheses.
+        """
+        obs = np.array([fb["dv_obs"] for fb in flybys], dtype=float)
+        unc = np.array([fb["dv_unc"] for fb in flybys], dtype=float)
+        w = 1.0 / np.maximum(unc, 1e-6) ** 2
+        y_bar = float(np.sum(w * obs) / np.sum(w))
+        Q = float(np.sum(w * (obs - y_bar) ** 2))
+        df = max(1, len(obs) - 1)
+        C = float(np.sum(w) - np.sum(w ** 2) / np.sum(w))
+        tau_obs = float(np.sqrt(max(0.0, (Q - df) / C))) if C > 0 else float(np.std(obs, ddof=1))
+        eval_res = self._evaluate_four_tiers(flybys, tau_obs, log_details=False)
+        return {
+            "systematic_uncertainty_model": "shared_model_independent_dersimonian_laird_tau_obs",
+            "shared_tau_obs_mm_s": tau_obs,
+            "cochran_Q_obs": Q,
+            "n_data": len(flybys),
+            "log_likelihoods": eval_res["log_likelihoods"],
+            "information_criteria": eval_res["information_criteria"],
+            "bayes_factors": eval_res["bayes_factors"],
+            "model_selection": eval_res["model_selection"],
         }
 
     def constant_floor_sensitivity_sweep(self, flybys, floors):
@@ -1230,7 +1278,7 @@ def main():
     logger.header("STEP 026: FOUR-TIER MODEL COMPARISON")
     
     logger.section("FRAMEWORK")
-    logger.info("Tiers: Null (0 param) | Anderson (2 param) | TEP restricted (1 param) | TEP flexible (3 param)")
+    logger.info("Tiers: Null (0 param) | Anderson-shaped (1 param) | TEP restricted (1 param) | TEP flexible (3 param)")
     logger.info("TEP restricted is the primary evidence claim: all parameters except beta are pre-specified.")
     
     comparison = StableModelComparison(logger)

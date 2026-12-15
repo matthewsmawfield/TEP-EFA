@@ -1,9 +1,9 @@
 {
   "metadata": {
     "step": "027_claim_consistency_audit",
-    "timestamp": "2026-10-17T21:38:06.962513+00:00",
+    "timestamp": "2026-12-09T15:42:19.970798+00:00",
     "status": "PASS",
-    "duration_seconds": 0.2052001953125
+    "duration_seconds": 0.13727092742919922
   },
   "synced_files": [],
   "audits": [
@@ -91,10 +91,10 @@
   "violations": [],
   "evidence_frame": {
     "comparison_frame": "full_catalog_n9_fractional_misspecification_floor",
-    "tep_restricted_vs_null_log10_bf": 3624.087901128561,
-    "tep_restricted_vs_anderson_log10_bf": -1.0383752798015522,
-    "gated_n6_tep_restricted_vs_null_log10_bf": 3626.424780255006,
-    "gated_n6_tep_restricted_vs_anderson_log10_bf": -4.137504458083115,
+    "tep_restricted_vs_null_log10_bf": 3624.0879036343113,
+    "tep_restricted_vs_anderson_log10_bf": -0.012789541315777874,
+    "gated_n6_tep_restricted_vs_null_log10_bf": 3626.4247830976806,
+    "gated_n6_tep_restricted_vs_anderson_log10_bf": -4.692781716420332,
     "step039_delta_log_likelihood_tep_minus_null": 43.034480720844876,
     "step039_deterministic_raw_tensions": 1,
     "step039_uncertainty_aware_raw_tensions": 1,

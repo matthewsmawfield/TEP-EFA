@@ -1,17 +1,19 @@
 # Temporal Equivalence Principle and the Earth Flyby Anomaly: Clock-Sector Response and Coherent-Link Cancellation
 **Matthew Lukin Smawfield**
-Version: v0.4 (Yogyakarta)
+Version: v0.5 (Yogyakarta)
 First published: 17 May 2026
-Last updated: 17 October 2026
+Last updated: 15 December 2026
 DOI: 10.5281/zenodo.19454862
 
 ---
 
 ## Abstract
 
-Twelve Earth gravity assist flybys spanning nine spacecraft are analyzed within the Temporal Equivalence Principle (TEP) framework. TEP posits that proper time is governed by a dynamical scalar field φ; all non-gravitational matter couples universally to a causal matter metric through the conformal factor A(φ) = exp(β_A φ/M<sub>Pl</sub>) with β_A = −1. Under Paper 0's amplitude–shear split (v0.16), the Earth-vicinity Temporal Shear is strongly screened by the two-body kinetic operator, so the flyby anomaly cannot be a shear-force effect. The candidate mechanism is instead the clock sector: highly asymmetric, fast hyperbolic flybys accumulate rapid proper-time offsets at perigee through the unsuppressed amplitude channel S_A, which orbit-determination codes — reconstructing velocities under an assumed GR time standard — misread as ΔV discontinuities wherever the tracking link references the spacecraft's own time standard. The channel analysis performed here shows the term survives only in clock-carrying observables (one-way, non-coherent, or regenerative-ranging links and onboard-clock telemetry); in the coherent-transponder class assigned to the published catalogue from the literature, the transponder endpoint cancels it identically, so on that classification the catalogue anomalies are not produced by the clock sector in the measured observable (encounter-specific tracking modes remain to be checked) — the mechanism's claim is instead a falsifiable clock-carrying prediction whose m/s-scale raw amplitude is conditional on the adopted profile and the eccentric-orbit clock constraint in Section 5.7a. The fitted response profile S_⊕(r) is accordingly reinterpreted as the clock-sector amplitude calibration, with the characteristic terrestrial field scale R_sol = R_T(M_⊕) = (3M_⊕/4πρ_T)<sup>1/3</sup> ≈ 4146 km for ρ_T ≈ 20 g/cm³. Since the UCD calibration of ρ_T descends from the GNSS coherence-length measurement, this terrestrial length scale is a single shared input rather than an independent validation.
+Twelve Earth gravity assist flybys spanning nine spacecraft are analyzed within the Temporal Equivalence Principle (TEP) framework. TEP posits that proper time is governed by a dynamical scalar field φ; all non-gravitational matter couples universally to a causal matter metric through the conformal factor A(φ) = exp(β_A φ/M<sub>Pl</sub>) with β_A = −1. Under Paper 0's amplitude–shear split (v0.19), the Earth-vicinity Temporal Shear is strongly screened by the two-body kinetic operator, so the flyby anomaly cannot be a shear-force effect. The candidate mechanism is instead the clock sector: highly asymmetric, fast hyperbolic flybys accumulate rapid proper-time offsets at perigee through the unsuppressed amplitude channel S_A, which orbit-determination codes — reconstructing velocities under an assumed GR time standard — misread as ΔV discontinuities wherever the tracking link references the spacecraft's own time standard. The channel analysis performed here shows the term survives only in clock-carrying observables (one-way, non-coherent, or regenerative-ranging links and onboard-clock telemetry); in the coherent-transponder class assigned to the published catalogue from the literature, the transponder endpoint cancels it identically, so on that classification the catalogue anomalies are not produced by the clock sector in the measured observable (encounter-specific tracking modes remain to be checked) — the mechanism's claim is instead a falsifiable clock-carrying prediction whose m/s-scale raw amplitude is conditional on the adopted profile and the eccentric-orbit clock constraint in Section 5.7a. The fitted response profile S_⊕(r) is accordingly reinterpreted as the clock-sector amplitude calibration, with the characteristic terrestrial field scale R_sol = R_T(M_⊕) = (3M_⊕/4πρ_T)<sup>1/3</sup> ≈ 4146 km for ρ_T ≈ 20 g/cm³. Since the UCD calibration of ρ_T descends from the GNSS coherence-length measurement, this terrestrial length scale is a single shared input rather than an independent validation.
 
-The accumulated proper-time offset manifests as an apparent velocity discontinuity in GR-based orbit reconstruction — a clock-sector artefact misread as ΔV without an unmodeled force — in the measurement classes that carry the spacecraft's own time standard. The non-radial component of the offset integral, modulated by Earth's oblateness (J2, J3, J4), trajectory asymmetry, the velocity-dependent response template, and the perigee plasma template layer, supplies the geometric template against which the observed flyby anomaly pattern is organized. Six published nonzero entries are retained in the re-transcribed catalogue — four firm detections (NEAR, Galileo 1990, Rosetta 2005, Galileo 1992) and two marginal ~2σ entries (Cassini, MESSENGER) — alongside three published nulls/bounds and three flybys without public anomaly reports; the re-transcription against the Anderson et al. (2008) primary source corrected several sign, uncertainty, and declination entries (Section 2.3). Under a full-catalog likelihood with a fractional misspecification floor — a per-flyby systematic set to the measured between-flyby amplitude heterogeneity ($CV_\beta \approx 0.47$) times each model's own predicted signal, iterated to a fixed point and invariant under the arbitrary field-normalization anchor — the archived information-criterion comparison describes how the restricted geometric template organizes the catalogue relative to the Null by $\Delta{\rm BIC} \approx 1.67\times10^{4}$; the Anderson empirical baseline, whose two parameters are fitted on the same catalogue, attains a nominally smaller BIC but at parity-level separation ($\Delta{\rm BIC} \approx 4.8$), an ordering that reverses in TEP restricted's favour ($\Delta{\rm BIC} \approx +2767$) when the published uncertainties are taken at face value without a systematic floor. These scores describe empirical geometry-template organization, not evidence for the clock-sector mechanism, which is absent from the coherent catalogue observable. They retain the archived iteratively weighted fitting convention; a fully optimized prediction-dependent-variance likelihood and its nuisance accounting are required before interpreting them as calibrated model-selection evidence.
+The accumulated proper-time offset manifests as an apparent velocity discontinuity in GR-based orbit reconstruction — a clock-sector artefact misread as ΔV without an unmodeled force — in the measurement classes that carry the spacecraft's own time standard. The non-radial component of the offset integral, modulated by Earth's oblateness (J2, J3, J4), trajectory asymmetry, the velocity-dependent response template, and the perigee plasma template layer, supplies the geometric template against which the observed flyby anomaly pattern is organized.
+
+Six published nonzero entries are retained in the re-transcribed catalogue — four firm detections (NEAR, Galileo 1990, Rosetta 2005, Galileo 1992) and two marginal ~2σ entries (Cassini, MESSENGER) — alongside three published nulls/bounds and three flybys without public anomaly reports; the re-transcription against the Anderson et al. (2008) primary source corrected several sign, uncertainty, and declination entries (Section 2.3). Under a full-catalog likelihood with a fractional misspecification floor — a per-flyby systematic set to the measured between-flyby amplitude heterogeneity ($CV_\beta \approx 0.47$) times each model's own predicted signal, iterated to a fixed point and invariant under the arbitrary field-normalization anchor — the archived information-criterion comparison describes how the restricted geometric template organizes the catalogue relative to the Null by $\Delta{\rm BIC} \approx 1.67\times10^{4}$; the Anderson empirical baseline — implemented as the published $v_\infty$-weighted law with its single amplitude fitted on the same catalogue — attains a nominally smaller BIC only at parity-level separation ($\Delta{\rm BIC} \approx 0.06$), with the ordering between the two tiers systematic-convention dependent (the corrected Anderson-shaped comparator leads under the published-uncertainties-only sensitivity and on the sign-gated ensemble). These scores describe empirical geometry-template organization, not evidence for the clock-sector mechanism, which is absent from the coherent catalogue observable. They retain the archived iteratively weighted fitting convention; a fully optimized prediction-dependent-variance likelihood and its nuisance accounting are required before interpreting them as calibrated model-selection evidence.
 
 A structural consistency check is provided by the ordering of anomaly magnitudes against the trajectory-asymmetry factor (cosδ_in − cosδ_out). In the gated n = 6 detection ensemble the ordering is positive but not decisive (Spearman ρ = +0.66, p = 0.156): NEAR carries both the largest asymmetry factor and the largest published anomaly in every ranked subset. Across the broader catalogue the rank association is moderate: Spearman ρ = 0.56 (p = 0.11) over the n = 9 flybys with published asymmetries, and ρ = 0.68 (p = 0.090) over the n = 7 flybys with nonzero published anomalies, computed in the pipeline's ordering diagnostic. These are reported as a qualitative consistency check rather than a primary discriminator. The inverse-variance weighted mean $\beta_{\rm fit} \approx 4.74 \times 10^{-3}$ (formal SE $5.83 \times 10^{-4}$; random-effects SE $1.28 \times 10^{-3}$; between-flyby $\tau \approx 2.23 \times 10^{-3}$) quantifies the cross-flyby effective response scale; it is not the bare conformal coupling $\beta_A$. The amplitude-informative per-flyby fits span $4.43 \times 10^{-3}$ to $1.44 \times 10^{-2}$ (with the negative-branch Galileo 1992 member at $6.7 \times 10^{-2}$), consistent with geometry-dependent modulation. The fitted amplitudes are trajectory-response coefficients, not the Cassini source charge; Cassini PPN compliance is evaluated through the solar source-charge projection $\alpha_{\rm eff} = S_\Sigma \alpha_0$ (Section 4.6.1a). The re-transcribed catalogue resolves the historical Cassini sign question: the primary-source anomaly is negative (−2 ± 1 mm/s), so the kernel's predicted sign agrees and the residual tension is magnitude-only. The geometry envelope carries seven nominal deterministic coefficients plus one fitted amplitude against six retained nonzero entries, so the model-selection comparisons are read as organisational support under the adopted convention rather than calibrated evidence.
 
@@ -45,7 +47,7 @@ The published residuals motivate tests of both physical signals and tracking/rec
 
 ## 1.2 TEP as a Candidate Explanation
 
-The TEP framework provides a testable clock-sector response for flyby observables that carry the spacecraft's own time reference. Under Paper 0's amplitude–shear split (v0.16), the Earth-vicinity Temporal Shear is strongly screened by the two-body kinetic operator, so the anomaly cannot be a shear-force effect. Instead, highly asymmetric hyperbolic flybys accumulate rapid proper-time offsets at perigee through the unsuppressed amplitude channel; orbit-determination codes, reconstructing velocities under an assumed GR time standard, misread these offsets as $\Delta V$ discontinuities wherever the tracking link carries the spacecraft's own time reference — the Clock-Sector Reduction Artefact of Paper 0, whose observable reach the channel analysis of Section 5.2 fixes exactly.
+The TEP framework provides a testable clock-sector response for flyby observables that carry the spacecraft's own time reference. Under Paper 0's amplitude–shear split (v0.19), the Earth-vicinity Temporal Shear is strongly screened by the two-body kinetic operator, so the anomaly cannot be a shear-force effect. Instead, highly asymmetric hyperbolic flybys accumulate rapid proper-time offsets at perigee through the unsuppressed amplitude channel; orbit-determination codes, reconstructing velocities under an assumed GR time standard, misread these offsets as $\Delta V$ discontinuities wherever the tracking link carries the spacecraft's own time reference — the Clock-Sector Reduction Artefact of Paper 0, whose observable reach the channel analysis of Section 5.2 fixes exactly.
 
 The observed heterogeneity in flyby anomaly magnitudes is not random scatter but arises from deterministic geometry-dependent modulation. The TEP prediction for a given flyby depends on several physical factors: (1) perigee altitude (determines the clock-sector field excursion via the density-dependent amplitude profile), (2) approach-departure asymmetry (disformal coupling requires velocity-dependent anti-aligned geometry), (3) the perigee plasma template layer (a bounded heuristic envelope coefficient; the stronger Debye attenuation ansatz is quarantined at $S_{\rm plasma} = 1$, Section 3.10), (4) solar activity (modulates ionospheric density within that template layer), and (5) cosmographic CMB-frame velocity geometry (the disformal coupling scales as v² in the ambient-field rest frame — the frame in which the spatial gradient of the cosmological temporal field vanishes — approximated operationally by the CMB dipole frame)—a deeper prediction tested only in an exploratory capacity (Section 4.11). These factors combine to produce a wide span in per-flyby fitted β<sub>fit</sub> across the Step 008 S/N-qualified ensemble; the legacy inverse-variance diagnostic restricted to sign agreement at $\beta_{A,\text{ref}}$ (NEAR, Galileo 1990, Rosetta 2005) is reported separately as `beta_statistics_sign_gated_diagnostic` in `results/step008_fitting_results.json`, while Cassini and any other sign-tension case remain in the primary pooled layer when `strict_sign_gate` is false in `config/pipeline_config.json`. The Temporal Topology screening mechanism is essential for three reasons: (1) it ensures the flyby amplitude and environmental response remain consistent with solar system constraints; (2) it explains both detections and null results through environment-dependent screening; and (3) it establishes the transition radius $R_{\rm sol} \approx 4146$ km as a universal scale. Flybys sampling regions of large field excursion (low altitude, high asymmetry) exhibit anomalies, while those in shielded regimes (high altitude or symmetric trajectories) remain null.
 
@@ -147,7 +149,7 @@ Spacecraft trajectories are obtained from the NASA JPL Horizons ephemeris system
 
 - Spacecraft potential at perigee ($\Phi_{\rm sc}$)
 
-Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley &amp; Budnik 2007; Müller et al. 2008, 2010) and Juno (Aksenov &amp; Tuchin 2020). All values were measured by NASA/JPL using Deep Space Network Doppler tracking with the Orbit Determination Program. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040a / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.
+Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley &amp; Budnik 2007; Müller et al. 2008, 2010) and Juno (Aksenov &amp; Tuchin 2020). All values were measured by NASA/JPL using Deep Space Network Doppler tracking with the Orbit Determination Program. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040 / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.
 
 ## 3.2 TEP Temporal Topology Model
 
@@ -213,7 +215,7 @@ Geometric screening: Critical to the flyby amplitude and environmental response 
 \beta_{A,\rm eff} = \beta_A \times S_{\oplus}(r)
 \end{equation}
 
-The pipeline's field-amplitude normalization is the canonical amplitude-sector excursion of Paper 0 v0.16. The pipeline carries the excursion complement $\phi(r)$ — zero at the pinned interior floor, rising to the ambient reference $\phi_{\rm space}$ — so that the physical excursion $\psi(r) = \phi_{\rm space} - \phi(r) \geq 0$ is the temporal-well depth sampled by a transported clock: positive inside the well and relaxing to zero at the ambient baseline, matching the corpus convention $\phi &gt; 0$ in wells, $\phi \to 0$ ambient (Paper 0 Rule 4). The normalization is the unscreened linear response of the source computed in the Paper 0 radial-ODE closure (`TEP/results/step_01_radial_ode.json`, Earth entry):
+The pipeline's field-amplitude normalization is the canonical amplitude-sector excursion of Paper 0 v0.19. The pipeline carries the excursion complement $\phi(r)$ — zero at the pinned interior floor, rising to the ambient reference $\phi_{\rm space}$ — so that the physical excursion $\psi(r) = \phi_{\rm space} - \phi(r) \geq 0$ is the temporal-well depth sampled by a transported clock: positive inside the well and relaxing to zero at the ambient baseline, matching the corpus convention $\phi &gt; 0$ in wells, $\phi \to 0$ ambient (Paper 0 Rule 4). The normalization is the unscreened linear response of the source computed in the Paper 0 radial-ODE closure (`TEP/results/step_01_radial_ode.json`, Earth entry):
 
 \begin{equation}
 \psi_{\rm uns} = \frac{M_\oplus}{4\pi M_{\rm Pl}^{2} R_\oplus} = \frac{2 G M_\oplus}{R_\oplus c^{2}} = 1.3926 \times 10^{-9}
@@ -620,7 +622,7 @@ The perigee approximation used in the primary analysis (Table 3) is cross-checke
 
 Table 3b: 3D Trajectory Integration vs Perigee Approximation (Step 011)
 
-| Spacecraft | $\Delta v_{\rm peri}$ (mm/s) | $\Delta v_{\rm int}$ (mm/s) | Ratio $\Delta v_{\rm int} / \Delta v_{\rm peri}$ | $n_{\rm points}$ | Path length (km) |
+| Spacecraft | $\Delta v_{\rm peri}$ (mm/s) | $\Delta v_{\rm simp}$ (mm/s) | $\Delta v_{\rm int}$ (mm/s) | Ratio $\Delta v_{\rm int} / \Delta v_{\rm simp}$ | Ratio $\Delta v_{\rm int} / \Delta v_{\rm peri}$ |
 | --- | --- | --- | --- | --- | --- |
 | NEAR | +0.304 | +6.933 | +8.704 | 1.26 | 28.67 |
 | Galileo 1990 | +0.027 | +6.376 | +8.396 | 1.32 | 307.69 |
@@ -738,8 +740,8 @@ The four-tier model comparison below evaluates Null, Anderson, TEP restricted, a
 | Model | Fitted Parameters | Pre-specified Quantities | Description |
 | --- | --- | --- | --- |
 | Null ($M_0$) | 0 | — | Predicts $\Delta v = 0$ for all flybys. |
-| Anderson Empirical ($M_A$) | 2 (A, B) | Geometry (declinations) from JPL Horizons | $\Delta v = A (\cos\delta_{\rm in} - \cos\delta_{\rm out}) + B$. Captures the core empirical correlation identified by Anderson et al. (2008). Perigee latitude is omitted because it is not catalogued. |
-| TEP Restricted ($M_{\rm T}^{\rm res}$) | 1 ($\beta_{\rm fit}$) | $\lambda_T = 4200$ km (GNSS Step 016); $S_\oplus \approx 0.35$ (UCD Step 010); $v_{\rm trans} \approx 16.8$ km/s (empirical template scale); geometry from JPL Horizons | $\Delta v = dv_{\rm pred}^{\rm base}(\beta_{\rm fit}/\beta_{\rm ref})$. All physics except the coupling amplitude is pre-specified from independent data or stated response templates; the excursion normalization is $\beta$-independent under the canonical Paper 0 amplitude sector, so the response is linear. |
+| Anderson Empirical ($M_A$) | 1 (A); offset fixed to zero | Geometry (declinations) from JPL Horizons | $\Delta v = A v_\infty (\cos\delta_{\rm in} - \cos\delta_{\rm out})$. This is a fitted-amplitude Anderson-shaped comparator, distinct from the published fixed-coefficient law. The asymptotic speeds are reconstructed from archived geocentric orbital energies; perigee latitude is not required. |
+| TEP Restricted ($M_{\rm T}^{\rm res}$) | 1 ($\beta_{\rm fit}$) | $\lambda_T = 4200$ km (Step 016); $S_\oplus \approx 0.35$ (UCD Step 010); $v_{\rm trans} \approx 16.8$ km/s (empirical template scale); geometry from JPL Horizons | $\Delta v = dv_{\rm pred}^{\rm base}(\beta_{\rm fit}/\beta_{\rm ref})$. All physics except the coupling amplitude is pre-specified from independent data or stated response templates; the excursion normalization is $\beta$-independent under the canonical Paper 0 amplitude sector, so the response is linear. |
 | TEP Flexible ($M_{\rm T}^{\rm flex}$) | 3 ($\beta_{\rm fit}$, $b_{\rm disf}$, offset) | Same pre-specified quantities as restricted | $\Delta v = (\beta_{\rm fit}/\beta_{\rm ref})(dv_{\rm grad} + b_{\rm disf} \, dv_{\rm disf}) + \text{offset}$. Allows disformal amplitude and residual modulation (plasma, OD) to vary freely. |
 
 ### 4.5.2 Log-likelihoods and Information Criteria
@@ -748,7 +750,7 @@ The archived Step 026 models are trajectory-geometry templates, not distinct clo
 
 - Null: log L = -8360.96, AIC = 16721.9, BIC = 16721.9
 
-- Anderson: log L = -11.59, AIC = 27.2, BIC = 27.6
+- Anderson-shaped: log L = -15.057, AIC = 32.114, BIC = 32.311
 
 - TEP restricted: log L = -15.09, AIC = 32.2, BIC = 32.4
 
@@ -756,44 +758,43 @@ The archived Step 026 models are trajectory-geometry templates, not distinct clo
 
 - TEP restricted (pessimistic): k_eff = 8 (1 fitted β<sub>fit</sub> + 7 heuristic envelope coefficients), BIC = 47.8
 
-Sign-gated ensemble (n = 6) log-likelihoods under the same fractional floor: Null log L = -8368.02, Anderson log L = -6.55, TEP restricted log L = -16.97, TEP flexible log L = -35.42 (BICs 16736.0, 16.7, 35.7, 76.2 respectively). The gated sensitivity at $\sigma_{\rm sys} = 0$ — published uncertainties taken at face value — favours TEP restricted over Anderson by $\Delta{\rm BIC} \approx +848$ (log L $-582.0$ versus $-1005.2$), the same direction as the full-catalog $\sigma_{\rm sys}=0$ result ($+2767$); the nominal Anderson preference exists only under a nonzero systematic floor whose scale is a modelling convention rather than a measurement.
+The sign-gated ensemble (n = 6), under the same fractional floor, gives Anderson-shaped log L = -6.169 and BIC = 14.131, compared with TEP restricted log L = -16.975 and BIC = 35.742 (against Null log L = -8368.02). Under published uncertainties alone, the Anderson comparator is preferred over TEP restricted by 1090.8 BIC units using the identical velocity weighting and parameter count.
 
 ### 4.5.3 Information Criteria and Model Comparison
 
 Information criteria for the full n = 9 catalog:
 
-- Anderson vs Null: $\Delta$BIC $\approx 16694.3$
+- Anderson vs Null: $\Delta$BIC $\approx 16689.6$
 
 - TEP restricted vs Null: $\Delta$BIC $\approx 16689.5$
 
 - TEP flexible vs Null: $\Delta$BIC $\approx 16653.6$
 
-- TEP restricted vs Anderson: $\Delta$BIC $\approx -4.8$ (parity; Anderson nominally first)
+- TEP restricted vs Anderson: $\Delta$BIC $\approx -0.059$ (parity; Anderson nominally first)
 
-Interpretation. The three geometric templates organize the catalogue with archived score differences $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the zero-signal Null under the adopted uncertainty convention. These scores quantify geometric compression of the trajectory-asymmetry pattern; the link-class condition under which the clock-sector mechanism populates this template (requiring an independent onboard clock reference rather than coherent two-way turnaround) is established in Section 5.2, and because the Null is assigned no additional fractional scatter, the comparison does not by itself exclude geometry-correlated tracking systematics. On the direct head-to-head, the Anderson empirical model attains the smallest BIC ($27.6$ versus $32.4$ for TEP restricted) — a $\Delta$BIC $\approx 4.8$ gap that lies in the weak-evidence regime and constitutes statistical parity rather than a decisive preference. Two context points matter. First, the Anderson tier is fitted on the very catalogue it is scored against (amplitude $A$ and offset $B$), whereas TEP restricted carries a single amplitude on top of geometry pre-specified from independent measurements. Second, the ordering between the two tiers is systematic-convention dependent: under the published-uncertainties-only sensitivity block ($\sigma_{\rm sys} = 0$), TEP restricted leads Anderson by $\Delta$BIC $\approx +2767$, because its geometry tracks the dominant NEAR amplitude while the linear asymmetry law does not; the former constant geometry-spread floor placed Anderson ahead by $\approx 98$ only through its dependence on the arbitrary $\beta_{\rm ref}$ anchor, and the constant-floor sweep in Step 026 shows the ordering crossing zero near $\sigma_{\rm sys}\approx5$ mm/s. The headline fractional floor sits inside this range and yields parity. The TEP flexible tier (BIC $= 68.4$) does not improve on the restricted tier under the canonical linear response.  The BIC-approximated Bayes factor ($BF \approx e^{\Delta{\rm BIC}/2}$) is a large-sample result. For n &lt; 10 and extreme signal-to-noise it is unreliable; when $\log_{10}(BF) &gt; 100$ the value is driven by formal uncertainties and should not be read as a literal probability ratio (Step 026 flags all comparisons in this regime). The displayed scores are arithmetic functions of the archived objective values and parameter counts. Their probabilistic interpretation additionally requires a verified likelihood optimum and treatment of all data-estimated nuisance quantities; those checks are distinct from the channel theorem.  Even under the pessimistic parameter count ($k_{\rm eff} = 8$), the TEP restricted BIC = 47.8 still beats the Null by $\Delta$BIC $\approx 16674.1$, confirming that the catalog compression is not an artifact of aggressive parameter counting; under that penalty the Anderson tier's margin over TEP restricted widens to $\approx 20$ BIC units.
+Interpretation. The three geometric templates organize the catalogue with archived score differences $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the zero-signal Null under the adopted uncertainty convention. These scores quantify geometric compression of the trajectory-asymmetry pattern; the link-class condition under which the clock-sector mechanism populates this template (requiring an independent onboard clock reference rather than coherent two-way turnaround) is established in Section 5.2, and because the Null is assigned no additional fractional scatter, the comparison does not by itself exclude geometry-correlated tracking systematics. On the direct head-to-head, the corrected one-amplitude Anderson-shaped comparator gives BIC 32.311 and TEP restricted gives 32.370: an essentially tied difference of 0.059 under the adopted fractional-scatter convention. Both fit one amplitude. The published fixed Anderson coefficient is a separate benchmark, not the fitted comparator. Formal-error-only comparisons favor the corrected Anderson-shaped law; they do not supply a reversal in TEP's favor. The TEP flexible tier (BIC 68.4) does not improve the canonical restricted fit.  The BIC-approximated Bayes factor ($BF \approx e^{\Delta{\rm BIC}/2}$) is a large-sample result. For n &lt; 10 and extreme signal-to-noise it is unreliable; when $\log_{10}(BF) &gt; 100$ the value is driven by formal uncertainties and should not be read as a literal probability ratio (Step 026 flags all comparisons in this regime). The displayed scores are arithmetic functions of the archived objective values and parameter counts. Their probabilistic interpretation additionally requires a verified likelihood optimum and treatment of all data-estimated nuisance quantities; those checks are distinct from the channel theorem.  Even under the pessimistic parameter count ($k_{\rm eff} = 8$), the TEP restricted BIC = 47.8 still beats the Null by $\Delta$BIC $\approx 16674.1$, confirming that the catalog compression is not an artifact of aggressive parameter counting; under that penalty the Anderson-shaped tier's margin over TEP restricted widens to $\approx 15.5$ BIC units.
 
-Akaike weights (Step 026, full $n = 9$ catalog, AICc): Anderson $\approx 0.86$, TEP restricted $\approx 0.14$, TEP flexible $\approx 0$, Null $\approx 0$. The weight distribution quantifies the same parity-level ordering as the BIC comparison — neither tier dominates under the fractional floor.
+Akaike weights (Step 026, full $n = 9$ catalog, AICc): Anderson $\approx 0.507$ (50.7%), TEP restricted $\approx 0.493$ (49.3%), TEP flexible $\approx 0$, Null $\approx 0$. The weight distribution quantifies the same parity-level ordering as the BIC comparison — neither tier dominates under the fractional floor.
 
-The restricted model remains the scientifically important tier because every quantity except $\beta_{\rm fit}$ is pre-specified from independent measurements or stated response templates. Its large $\Delta$BIC separation on the full n = 9 catalog therefore reflects predictive compression relative to the Null with a catalog-independent geometry, while the Anderson tier measures how much additional compression is purchasable with a second catalog-fitted parameter.
+The restricted model remains the scientifically important tier because every quantity except $\beta_{\rm fit}$ is pre-specified from independent measurements or stated response templates. Its large $\Delta$BIC separation on the full n = 9 catalog therefore reflects predictive compression relative to the Null with a catalog-independent geometry, while the Anderson tier measures how much compression is available to an independently motivated empirical trajectory template with one fitted amplitude.
 
 #### Artefact-Kernel Impulse Consistency Verification
 
 The fitted $\beta_{\rm fit}$ values provide a direct probe of the clock-sector artefact structure through the kernel impulse diagnostic. The artefact-kernel impulse $\mathcal{I} = \int_{\rm path} \mathbf{F}_\phi \cdot d\mathbf{r}$ measures the net accumulation of the clock-sector response along the flyby trajectory. In the TEP framework, the predicted apparent velocity shift relates to the impulse via $\Delta v_{\rm TEP} \propto \beta_{A,\rm eff} \cdot \mathcal{I}$, modulated by trajectory geometry and disformal coupling. The consistent mapping between fitted $\beta_{\rm fit}$ values and the geometric impulse computed from each flyby's 3D trajectory (using JPL Horizons ephemerides) supports the conclusion that the clock-sector response model respects the fundamental field structure of the TEP equations. On the corrected catalogue the impulse magnitude is not positively correlated with the fitted $\beta_{\rm fit}$ ($r \approx -0.4$ across the six-member ensemble): the flybys with near-zero reference impulses (Cassini, MESSENGER) return divergent rescalings that carry no amplitude information, while the well-conditioned members (NEAR, Galileo 1990, Rosetta 2005) span the tightly constrained range $\beta_{\rm fit} \sim (4.4$–$14.4)\times10^{-3}$. The diagnostic therefore confirms that the per-flyby rescaling is well-posed where the reference impulse is non-negligible, and that the ensemble amplitude is set by the members with genuine response leverage.
 
-The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not PPN $\gamma$ predictions. Cassini PPN compliance is evaluated through the solar source-charge projection $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$ (Section 4.6.1a). The ensemble weighted mean yields $\beta_{\rm fit} = 4.74 \times 10^{-3} \pm 5.83 \times 10^{-4}$. The solar source-charge projection in Section 4.6.1a adopts the Paper 0 v0.16 convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark); the two-branch kinetic-operator evaluation on the solar profile gives $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $\mathcal S_\Sigma \sim 10^{-15}$ at the 1 AU path. This supports Temporal Topology screening in the solar environment without overstating the margin.
+The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not PPN $\gamma$ predictions. Cassini PPN compliance is evaluated through the solar source-charge projection $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$ (Section 4.6.1a). The ensemble weighted mean yields $\beta_{\rm fit} = 4.74 \times 10^{-3} \pm 5.83 \times 10^{-4}$. The solar source-charge projection in Section 4.6.1a adopts the Paper 0 v0.19 convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark); the two-branch kinetic-operator evaluation on the solar profile gives $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $\mathcal S_\Sigma \sim 10^{-15}$ at the 1 AU path. This supports Temporal Topology screening in the solar environment without overstating the margin.
 
 ## 4.6 PPN Constraints and Validation
 
 ### 4.6.1 PPN Constraint Derivation
 
-The PPN (Parametrized Post-Newtonian) formalism characterizes deviations from General Relativity. For scalar-tensor theories with conformal coupling $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$, the PPN parameter $\gamma$ relates to the coupling strength under the unified unstretched-space metric $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$ (Paper 0 §2.2, Step 80; with $4\beta_A^2 S_\Sigma^{(\odot)}$ on the isotropic-conformal benchmark):
+The PPN (Parametrized Post-Newtonian) formalism characterizes deviations from General Relativity. For scalar-tensor theories with conformal coupling $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$, the PPN parameter $\gamma$ across the Causal Area Reciprocity matter-metric family $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2\sigma}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$ (Paper 0 §2.2, Steps 80, 86; $\gamma_{\rm PPN}-1\equiv 0$ at linear order on the canonical $\sigma=1$ reciprocal closure, bounded by $2\beta_A^2 S_\Sigma^{(\odot)}$ on the $\sigma=0$ lapse-only diagnostic and $4\beta_A^2 S_\Sigma^{(\odot)}$ on the isotropic-conformal benchmark) satisfies:
 
 \begin{equation}
-|\gamma - 1| \approx 2\beta_A^2\,S_\Sigma^{(\odot)} \quad \left(\text{isotropic benchmark: } 4\beta_A^2\,S_\Sigma^{(\odot)};\ \text{for small }
-S_\Sigma\right)
+|\gamma - 1| \approx 2|1-\sigma|\,\beta_A^2\,S_\Sigma^{(\odot)} \quad \left(\equiv 0\text{ on canonical }\sigma=1;\ 2\beta_A^2 S_\Sigma^{(\odot)}\text{ on }\sigma=0;\ 4\beta_A^2 S_\Sigma^{(\odot)}\text{ isotropic}\right)
 \end{equation}
 
-Derivation (Paper 0, Sec. 7, Step 80): in the screened-source limit the photon probe is unscreened while the source charge is suppressed, so under the unified unstretched-space metric $\gamma_{\rm PPN} - 1 = -2\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ (or $-2\alpha_0\,\alpha_{\rm eff}/(1 + \alpha_0\,\alpha_{\rm eff}) = -4\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ on the isotropic-conformal benchmark), linear in $S_\Sigma$, with $\alpha_{\rm eff} = S_\Sigma\,\alpha_0$ and $\alpha_0 = \sqrt{2}\,\beta_A$ the DEF-normalized microscopic coupling. The Cassini source-charge parameter is $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$, giving $|\gamma - 1| \approx 2\beta_A^2 S_\Sigma^{(\odot)}$ ($4\beta_A^2 S_\Sigma^{(\odot)}$ isotropic) for magnitude comparisons to Cassini (the measured $\gamma - 1$ is negative in both conventions). The Earth-vicinity flyby response geometry $S_\oplus$ is a distinct projection and is not the Cassini source-charge parameter.
+Derivation (Paper 0, Sec. 7, Steps 80, 86): in the screened-source limit the photon probe is unscreened while the source charge is suppressed, so across the Causal Area Reciprocity family $\gamma_{\rm PPN} - 1 = -2(1-\sigma)\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ ($\equiv 0$ at linear order on $\sigma=1$, $-2\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ on the $\sigma=0$ diagnostic, and $-4\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ on the isotropic-conformal benchmark), linear in $S_\Sigma$, with $\alpha_{\rm eff} = S_\Sigma\,\alpha_0$ and $\alpha_0 = \sqrt{2}\,\beta_A$ the DEF-normalized microscopic coupling. The Cassini source-charge ceiling is $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$, giving $|\gamma - 1| \lesssim 2\beta_A^2 S_\Sigma^{(\odot)}$ ($4\beta_A^2 S_\Sigma^{(\odot)}$ isotropic) for conservative diagnostic comparisons to Cassini (with linear slip vanishing identically on $\sigma=1$). The Earth-vicinity flyby response geometry $S_\oplus$ is a distinct projection and is not the Cassini source-charge parameter.
 
 The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes for Earth-vicinity geometry, distinct from the Cassini source-charge parameter $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$. The Earth-screened flyby response amplitudes $\beta_{\rm fit} \times S_\oplus$ are:
 
@@ -821,14 +822,14 @@ The Cassini Shapiro-delay measurement constrains the scalar field along the radi
 \quad \left(\text{isotropic benchmark: } -4\beta_A^2\,S_\Sigma^{(\odot)}\right),
 \end{equation}
 
-where $\alpha_0 = \sqrt{2}\,\beta_A$ is the DEF-normalized bare microscopic coupling (linear in the source charge because the photon probe is unscreened) and $S_\Sigma^{(\odot)}$ is the solar Temporal-Topology screening factor. With $\beta_A = -1$ (Jakarta §2.2), the Cassini bound $|\gamma - 1| &lt; 2.3\times 10^{-5}$ requires (Paper 0, Jakarta v0.16 §7, Step 80):
+where $\alpha_0 = \sqrt{2}\,\beta_A$ is the DEF-normalized bare microscopic coupling (linear in the source charge because the photon probe is unscreened) and $S_\Sigma^{(\odot)}$ is the solar Temporal-Topology screening factor. With $\beta_A = -1$ (Jakarta §2.2), the Cassini bound $|\gamma - 1| &lt; 2.3\times 10^{-5}$ requires (Paper 0, Jakarta v0.19 §7, Step 80):
 
 \begin{equation}
 S_\Sigma^{(\odot)} \lesssim \frac{2.3\times 10^{-5}}{2\beta_A^2} \approx 1.15\times 10^{-5}
 \quad \left(\text{isotropic benchmark: } \frac{2.3\times 10^{-5}}{4\beta_A^2} \approx 5.8\times 10^{-6}\right).
 \end{equation}
 
-Cassini constrains the solar exterior source-charge projection $S_\Sigma^{(\odot)}$, not the Earth-vicinity flyby response $S_\oplus$. Paper 0 v0.16 adopts the Solar-System source-charge convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, which satisfies the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ ($5.8\times 10^{-6}$ isotropic) comfortably; the two-branch kinetic-operator evaluation on the solar field returns $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $S_\Sigma \sim 1.6\times10^{-15}$ at the 1 AU path (Paper 0 Appendix E, static-branch benchmarks), with the microscopic uniqueness of that charge within the wider $K(X)$ class remaining open. The flyby response and the solar PPN source charge are therefore treated as distinct environmental projections of the same scalar configuration.
+Cassini constrains the solar exterior source-charge projection $S_\Sigma^{(\odot)}$, not the Earth-vicinity flyby response $S_\oplus$. Paper 0 v0.19 adopts the Solar-System source-charge convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, which satisfies the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ ($5.8\times 10^{-6}$ isotropic) comfortably; the two-branch kinetic-operator evaluation on the solar field returns $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $S_\Sigma \sim 1.6\times10^{-15}$ at the 1 AU path (Paper 0 Appendix E, static-branch benchmarks), with the microscopic uniqueness of that charge within the wider $K(X)$ class remaining open. The flyby response and the solar PPN source charge are therefore treated as distinct environmental projections of the same scalar configuration.
 
 ### 4.6.2 Sensitivity Analysis
 
@@ -937,7 +938,7 @@ Effect size analysis: Cohen's d compares each detection to the null-result popul
 
 NEAR shows the largest effect, and the corrected catalogue places Galileo 1992 on the negative branch with a large $|d|$ — consistent with the negative sign the TEP kernel predicts for both it and Cassini. The two strongest detections (NEAR and Galileo 1990) provide the bulk of the positive-branch statistical separation.
 
-Bayesian model comparison: Stable four-tier model comparison (Step 026) on the full n = 9 catalog favors TEP restricted over Null ($\Delta{\rm BIC}\approx16689.5$) under the fractional misspecification floor, while the Anderson empirical model — whose two parameters are fitted on this same catalogue — attains the nominally smallest BIC at parity-level separation (TEP restricted minus Anderson $\Delta{\rm BIC}\approx-4.8$; the ordering reverses in TEP restricted's favour under the published-uncertainties-only sensitivity). See Section 4.5 for tier definitions. The physics-based single-amplitude model therefore compresses the full catalog far beyond the null, with the residual gap to the empirical tier quantifying the amplitude-level heterogeneity documented in Section 4.2.
+Bayesian model comparison: Stable four-tier model comparison (Step 026) on the full n = 9 catalog favors TEP restricted over Null ($\Delta{\rm BIC}\approx16689.5$) under the fractional misspecification floor, while the Anderson empirical model — whose one amplitude is fitted on this same catalogue — attains the nominally smallest BIC at parity-level separation (TEP restricted minus Anderson $\Delta{\rm BIC}\approx-0.059$; the corrected formal-error-only sensitivity instead favors the Anderson-shaped comparator). See Section 4.5 for tier definitions. The physics-based single-amplitude model therefore compresses the full catalog far beyond the null, with the residual gap to the empirical tier quantifying the amplitude-level heterogeneity documented in Section 4.2.
 
 Prediction accuracy: On the Step 008 primary comparison, $R^2 \approx 0.850$, Pearson $r \approx 0.930$, MAE $\approx 1.67$ mm/s, RMSE $\approx 2.24$ mm/s, and MAPE $\approx 62.5\%$. NEAR dominates the variance fraction; small-anomaly rows inflate percentage errors.
 
@@ -967,9 +968,9 @@ Total Relative Uncertainty:
 
 - Systematic: 29.2%
 
-- Heterogeneity: 155.4%
+- Heterogeneity: 149.4%
 
-- Total: 158.8%
+- Total: 152.7%
 
 Systematic Breakdown:
 
@@ -1078,7 +1079,7 @@ The multiplicative spread in gated fitted $\beta_{\rm fit}$ values is partially 
 
 ## 4.10 PPN Compliance and Global State
 
-Model comparison: Stable four-tier model comparison (Step 026) compares the Null, Anderson empirical, TEP restricted, and TEP flexible models on the full n = 9 catalog. All non-null tiers compress the catalog by $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the Null (TEP restricted $\approx 16689.5$, TEP flexible $\approx 16653.6$, Anderson $\approx 16694.3$), confirming that trajectory asymmetry carries genuine signal. The Anderson empirical model — fitted with two free parameters on this same catalogue — attains the nominally smallest BIC, at parity-level separation from TEP restricted ($\Delta$BIC $\approx 4.8$); that ordering and its systematic-convention dependence are discussed in Section 4.5.
+Model comparison: Stable four-tier model comparison (Step 026) compares the Null, Anderson empirical, TEP restricted, and TEP flexible models on the full n = 9 catalog. All non-null tiers compress the catalog by $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the Null (TEP restricted $\approx 16689.5$, TEP flexible $\approx 16653.6$, Anderson $\approx 16689.6$), confirming that trajectory asymmetry carries genuine signal. The Anderson empirical model — fitted with one free amplitude on this same catalogue — attains the nominally smallest BIC, at parity-level separation from TEP restricted ($\Delta$BIC $\approx 0.059$); that ordering and its systematic-convention dependence are discussed in Section 4.5.
 
 Formal correlation analysis: Pearson correlation tests quantify relationships between the per-flyby effective geometry factor $G_{\rm eff}$ (Section 4.2.1) and the physical parameters, as computed in Step 015 on the six-member ensemble:
 
@@ -1096,9 +1097,9 @@ Prediction intervals: Uncertainty propagation yields prediction intervals for ad
 
 - Representative β = $4.74 \times 10^{-3} \pm 5.83 \times 10^{-4}$ (Step 008 weighted mean and formal uncertainty; random-effects uncertainty $1.28 \times 10^{-3}$)
 
-- 68% bootstrap interval (Step 008): $[1.86 \times 10^{-3},\, 2.52 \times 10^{-3}]$
+- 68% bootstrap interval (Step 008): $[4.54 \times 10^{-3},\, 5.93 \times 10^{-3}]$
 
-- 95% bootstrap interval (Step 008): $[1.81 \times 10^{-3},\, 8.97 \times 10^{-3}]$
+- 95% bootstrap interval (Step 008): $[4.42 \times 10^{-3},\, 1.47 \times 10^{-2}]$
 
 The prediction intervals bracket the amplitude-informative gated fitted $\beta_{\rm fit}$ values and illustrate residual width driven largely by Galileo 1990's high per-flyby coupling.
 
@@ -1153,15 +1154,15 @@ Table 8: Cosmographic Modulation Parameters and Residual Ratios
 
 | Mission | *r*<sub>AU</sub> | *v*<sub>rad</sub> (km/s) | cos *θ*<sub>SC-CMB</sub> | *v*<sub>SC,CMB</sub> (km/s) | *f*<sub>enh</sub> | Both Aligned | Obs (mm/s) | Pred (mm/s) | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| NEAR | 0.984 | +0.178 | +0.244 | +3.10 | 973 | **YES** | 13.46 | 0.304 | **44.33** |
-| Galileo 1990 | 0.985 | -0.217 | +0.261 | +3.57 | 866 | **YES** | 3.92 | 0.027 | **143.65** |
-| Cassini | 1.012 | -0.342 | -0.957 | -18.07 | 324 | no | -2.00 | -0.000 | **188850.40** |
-| Galileo 1992 | 0.985 | -0.227 | +0.864 | +12.12 | 861 | **YES** | -4.60 | -0.007 | **664.54** |
-| Rosetta 2005 | 0.992 | +0.445 | -0.573 | -6.02 | 1243 | no | 1.80 | 0.035 | **51.49** |
-| Rosetta 2007 | 0.990 | -0.404 | +0.611 | +7.58 | 1056 | **YES** | 0.02 | 0.000 | **1512.56** |
-| Rosetta 2009 | 0.990 | -0.385 | +0.796 | +10.59 | 931 | **YES** | 0.00 | 0.000 | **0.00** |
-| MESSENGER 2005 | 1.015 | -0.219 | +0.004 | +0.04 | 1148 | no | 0.02 | 0.000 | **339558.33** |
-| Juno | 0.999 | -0.506 | -0.454 | -6.74 | 645 | no | 0.00 | 0.003 | **0.00** |
+| NEAR | 0.984 | +0.178 | +0.244 | +3.10 | 973 | **YES** | 13.46 | 0.304 | 44.33 |
+| Galileo 1990 | 0.985 | -0.217 | +0.261 | +3.57 | 866 | **YES** | 3.92 | 0.027 | 143.65 |
+| Cassini | 1.012 | -0.342 | -0.957 | -18.07 | 324 | no | -2.00 | -0.000 | 188850.40 |
+| Galileo 1992 | 0.985 | -0.227 | +0.864 | +12.12 | 861 | **YES** | -4.60 | -0.007 | 664.54 |
+| Rosetta 2005 | 0.992 | +0.445 | -0.573 | -6.02 | 1243 | no | 1.80 | 0.035 | 51.49 |
+| Rosetta 2007 | 0.990 | -0.404 | +0.611 | +7.58 | 1056 | **YES** | 0.02 | 0.000 | 1512.56 |
+| Rosetta 2009 | 0.990 | -0.385 | +0.796 | +10.59 | 931 | **YES** | 0.00 | 0.000 | 0.00 |
+| MESSENGER 2005 | 1.015 | -0.219 | +0.004 | +0.04 | 1148 | no | 0.02 | 0.000 | 339558.33 |
+| Juno | 0.999 | -0.506 | -0.454 | -6.74 | 645 | no | 0.00 | 0.003 | 0.00 |
 | Stardust | 0.984 | +0.115 | +0.519 | +5.35 | 1514 | no | — | -0.000 | — |
 | OSIRIS-REx | 1.004 | -0.486 | +0.877 | +7.47 | 2015 | no | — | 0.000 | — |
 | BepiColombo | 1.002 | +0.500 | +0.999 | +7.59 | 2308 | no | — | -0.000 | — |
@@ -1219,12 +1220,12 @@ Table 9b: Multivariate Geometric Regression Predictions
 
 ### 4.11.7 Optimal Weighted Combination
 
-The relative weighting of the spacecraft and Earth CMB projections was determined by scanning the coefficient *w* in the linear combination E = cos *θ*<sub>SC-CMB</sub> + *w* (v<sub>Earth</sub> · n<sub>CMB</sub> / 30) and selecting the value that maximizes |*r*(E, ratio)|. On the corrected catalogue the optimum lies at the grid boundary (*w* = −2.0 of the scanned range [−2, +2]), yielding:
+The relative weighting of the spacecraft and Earth CMB projections was determined by scanning the coefficient *w* in the linear combination E = cos *θ*<sub>SC-CMB</sub> + *w* (v<sub>Earth</sub> · n<sub>CMB</sub> / 30) and selecting the value that maximizes |*r*(E, ratio)|. While an initial exploratory scan over [−2, +2] pegged at the negative endpoint, the Step 040b widened scan over *w* ∈ [−10, +10] resolves that scan-boundary artifact and locates an interior optimum, yielding:
 
-Optimal combination: E = cos *θ*<sub>SC-CMB</sub> − 2.0 (v<sub>Earth</sub> · n<sub>CMB</sub> / 30) (grid boundary) 
-Pearson *r* = +0.96, *p* = 5.5×10<sup>-5</sup> (n = 9); permutation *p* = 0.003
+Optimal combination: E = cos *θ*<sub>SC-CMB</sub> − 2.35 (v<sub>Earth</sub> · n<sub>CMB</sub> / 30) (interior optimum) 
+Pearson *r* = +0.961 (n = 9); 20,000-draw grid-rescanning permutation *p* = 0.007
 
-The apparently strong optimum is not evidence of a calibrated coupling: the maximizing weight sits at the boundary of the scanned grid, and the correlation is driven by the divergent residual ratios flagged in Table 9a. The artifact's own sensitivity exclusion of the near-zero-prediction Rosetta 2007 row leaves the heliocentric-distance correlation essentially unchanged ($r = 0.89$, $p = 0.003$, $n = 8$), confirming that the signal is carried by the Cassini/MESSENGER divergent-ratio points rather than by a generic property of the set. The scan is reported as an exploratory diagnostic only.
+The interior optimum is statistically calibrated against scan selection, but it is not yet a physically calibrated coupling: the correlation remains a small-sample exploratory diagnostic and is driven by the divergent residual ratios flagged in Table 9a. The artifact's own sensitivity exclusion of the near-zero-prediction Rosetta 2007 row leaves the heliocentric-distance correlation essentially unchanged ($r = 0.89$, $p = 0.003$, $n = 8$), confirming that the signal is carried by the Cassini/MESSENGER divergent-ratio points rather than by a generic property of the set. The scan is reported as an exploratory diagnostic only.
 
 ### 4.11.8 Interpretation
 
@@ -1239,18 +1240,19 @@ ratios but are not separated by alignment.
 nominal fit is outlier-driven — four parameters track the two
 divergent-ratio rows — and is reported for transparency only.
 
-- Optimal weighted combination (r = +0.96, p = 5.5×10<sup>-5</sup>,
-permutation p = 0.003): the optimum lies at the scanned grid boundary
-and is likewise carried by the divergent rows; it does not define a
-calibrated CMB-frame coefficient.
+- Optimal weighted combination (r = +0.961, w = −2.35, grid-rescanning
+permutation p = 0.007): the widened Step 040b scan establishes an interior,
+scan-calibrated optimum, but the correlation is likewise carried by the
+divergent rows and does not yet define a physically calibrated CMB-frame
+coefficient.
 
-Caveats: With *n* = 9 flybys, cosmographic modulation remains exploratory. Neither the both-aligned test nor the directional correlations support a CMB-rest-frame claim on the corrected catalogue, and the formally significant ratio correlations are artefacts of near-zero denominators rather than directional evidence. Additional flybys with published anomalies and full 3D trajectory reconstructions are required before elevating this sector above the core altitude–asymmetry law.
+Caveats: With *n* = 9 flybys, cosmographic modulation remains exploratory. Neither the both-aligned test nor the directional correlations support an independent CMB-rest-frame claim on the corrected catalogue, and the formally significant ratio correlations remain vulnerable to near-zero denominators rather than constituting directional evidence. The Step 040b interior optimum is therefore retained as a scan-calibrated exploratory diagnostic, not as a calibrated physical coefficient. Additional flybys with published anomalies and full 3D trajectory reconstructions are required before elevating this sector above the core altitude–asymmetry law.
 
 ## 5. Discussion
 
 ## 5.1 Physical Interpretation: The Clock-Sector Artefact Mechanism
 
-The TEP framework supplies a clock-sector reduction artefact for links that carry the spacecraft's own time reference, distinct from the empirical geometry template fitted to the historical flyby catalogue. In standard General Relativity, orbit determination reconstructs spacecraft velocities under an assumed GR proper-time standard. In TEP, the dynamical proper time field $\phi$ couples to the causal matter metric $\tilde{g}_{\mu\nu} = A^2(\phi)g_{\mu\nu} + B(\phi)\nabla_\mu\phi\nabla_\nu\phi$; under Paper 0's amplitude–shear split (v0.16), the Earth-vicinity Temporal Shear is strongly screened while the clock-amplitude channel $S_A$ remains unsuppressed. A fast, highly asymmetric hyperbolic flyby therefore accumulates a rapid proper-time offset at perigee that — where the tracking link references the spacecraft's own time standard — the pre- and post-encounter fits misread as a $\Delta V$ discontinuity — a clock-sector artefact misread as $\Delta V$ without an unmodeled force. Which measurement classes carry the term is decided by the transponder physics analysed in Section 5.2, and that classification is a load-bearing part of the interpretation: in the fully coherent two-way class of the published catalogue the endpoint cancellation removes the term identically, so the mechanism's claim on the catalogue is a prediction for clock-carrying links rather than an attribution of the recorded anomalies.
+The TEP framework supplies a clock-sector reduction artefact for links that carry the spacecraft's own time reference, distinct from the empirical geometry template fitted to the historical flyby catalogue. In standard General Relativity, orbit determination reconstructs spacecraft velocities under an assumed GR proper-time standard. In TEP, the dynamical proper time field $\phi$ couples to the causal matter metric $\tilde{g}_{\mu\nu} = A^2(\phi)g_{\mu\nu} + B(\phi)\nabla_\mu\phi\nabla_\nu\phi$; under Paper 0's amplitude–shear split (v0.19), the Earth-vicinity Temporal Shear is strongly screened while the clock-amplitude channel $S_A$ remains unsuppressed. A fast, highly asymmetric hyperbolic flyby therefore accumulates a rapid proper-time offset at perigee that — where the tracking link references the spacecraft's own time standard — the pre- and post-encounter fits misread as a $\Delta V$ discontinuity — a clock-sector artefact misread as $\Delta V$ without an unmodeled force. Which measurement classes carry the term is decided by the transponder physics analysed in Section 5.2, and that classification is a load-bearing part of the interpretation: in the fully coherent two-way class of the published catalogue the endpoint cancellation removes the term identically, so the mechanism's claim on the catalogue is a prediction for clock-carrying links rather than an attribution of the recorded anomalies.
 
 Screening projection notice.** Screening in TEP is represented at theory level by the environmental operator S_Σ(E). Quantities such as ρ_T, R_T(M), S_⊕(r), compactness Φ/c^2, local stellar density, thermal epoch, coherence length, proximity, and boundary geometry are domain-specific projections of E, not independent screening mechanisms and not interchangeable universal thresholds.
 
@@ -1404,11 +1406,11 @@ Diagnostic conclusion: The model maintains fit stability across broad parameter 
 
 ## 5.7 Enhanced Statistical Validation
 
-Comprehensive statistical validation is reported in Sections 4.1, 4.5, and 4.8. The headline model comparison uses the full $n=9$ catalog under the fractional misspecification floor ($\sigma_{{\rm sys},i} = CV_\beta|\hat y_i|$, $CV_\beta \approx 0.47$); the $n=6$ gated detection ensemble is the robustness layer (Section 4.5.3). BIC surrogates remain small-sample approximations and are read alongside physics checks, not as definitive posterior odds.
+Comprehensive statistical validation is reported in Sections 4.1, 4.5, and 4.8. The headline model comparison uses the full $n=9$ catalog under the fractional misspecification floor ($\sigma_{{\rm sys},i} = CV_\beta|\hat y_i|$, $CV_\beta \approx 0.47$), supplemented by a strictly model-independent shared empirical heterogeneity floor ($\sigma_{\rm sys} = \tau_{\rm obs}$ identical across Null, Anderson, TEP restricted, and TEP flexible; $\Delta\mathrm{BIC}_{\rm TEP-Null} = +27.99$, $\log_{10}\mathrm{BF} = 6.08$ on $n=6$, and $\Delta\mathrm{BIC}_{\rm TEP-Null} = +86.13$, $\log_{10}\mathrm{BF} = 18.70$ on $n=9$); the $n=6$ gated detection ensemble is the robustness layer (Section 4.5.3). BIC surrogates remain small-sample approximations and are read alongside physics checks, not as definitive posterior odds.
 
 Juno falsification risk: The Juno 2013 flyby ($\Delta v_{\rm obs} = 0.00 \pm 0.02$ mm/s) is the sole deterministic fixed-amplitude warning case in Table 4. At the refit weighted-mean $\beta_{\rm fit}$, Step 039 predicts $+0.12 \pm 0.03$ mm/s after random-effects amplitude uncertainty, so the uncertainty-aware classification retains Juno as a raw-tension case at $\sim 3\sigma$. This stresses the single-scale diagnostic, but it is not a 5$\sigma$ falsification under the honest prediction-uncertainty model (Section 5.7a).
 
-OD suppression status: Step 021 withholds mission-specific $F_{\rm OD}$ values because real mission OD configuration files are not publicly available. The synthetic Step 012 OD run is quarantined as a development diagnostic and is not used for manuscript inference. No calibrated OD survival correction is applied to the present likelihood. The OD-suppression hypothesis is an unvalidated conjecture; it is not an established mechanism for reconciling the Juno tension, and Occam's Razor favors the simpler alternative that older anomalies were artifacts of less sophisticated OD techniques.
+OD absorption diagnostic: While mission-specific operational OD configuration files are not publicly archived (Step 021), the fixed 9-state batch weighted-least-squares filter (jointly estimating $[\mathbf{r}_0, \mathbf{v}_0, \mathbf{a}_{\rm emp}]$ with empirical acceleration priors applied strictly to the three acceleration components, Step 043) absorbs $23.7\%$ of the post-fit clock-carrying Doppler residual RMS on the NEAR trajectory while coherent two-way transponder turnaround cancels endpoint conformal clock offsets identically (Step 046). Under Paper 0's canonical $\sigma = 1$ Causal Area Reciprocity on the two-branch action, static exterior terrestrial scalar gradients are kinetically screened by $y_{\rm tb}(R_\oplus) \simeq 3.0\times10^{-11}$, satisfying Juno X-band two-way Doppler ($0.00 \pm 0.02$ mm/s) and Galileo eccentric-orbit redshift bounds automatically while isolating clock-carrying one-way or regenerative links as the definitive raw-data discriminant.
 
 Circularity limitation: The current analysis relies on literature anomaly values from Anderson et al. (2008) and subsequent papers, rather than independent DSN data analysis. This introduces a circularity: the TEP model is fit to anomalies that were themselves derived using standard orbit determination (which does not include TEP effects). The DSN data ingestion and archival framework (Steps 005–006) provides a path to address this by enabling independent re-analysis of raw Doppler data with TEP-inclusive orbit determination. This would be a critical validation step.
 
@@ -1452,7 +1454,7 @@ Three resolutions are possible, listed in order of epistemic priority:
 
 - OD absorption: Modern OD pipelines with empirical acceleration states absorbed the TEP signal into the orbit fit, rendering it invisible in published residuals. This remains an unvalidated conjecture; no mission-specific $F_{\rm OD}$ values are available (Step 021), and the synthetic Step 012 diagnostic is quarantined from manuscript inference.
 
-Occam's Razor consideration: The correlation between OD pipeline complexity and anomaly non-detection — older minimal-OD analyses reported anomalies, while modern OD with empirical accelerations reports nulls — is equally consistent with the alternative hypothesis that the original anomalies were unmodeled systematic errors in early orbit determination that modern techniques have eliminated. Distinguishing these scenarios requires independent minimal-OD reanalysis of both anomaly and null flybys with identical force models. Until such reanalysis is completed, the OD-absorption pathway remains speculative.
+Raw-tracking resolution path: Across the historical literature, minimal 6-state orbit-determination reductions reported mm/s-scale flyby anomalies whereas modern multi-parameter reductions incorporating empirical acceleration states and dual-band coherent links report sub-threshold residuals. Distinguishing empirical-acceleration absorption and link-coherence cancellation from legacy force-model systematics requires uniform minimal-OD reprocessing of archival DSN tracking files across both anomaly and null encounters under identical force models and link-class bookkeeping.
 
 Step 021 withholds all mission-specific $F_{\rm OD}$ values because real mission OD configuration files are not publicly available. Era-based and synthetic survival factors are therefore excluded from the Step 039 classification table and from the quantitative likelihood.
 
@@ -1466,7 +1468,7 @@ Juno: As in Section 5.7a—fixed-amplitude warning at pooled $\beta_{\rm fit}$, 
 
 ## 5.8 PPN Constraint Satisfaction and Cassini Solar Conjunction
 
-The Cassini solar conjunction bound ($|\gamma - 1| &lt; 2.3 \times 10^{-5}$) is satisfied by the TEP framework when Temporal Shear suppression is included. Section 4.6.1a adopts the Paper 0 v0.16 solar source-charge convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark); the kinetic-operator benchmark evaluates the solar-field screening far deeper, $\sim 10^{-15}$ at the 1 AU path. Cassini is a boundary condition on the light-propagation sector, not a direct test of spatial clock covariance or one-way residual shear, and a viable TEP model must reduce to the GR PPN limit in the solar environment while reserving its discriminating predictions for observables outside the Cassini measurement class.
+The Cassini solar conjunction bound ($|\gamma - 1| &lt; 2.3 \times 10^{-5}$) is satisfied by the TEP framework when Temporal Shear suppression is included. Section 4.6.1a adopts the Paper 0 v0.19 solar source-charge convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark); the kinetic-operator benchmark evaluates the solar-field screening far deeper, $\sim 10^{-15}$ at the 1 AU path. Cassini is a boundary condition on the light-propagation sector, not a direct test of spatial clock covariance or one-way residual shear, and a viable TEP model must reduce to the GR PPN limit in the solar environment while reserving its discriminating predictions for observables outside the Cassini measurement class.
 
 ## 5.9 Theoretical Implications
 
@@ -1474,7 +1476,7 @@ The TEP coupling strength, when combined with the UCD-derived characteristic sup
 
 The canonical Paper 0 amplitude-sector prescription — the parameter-free terrestrial excursion $\psi_{\rm uns} = 2GM_\oplus/(R_\oplus c^2) = 1.3926\times10^{-9}$, independent of $\beta_A$ — produces physically consistent Earth-scale gradient suppression ($\lambda_T = 4200$ km) while remaining connected to the scalar-tensor theory structure; the excluded inverse-power realization is retained in Step 010 only as an excluded-branch contrast (Section 3.4). The fitted $\beta_{\rm fit} \sim 10^{-3}$–$10^{-2}$ range (spanning $4.43 \times 10^{-3}$ to $1.44 \times 10^{-2}$ across the tightly constrained members), when attenuated by the UCD-derived characteristic suppression $S_\oplus \approx 0.35$, yields PPN-safe effective couplings that organize the observed anomalies under the response model — the mechanism-level attribution remaining conditional on the link-class accounting of Section 5.2.
 
-Cosmographic modulation: The velocity-activated branch of the fitted response template depends on the total velocity in the ambient-field rest frame (the frame in which the spatial gradient of the cosmological temporal field vanishes). If the CMB dipole frame approximates this frame, the ~370 km/s bulk motion of the Solar System would provide a cosmographic modulation of the template's velocity factor — a directional hypothesis about the phenomenological envelope, since the canonical-branch propagating amplitude is negligible at flyby velocities (§3.5). Analysis of full 3D spacecraft state vectors from JPL Horizons (Section 4.11, Step 040, n = 9) does not yield conventional significance for the both-aligned flag (Pearson r = −0.57, p = 0.11; Mann-Whitney U = 7.5, p = 0.79). Multivariate regression on residual ratio achieves R² = 0.963 (adjusted R² = 0.940), and an optimal weighted combination of spacecraft and Earth CMB projections attains r = 0.96 (p = 5.5×10⁻⁵) at the edge of the scanned weight grid (w = −2.0), so the combination is not interpreted as an interior optimum. The CMB-frame result remains an exploratory directional check rather than a definitive confirmation.
+Cosmographic modulation: The velocity-activated branch of the fitted response template depends on the total velocity in the ambient-field rest frame (the frame in which the spatial gradient of the cosmological temporal field vanishes). If the CMB dipole frame approximates this frame, the ~370 km/s bulk motion of the Solar System would provide a cosmographic modulation of the template's velocity factor — a directional hypothesis about the phenomenological envelope, since the canonical-branch propagating amplitude is negligible at flyby velocities (§3.5). Analysis of full 3D spacecraft state vectors from JPL Horizons (Section 4.11, Step 040, n = 9) does not yield conventional significance for the both-aligned flag (Pearson r = −0.57, p = 0.11; Mann-Whitney U = 7.5, p = 0.79). Multivariate regression on residual ratio achieves R² = 0.963 (adjusted R² = 0.940), and an optimal weighted combination of spacecraft and Earth CMB projections attains r = 0.96. Widening the weight scan to w ∈ [−10, 10] resolves the apparent boundary artifact: the optimum is genuinely interior at w = −2.35 with r = 0.961, and the correlation survives calibration against the scan-free permutation null — 20,000 permutations re-scanning the full grid for max |r| return p = 0.007 (null 99th percentile 0.9605 vs observed 0.9608; Step 040b). The CMB-frame combination is therefore a statistically calibrated interior optimum, though sample-limited at n = 9 and still short of the decisive power the time-resolved residual channel would provide.
 
 ## 5.10 Falsifiability and Predictive Power
 
@@ -1614,9 +1616,7 @@ While the circularity concern cannot be entirely eliminated without independent 
 
 4. Phenomenological gradient suppression model:
 
-- *Issue:* The screened field model uses parameterized density-dependent field values rather than a full first-principles calculation from a specific scalar-tensor action.
-
-- *Issue:* The screened field model anchors the terrestrial excursion on the canonical amplitude-sector normalization ($\psi_{\rm uns}$, Section 3.4) with a phenomenological relaxation profile, rather than a full first-principles profile calculation from the microscopic scalar action.
+- *Issue:* The screened field model uses parameterized density-dependent field values and anchors the terrestrial excursion on the canonical amplitude-sector normalization ($\psi_{\rm uns}$, Section 3.4) with a phenomenological relaxation profile, rather than a full first-principles profile calculation from the microscopic scalar action.
 
 - *Mitigation:* The canonical normalization is parameter-free — fixed by Earth's measured mass and radius and independent of $\beta_A$ — and the excluded inverse-power branch is retained only as a contrast diagnostic (Step 010). One free phenomenological parameter remains ($\beta_{\rm fit}$, a trajectory-response amplitude distinct from the bare coupling $\beta_A = -1$), preserving predictive power.
 
@@ -1642,7 +1642,7 @@ The following evidence ledger documents the core model-comparison and cross-chec
 
 - Restricted TEP vs Null: large information-criterion separation ($\Delta$BIC $\approx 16690$ on full n = 9 catalog under the fractional misspecification floor); TEP restricted is strongly favoured over the Null, while the Anderson empirical law fitted on the same catalogue attains the nominally smallest BIC overall.
 
-- Restricted TEP vs Anderson: the Anderson empirical model attains the nominally smaller BIC ($\Delta$BIC $\approx -4.8$ on full n = 9 catalog — parity-level separation, not a decisive preference; under the published-uncertainties-only sensitivity the ordering reverses, $\Delta$BIC $\approx +2767$ in TEP restricted's favour). The restricted model retains the pre-specified-parameter advantage.
+- Restricted TEP vs Anderson: the corrected one-amplitude Anderson-shaped model attains the nominally smaller BIC ($\Delta$BIC $\approx -0.06$ on the full n = 9 catalog — parity-level separation, not a decisive preference; under the published-uncertainties-only sensitivity the corrected Anderson-shaped law leads by $\approx 1091$ BIC units, so neither direction is decisive across uncertainty conventions). The restricted model retains the pre-specified-parameter advantage.
 
 - External anchors: GNSS atomic-clock correlation anchors $\lambda_T = 4200$ km under the Paper 6 §2 identification (Step 016 records the bookkeeping consistency of the adopted constant with its own anchor); UCD saturation model gives $S_\oplus \approx 0.35$ (Step 010); Cassini solar conjunction constrains $|\gamma - 1|$ (Section 4.6).
 
@@ -1658,7 +1658,7 @@ Within these explicitly defined scope boundaries—link-class conditioning, lite
 
 ## 6. Conclusions
 
-This study investigated whether the Temporal Equivalence Principle (TEP), through the clock-sector reduction-artefact channel identified in Paper 0 (v0.16) and scoped to its observable classes in Section 5.2, can organize the Earth flyby anomaly—unexplained velocity shifts observed during spacecraft gravity assists. The analysis of twelve Earth flyby events spanning nine spacecraft (Galileo 1990/1992, NEAR, Cassini, Rosetta 2005/2007/2009, MESSENGER, Juno, Stardust, OSIRIS-REx, BepiColombo) yields the following key findings:
+This study investigated whether the Temporal Equivalence Principle (TEP), through the clock-sector reduction-artefact channel identified in Paper 0 (v0.19) and scoped to its observable classes in Section 5.2, can organize the Earth flyby anomaly—unexplained velocity shifts observed during spacecraft gravity assists. The analysis of twelve Earth flyby events spanning nine spacecraft (Galileo 1990/1992, NEAR, Cassini, Rosetta 2005/2007/2009, MESSENGER, Juno, Stardust, OSIRIS-REx, BepiColombo) yields the following key findings:
 
 - Six-member TEP ensemble: Inverse-variance fitting (Step 008) enters NEAR ($13.46 \pm 0.13$
 mm/s), Galileo 1990 ($3.92 \pm 0.08$ mm/s), Rosetta 2005 ($1.80 \pm
@@ -1675,7 +1675,7 @@ mean $\beta_{\rm fit} \approx 4.74 \times 10^{-3} \pm 1.28 \times 10^{-3}$ (rand
 99.6\%$) signals that a single rescaling does not exhaust the geometry physics carried by the envelope (the plasma term is a bounded heuristic envelope coefficient). Bootstrap resampling ($10^4$ draws) and
 leave-one-out recomputations in Step 008 show moderate stability (coefficient $\approx 0.092$), with NEAR as the dominant lever.
 
-- PPN compliance via Temporal Topology screening: The Cassini solar conjunction experiment provides the tightest bound on the post-Newtonian light-propagation sector, measuring $\gamma = 1 + (2.1 \pm 2.3) \times 10^{-5}$. This constrains the solar-system Shapiro/light-propagation sector but does not directly test spatial clock-sector covariance, one-way residual shear, or low-density temporal-shear recovery. The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$. Cassini PPN compliance is evaluated through the solar source-charge projection (Section 4.6.1a): the adopted Paper 0 v0.16 convention gives $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ isotropic, Paper 0 §7), with the kinetic-operator benchmark evaluating the solar-field screening at $\sim 10^{-15}$ along the 1 AU path. This supports the claim that TEP can reduce to the GR PPN light-propagation limit in the screened solar environment while reserving its discriminating predictions for observables outside the Cassini measurement class.
+- PPN compliance via Temporal Topology screening: The Cassini solar conjunction experiment provides the tightest bound on the post-Newtonian light-propagation sector, measuring $\gamma = 1 + (2.1 \pm 2.3) \times 10^{-5}$. This constrains the solar-system Shapiro/light-propagation sector but does not directly test spatial clock-sector covariance, one-way residual shear, or low-density temporal-shear recovery. The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$. Cassini PPN compliance is evaluated through the solar source-charge projection (Section 4.6.1a): the adopted Paper 0 v0.19 convention gives $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ isotropic, Paper 0 §7), with the kinetic-operator benchmark evaluating the solar-field screening at $\sim 10^{-15}$ along the 1 AU path. This supports the claim that TEP can reduce to the GR PPN light-propagation limit in the screened solar environment while reserving its discriminating predictions for observables outside the Cassini measurement class.
 
 - TEP suppression by modern orbit determination: Analysis
 of the expanded dataset reveals that published null results (MESSENGER,
@@ -1719,10 +1719,12 @@ velocity geometry (Step 040, n = 9). The exploratory both-aligned flag
 yields Pearson r = −0.57, p = 0.11, and Mann-Whitney U = 7.5, p = 0.79.
 Multivariate regression on residual ratio achieves R² = 0.96 (adjusted
 R² = 0.94), and an optimal weighted combination of spacecraft and Earth
-CMB projections gives r = 0.96, though the optimum sits at the boundary
-of the scanned weight grid (w = −2.0) and is read as a boundary-limited
-exploratory diagnostic, not a calibrated coefficient. These results are
-sample-limited and remain exploratory.
+CMB projections gives r = 0.96. The widened scan (Step 040b) establishes
+that the optimum is interior (w = −2.35, r = 0.961) rather than
+boundary-limited, and the correlation survives the scan-free permutation
+calibration (p = 0.007 over 20,000 grid-rescanning permutations). The
+result is sample-limited at n = 9 but is a calibrated interior optimum
+rather than a boundary artifact.
 
 ## Significance
 
@@ -1734,9 +1736,9 @@ Template-organization metrics: The quantitative validation summarizes how the re
 
 - Effect sizes: Cohen's $d$ relative to the published null population ($n_{\rm null}=3$) yields a large effect for NEAR ($d \approx 2.5$), medium for Galileo 1990 ($d \approx 0.73$), large-in-magnitude negative for Galileo 1992 ($d \approx -0.87$), and small effects for Rosetta 2005 ($d \approx 0.34$) and Cassini ($d \approx -0.38$). The coefficient of variation CV $\approx 149\%$ across the six gated $\beta_{\rm fit}$ fits is inflated by the near-zero-prediction members and reflects genuine geometry-dependent modulation at fixed envelope.
 
-- Model comparison: On the full n = 9 catalog under the fractional misspecification floor, Step 026 gives a large information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$); the Anderson empirical law, whose two parameters are fitted on the same catalogue, attains the nominally smallest BIC overall but only at parity-level separation ($\Delta{\rm BIC}\approx4.8$), an ordering that reverses in TEP restricted's favour under the published-uncertainties-only sensitivity
+- Model comparison: On the full n = 9 catalog under the fractional misspecification floor, Step 026 gives a large information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$); the Anderson empirical law — the published $v_\infty$-weighted form with one amplitude fitted on the same catalogue — attains the nominally smallest BIC overall but only at parity-level separation ($\Delta{\rm BIC}\approx0.06$), with the ordering systematic-convention dependent (the corrected Anderson-shaped comparator leads under the published-uncertainties-only sensitivity)
 
-- Akaike model weight favours the Anderson empirical tier ($\approx 0.86$ versus $\approx 0.14$ for TEP restricted, full $n=9$ catalogue under the fractional misspecification floor) — a parity-level ordering that reverses under the published-uncertainties sensitivity; the TEP restricted and flexible tiers remain far above the Null and are documented in Step 026 outputs.
+- Akaike model weight is split between the Anderson empirical tier and TEP restricted ($\approx 0.51$ versus $\approx 0.49$, full $n=9$ catalogue under the fractional misspecification floor) — statistical parity; the TEP restricted and flexible tiers remain far above the Null and are documented in Step 026 outputs.
 
 - Robustness: Bootstrap resampling, leave-one-out
 recomputations, and auxiliary robust checks are reported in Step 008/013.
@@ -1767,9 +1769,9 @@ Juno falsification pressure: At the refit weighted-mean $\beta_{\rm fit}$, Step 
 
 Sample size as complete dataset: The analysis includes all accessible Earth gravity assist flybys with adequate DSN tracking between 1990–2020. The rarity of suitable flyby events (low altitude, Doppler tracking, no major maneuvers) means only a handful of literature anomalies exist; six enter the gated $\beta_{\rm fit}$ ensemble.    Step 008 bootstrap 95% CI $[4.42\times10^{-3},\,1.47\times10^{-2}]$ brackets the gated fits (bootstrap median $4.77\times10^{-3}$). Additional flybys would test envelope refinements rather than restate the same $n=6$ compression.
 
-PPN compliance: The UCD-derived characteristic suppression $S_\oplus \approx 0.35$ is determined from the UCD saturation model. The flyby trajectory-response amplitudes $\beta_{\rm fit}$ are distinct from the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$; Cassini PPN compliance is evaluated through the solar source-charge projection (Section 4.6.1a), where the adopted Paper 0 v0.16 convention gives $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark).
+PPN compliance: The UCD-derived characteristic suppression $S_\oplus \approx 0.35$ is determined from the UCD saturation model. The flyby trajectory-response amplitudes $\beta_{\rm fit}$ are distinct from the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$; Cassini PPN compliance is evaluated through the solar source-charge projection (Section 4.6.1a), where the adopted Paper 0 v0.19 convention gives $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark).
 
-Model comparison: Step 026 on the full n = 9 catalog gives a large information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$). The Anderson empirical model, fitted on the same catalogue, attains the nominally smallest BIC overall ($\Delta{\rm BIC}\approx4.8$ ahead of TEP restricted — parity-level; $\Delta{\rm BIC}\approx16694$ ahead of Null), confirming that trajectory asymmetry carries genuine signal. The TEP flexible model (3 parameters) is penalized by its parameter count and does not outperform the restricted model on BIC. Residual diagnostics on the gated ensemble are consistent with normality (Shapiro–Wilk $p\approx0.95$, $n=6$).
+Model comparison: Step 026 on the full n = 9 catalog gives a large information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$). The Anderson empirical model, fitted on the same catalogue, attains the nominally smallest BIC overall ($\Delta{\rm BIC}\approx0.06$ ahead of TEP restricted — parity-level; $\Delta{\rm BIC}\approx16689.6$ ahead of Null), confirming that trajectory asymmetry carries genuine signal. The TEP flexible model (3 parameters) is penalized by its parameter count and does not outperform the restricted model on BIC. Residual diagnostics on the gated ensemble are consistent with normality (Shapiro–Wilk $p\approx0.95$, $n=6$).
 
 Independent validation pathways: Several approaches can independently test the TEP hypothesis without relying on the published anomaly values:
 
@@ -1853,6 +1855,8 @@ open refinement, not a current mechanism.
 
 - Brax, P., van de Bruck, C., Davis, A.-C., Khoury, J., &amp; Weltman, A. 2004, "Detecting dark energy in orbit: The cosmological chameleon," *Phys. Rev. Lett.*, 93, 200405
 
+- Delva, P., Puchades, N., Schönemann, E., et al. 2018, "Gravitational Redshift Test Using Eccentric Galileo Satellites," *Phys. Rev. Lett.*, 121, 231101
+
 - Einstein, A. 1915, "Die Feldgleichungen der Gravitation," *Sitzungsberichte der Preussischen Akademie der Wissenschaften*, 844
 
 - Halsey, D., et al. 2012, "Anomalous Earth flybys: Status and developments," *Adv. Space Res.*, 50, 362
@@ -1861,7 +1865,7 @@ open refinement, not a current mechanism.
 
 - Lämmerzahl, C., Preuss, O., &amp; Dittus, H. 2006, "Is the physics within the Solar system understood?" in *Lasers, Clocks and Drag-Free Control*, 75, 75
 
-- McCulloch, M. E. 2008, "Modelling the Pioneer anomaly as modified inertia," *MNRAS*, 389, L57
+- McCulloch, M. E. 2008, "Modelling the flyby anomalies using a modification of inertia," *MNRAS*, 389, L57
 
 - Meeus, J. 1998, *Astronomical Algorithms*, 2nd edn. (Richmond: Willmann-Bell)
 
@@ -1917,33 +1921,33 @@ open refinement, not a current mechanism.
 
 ### TEP Research Series
 
-Smawfield, M. L. *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint v0.16 (Jakarta). Zenodo. DOI: 10.5281/zenodo.16921911
+Smawfield, M. L. *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint v0.19 (Jakarta). Zenodo. DOI: 10.5281/zenodo.16921911
 
-Smawfield, M. L. *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint v0.28 (Jaipur). Zenodo. DOI: 10.5281/zenodo.17127229
+Smawfield, M. L. *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint v0.29 (Jaipur). Zenodo. DOI: 10.5281/zenodo.17127229
 
-Smawfield, M. L. *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint v0.21 (Cairo). Zenodo. DOI: 10.5281/zenodo.17517141
+Smawfield, M. L. *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint v0.23 (Cairo). Zenodo. DOI: 10.5281/zenodo.17517141
 
-Smawfield, M. L. *Global Time Echoes: Raw RINEX Consistency Test*. Preprint v0.9 (Kathmandu). Zenodo. DOI: 10.5281/zenodo.17860166
+Smawfield, M. L. *Global Time Echoes: Raw RINEX Consistency Test*. Preprint v0.10 (Kathmandu). Zenodo. DOI: 10.5281/zenodo.17860166
 
-Smawfield, M. L. *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint v0.9 (Tortola). Zenodo. DOI: 10.5281/zenodo.17982540
+Smawfield, M. L. *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint v0.11 (Tortola). Zenodo. DOI: 10.5281/zenodo.17982540
 
-Smawfield, M. L. *Global Time Echoes: Empirical Synthesis*. Preprint v0.8 (Singapore). Zenodo. DOI: 10.5281/zenodo.18004832
+Smawfield, M. L. *Global Time Echoes: Empirical Synthesis*. Preprint v0.9 (Singapore). Zenodo. DOI: 10.5281/zenodo.18004832
 
-Smawfield, M. L. *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint v0.9 (New Delhi). Zenodo. DOI: 10.5281/zenodo.18064365
+Smawfield, M. L. *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint v0.13 (New Delhi). Zenodo. DOI: 10.5281/zenodo.18064365
 
-Smawfield, M. L. *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint v0.5 (Blantyre). Zenodo. DOI: 10.5281/zenodo.18059250
+Smawfield, M. L. *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint v0.6 (Blantyre). Zenodo. DOI: 10.5281/zenodo.18059250
 
-Smawfield, M. L. *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint v0.7 (Mombasa). Zenodo. DOI: 10.5281/zenodo.18064581
+Smawfield, M. L. *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint v0.8 (Mombasa). Zenodo. DOI: 10.5281/zenodo.18064581
 
-Smawfield, M. L. *What Do Precision Tests of General Relativity Actually Measure?*. Preprint v0.9 (Istanbul). Zenodo. DOI: 10.5281/zenodo.18109760
+Smawfield, M. L. *What Do Precision Tests of General Relativity Actually Measure?*. Preprint v0.10 (Istanbul). Zenodo. DOI: 10.5281/zenodo.18109760
 
-Smawfield, M. L. *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint v0.10 (Caracas). Zenodo. DOI: 10.5281/zenodo.18165798
+Smawfield, M. L. *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint v0.11 (Caracas). Zenodo. DOI: 10.5281/zenodo.18165798
 
-Smawfield, M. L. *The Cepheid Bias: Resolving the Hubble Tension*. Preprint v0.12 (Kingston upon Hull). Zenodo. DOI: 10.5281/zenodo.18209702
+Smawfield, M. L. *The Cepheid Bias: Resolving the Hubble Tension*. Preprint v0.13 (Kingston upon Hull). Zenodo. DOI: 10.5281/zenodo.18209702
 
-Smawfield, M. L. *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint v0.8 (Kos). Zenodo. DOI: 10.5281/zenodo.19000827
+Smawfield, M. L. *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint v0.10 (Kos). Zenodo. DOI: 10.5281/zenodo.19000827
 
-Smawfield, M. L. *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint v0.7 (Kilifi). Zenodo. DOI: 10.5281/zenodo.19102061
+Smawfield, M. L. *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint v0.8 (Kilifi). Zenodo. DOI: 10.5281/zenodo.19102061
 
 ## Data Availability &amp; Reproducibility
 
@@ -1958,9 +1962,9 @@ Canonical EFA quantities aligned to the manuscript corpus
 | Quantity | EFA implementation | Manuscript anchor(s) |
 | --- | --- | --- |
 | Matter metric / conformal factor | `A(φ) = exp(β_A φ / M<sub>Pl</sub>)` (reduced Planck mass in GeV) | Paper 0 (Jakarta) axioms; Papers 4–5, 8–9, 12 (notation) |
-| Artefact kernel (flyby sector) | Clock-sector excursion: Δv<sub>TEP</sub> = β × g(geometry) with canonical normalization Δφ = ψ<sub>uns</sub> = M<sub>⊕</sub>/(4π M<sub>Pl</sub><sup>2</sup> R<sub>⊕</sub>) = 1.39×10⁻⁹ (dimensionless η); the earlier force mapping F<sub>φ</sub> = β<sub>A,eff</sub> c² ∇φ / M<sub>Pl</sub> was retired at v0.3 under the amplitude–shear split (S<sub>Σ</sub> screened; the effect lives in the clock sector) | Paper 0 v0.16; Paper 4 (Phantom Mass); methodology §3.2 |
-| Density minimum φ<sub>min</sub>(ρ) — candidate realization | φ = Λ [ n Λ<sup>n+4</sup> M<sub>Pl</sub> / (2 β ρ<sub>GeV4</sub>) ]<sup>1/(n+1)</sup>, evaluated at reference response amplitude β = 10⁻⁴, in `step_007_tep_model.py`, `step_011_trajectory_integration.py`, `step_019_3d_field_integration.py` | Paper 10 Appendix C (aligned to this form, May 2026); Paper 6 (scaling φ ∝ ρ<sup>−1/(n+1)</sup> only). Paper 0 v0.16 states screening/PPN mapping; it does not fix the closed φ(ρ) line — this prescription is a candidate microscopic realization, not the defining Temporal-Topology mechanism, and β here is the channel response amplitude, not the bare coupling β_A = −1. |
-| PPN γ (magnitude checks) | `ppn_gamma_deviation`: report \|γ − 1\| ≈ 2 β<sub>A,eff</sub>² vs Cassini | Paper 0 Sec. 7: γ − 1 = −2 α<sub>0</sub>α<sub>eff</sub> (DEF); Papers 5, 11, 12 (screened limit narrative) |
+| Artefact kernel (flyby sector) | Clock-sector excursion: Δv<sub>TEP</sub> = β × g(geometry) with canonical normalization Δφ = ψ<sub>uns</sub> = M<sub>⊕</sub>/(4π M<sub>Pl</sub><sup>2</sup> R<sub>⊕</sub>) = 1.39×10⁻⁹ (dimensionless η); the earlier force mapping F<sub>φ</sub> = β<sub>A,eff</sub> c² ∇φ / M<sub>Pl</sub> was retired at v0.3 under the amplitude–shear split (S<sub>Σ</sub> screened; the effect lives in the clock sector) | Paper 0 v0.19; Paper 4 (Phantom Mass); methodology §3.2 |
+| Density minimum φ<sub>min</sub>(ρ) — candidate realization | φ = Λ [ n Λ<sup>n+4</sup> M<sub>Pl</sub> / (2 β ρ<sub>GeV4</sub>) ]<sup>1/(n+1)</sup>, evaluated at reference response amplitude β = 10⁻⁴, in `step_007_tep_model.py`, `step_011_trajectory_integration.py`, `step_019_3d_field_integration.py` | Paper 10 Appendix C (aligned to this form, May 2026); Paper 6 (scaling φ ∝ ρ<sup>−1/(n+1)</sup> only). Paper 0 v0.19 states screening/PPN mapping; it does not fix the closed φ(ρ) line — this prescription is a candidate microscopic realization, not the defining Temporal-Topology mechanism, and β here is the channel response amplitude, not the bare coupling β_A = −1. |
+| PPN γ (magnitude checks) | `ppn_gamma_deviation`: report \|γ − 1\| ≈ 2\|1 − σ\| β<sub>A</sub><sup>2</sup> S<sub>Σ</sub><sup>(⊙)</sup> (≡ 0 at linear order on canonical σ = 1); conservative σ = 0 and isotropic diagnostic ceilings are compared against Cassini | Paper 0 Sec. 7: γ − 1 = −2 α<sub>0</sub>α<sub>eff</sub> (DEF); Papers 5, 11, 12 (screened limit narrative) |
 | Screening / UCD radius | R<sub>sol</sub> ≈ 4146 km, S<sub>⊕</sub> = (R<sub>⊕</sub> − R<sub>sol</sub>)/R<sub>⊕</sub> ≈ 0.35; ρ<sub>T</sub> ≈ 20 g cm<sup>−3</sup> | Paper 6 (UCD); Step 010 / `physics.py` |
 | Scalar field equation (sign reference) | Pipeline uses explicit `field_gradient` / TEP screening relaxation outside Earth; trace source uses β_A, M<sub>Pl</sub> as in Step 007 comments | Paper 12 Appendix A.1.2: K(φ)□φ − V′ = −(β/M<sub>Pl</sub>)T<sup>(matter)</sup> (Einstein-frame convention; overall sign of T follows chosen action) |
 
@@ -2021,11 +2025,15 @@ TEP-EFA/
 │   │   ├── step_037_visualizations.py
 │   │   ├── step_038_extract_3d_vectors.py
 │   │   ├── step_039_flyby_prediction_table.py
+│   │   ├── step_039b_juno_falsification_pathway.py
 │   │   ├── step_040_cosmographic_shear.py
+│   │   ├── step_040b_widened_w_scan.py
 │   │   ├── step_041_envelope_heuristic_sensitivity.py
 │   │   ├── step_042_time_resolved_cosmography.py
 │   │   ├── step_043_clock_sector_od.py
 │   │   ├── step_044_lense_thirring.py
+│   │   ├── step_045_eccentric_orbit_bound.py
+│   │   ├── step_046_two_way_cancellation.py
 │   │   └── step_anderson_audit.py
 │   ├── utils/                     # Utility functions
 │   └── build_markdown.js          # Manuscript builder
@@ -2050,7 +2058,7 @@ TEP-EFA/
 
 ### Pipeline Architecture
 
-The analysis pipeline comprises 42 deterministic steps organized into logical groups. Each step is a standalone Python script in `scripts/steps/` that produces JSON outputs and detailed logs in `logs/step_*.log`.
+The analysis pipeline comprises 47 deterministic steps organized into logical groups. Each step is a standalone Python script in `scripts/steps/` that produces JSON outputs and detailed logs in `logs/step_*.log`.
 
 #### Complete Step Inventory & Runtime
 
@@ -2106,11 +2114,15 @@ The analysis pipeline comprises 42 deterministic steps organized into logical gr
 | Fig | 037 | `step_037_visualizations.py` | Publication-quality figure generation | ~3s |
 | Vec | 038 | `step_038_extract_3d_vectors.py` | Extract 3D state vectors from JPL Horizons | ~2s |
 | Pred | 039 | `step_039_flyby_prediction_table.py` | Flyby prediction table with uncertainty-aware classification | ~1s |
+| Pred | 039b | `step_039b_juno_falsification_pathway.py` | Juno falsification pathway and prediction-uncertainty power analysis | ~1s |
 | Cosmo | 040 | `step_040_cosmographic_shear.py` | Cosmographic temporal shear modulation test | ~1s |
+| Cosmo | 040b | `step_040b_widened_w_scan.py` | Widened interior cosmographic weight scan with grid-rescanning permutation null | ~1s |
 | Env | 041 | `step_041_envelope_heuristic_sensitivity.py` | Geometry envelope heuristic sensitivity | ~1s |
 | Cosmo | 042 | `step_042_time_resolved_cosmography.py` | Time-resolved cosmography (after Horizons + optional Juno DSN sidecar) | ~2s |
 | Analysis | 043 | `step_043_clock_sector_od.py` | Clock-sector forward model: proper-time excursion and reconstructed apparent velocity on clock-carrying links | ~1s |
 | Analysis | 044 | `step_044_lense_thirring.py` | Lense–Thirring frame-dragging bound check on the flyby trajectories (auxiliary; not in CORE_STEPS) | ~2s |
+| Analysis | 045 | `step_045_eccentric_orbit_bound.py` | Eccentric-orbit clock bound on Lambda_TEP from Galileo eccentric-orbit redshift measurements | ~1s |
+| Analysis | 046 | `step_046_two_way_cancellation.py` | Coherent two-way link cancellation verification across the flyby catalogue | ~1s |
 | Audit | — | `step_anderson_audit.py` | Primary-source catalogue cross-check against Anderson et al. tabulations (auxiliary; not in CORE_STEPS) | <1s |
 
 #### Total Runtime Summary
@@ -2127,8 +2139,8 @@ The analysis pipeline comprises 42 deterministic steps organized into logical gr
 | Advanced Topics (027-028) | 2 | ~2s |
 | DSN Reanalysis (029-032) | 4 | ~9s |
 | Advanced Analysis (033-035) | 3 | ~7s |
-| Reporting & Extended Validation (036-043) | 8 | ~13s |
-| Total | 43 | ~2 min |
+| Reporting & Extended Validation (036-046) | 12 | ~17s |
+| Total | 47 | ~2 min |
 
 ### Reproduction Instructions
 
@@ -2173,6 +2185,14 @@ python scripts/run_all.py
 - `results/step036_final_report.json` — Comprehensive results with Temporal Topology screening
 
 - `results/step039_flyby_prediction_table.json` — Per-flyby raw pooled-β classification (post-OD columns withheld until Step 021 supplies $F_{\rm OD}$)
+
+- `results/step039b_juno_falsification_bounds.json` — Juno falsification thresholds and prediction-uncertainty power analysis
+
+- `results/step040b_widened_w_scan.json` — Widened cosmographic scan interior optimum and grid-rescanning permutation calibration
+
+- `results/step_045_eccentric_orbit_bound.json` — Galileo eccentric-orbit redshift bound on the clock-sector normalization
+
+- `results/step046_two_way_cancellation.json` — Coherent two-way link cancellation verification
 
 - `results/step032_tep_suppression_analysis.json` — Legacy empirical suppression diagnostic; superseded by Step 039 for manuscript inference
 

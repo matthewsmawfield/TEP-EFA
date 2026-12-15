@@ -481,8 +481,6 @@ def _sync_step019_table3b_integration(text: str, step019: dict[str, Any]) -> str
             f"            <td>{dv_int:+.3f}</td>\n"
             f"            <td>{r_comp_cell}</td>\n"
             f"            <td>{r_leg_cell}</td>\n"
-            "            <td>diagnostic</td>\n"
-            "            <td>diagnostic</td>\n"
             "        </tr>"
         )
 
@@ -511,7 +509,7 @@ def _sync_step040_table8(text: str, step040: dict[str, Any]) -> str:
     def _fmt_ratio(val: float) -> str:
         if not math.isfinite(val):
             return "—"
-        return f"<strong>{val:.2f}</strong>"
+        return f"{val:.2f}"
 
     rows_out: list[str] = []
     for row in results:

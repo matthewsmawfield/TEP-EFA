@@ -3,7 +3,7 @@
 <p>
     This study investigated whether the Temporal Equivalence Principle (TEP),
     through the clock-sector reduction-artefact channel identified in Paper 0
-    (v0.16) and scoped to its observable classes in Section 5.2,
+    (v0.19) and scoped to its observable classes in Section 5.2,
     can organize the Earth flyby
     anomaly—unexplained velocity shifts observed during spacecraft gravity
     assists. The analysis of twelve Earth flyby events spanning nine spacecraft
@@ -32,7 +32,7 @@
     </li>
 
     <li>
-        PPN compliance via Temporal Topology screening: The Cassini solar conjunction experiment provides the tightest bound on the post-Newtonian light-propagation sector, measuring $\gamma = 1 + (2.1 \pm 2.3) \times 10^{-5}$. This constrains the solar-system Shapiro/light-propagation sector but does not directly test spatial clock-sector covariance, one-way residual shear, or low-density temporal-shear recovery. The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$. Cassini PPN compliance is evaluated through the solar source-charge projection (Section 4.6.1a): the adopted Paper 0 v0.16 convention gives $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ isotropic, Paper 0 §7), with the kinetic-operator benchmark evaluating the solar-field screening at $\sim 10^{-15}$ along the 1 AU path. This supports the claim that TEP can reduce to the GR PPN light-propagation limit in the screened solar environment while reserving its discriminating predictions for observables outside the Cassini measurement class.
+        PPN compliance via Temporal Topology screening: The Cassini solar conjunction experiment provides the tightest bound on the post-Newtonian light-propagation sector, measuring $\gamma = 1 + (2.1 \pm 2.3) \times 10^{-5}$. This constrains the solar-system Shapiro/light-propagation sector but does not directly test spatial clock-sector covariance, one-way residual shear, or low-density temporal-shear recovery. The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$. Cassini PPN compliance is evaluated through the solar source-charge projection (Section 4.6.1a): the adopted Paper 0 v0.19 convention gives $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ isotropic, Paper 0 §7), with the kinetic-operator benchmark evaluating the solar-field screening at $\sim 10^{-15}$ along the 1 AU path. This supports the claim that TEP can reduce to the GR PPN light-propagation limit in the screened solar environment while reserving its discriminating predictions for observables outside the Cassini measurement class.
     </li>
 
     <li>
@@ -88,10 +88,12 @@
     yields Pearson r = −0.57, p = 0.11, and Mann-Whitney U = 7.5, p = 0.79.
     Multivariate regression on residual ratio achieves R² = 0.96 (adjusted
     R² = 0.94), and an optimal weighted combination of spacecraft and Earth
-    CMB projections gives r = 0.96, though the optimum sits at the boundary
-    of the scanned weight grid (w = −2.0) and is read as a boundary-limited
-    exploratory diagnostic, not a calibrated coefficient. These results are
-    sample-limited and remain exploratory.
+    CMB projections gives r = 0.96. The widened scan (Step 040b) establishes
+    that the optimum is interior (w = −2.35, r = 0.961) rather than
+    boundary-limited, and the correlation survives the scan-free permutation
+    calibration (p = 0.007 over 20,000 grid-rescanning permutations). The
+    result is sample-limited at n = 9 but is a calibrated interior optimum
+    rather than a boundary artifact.
     </li>
 </ol>
 
@@ -129,10 +131,10 @@
         Effect sizes: Cohen's $d$ relative to the published null population ($n_{\rm null}=3$) yields a large effect for NEAR ($d \approx 2.5$), medium for Galileo 1990 ($d \approx 0.73$), large-in-magnitude negative for Galileo 1992 ($d \approx -0.87$), and small effects for Rosetta 2005 ($d \approx 0.34$) and Cassini ($d \approx -0.38$). The coefficient of variation CV $\approx 149\%$ across the six gated $\beta_{\rm fit}$ fits is inflated by the near-zero-prediction members and reflects genuine geometry-dependent modulation at fixed envelope.
     </li>
     <li>
-        Model comparison: On the full n = 9 catalog under the fractional misspecification floor, Step 026 gives a large information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$); the Anderson empirical law, whose two parameters are fitted on the same catalogue, attains the nominally smallest BIC overall but only at parity-level separation ($\Delta{\rm BIC}\approx4.8$), an ordering that reverses in TEP restricted's favour under the published-uncertainties-only sensitivity
+        Model comparison: On the full n = 9 catalog under the fractional misspecification floor, Step 026 gives a large information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$); the Anderson empirical law — the published $v_\infty$-weighted form with one amplitude fitted on the same catalogue — attains the nominally smallest BIC overall but only at parity-level separation ($\Delta{\rm BIC}\approx0.06$), with the ordering systematic-convention dependent (the corrected Anderson-shaped comparator leads under the published-uncertainties-only sensitivity)
     </li>
     <li>
-        Akaike model weight favours the Anderson empirical tier ($\approx 0.86$ versus $\approx 0.14$ for TEP restricted, full $n=9$ catalogue under the fractional misspecification floor) — a parity-level ordering that reverses under the published-uncertainties sensitivity; the TEP restricted and flexible tiers remain far above the Null and are documented in Step 026 outputs.
+        Akaike model weight is split between the Anderson empirical tier and TEP restricted ($\approx 0.51$ versus $\approx 0.49$, full $n=9$ catalogue under the fractional misspecification floor) — statistical parity; the TEP restricted and flexible tiers remain far above the Null and are documented in Step 026 outputs.
     </li>
     <li>
         Robustness: Bootstrap resampling, leave-one-out
@@ -213,7 +215,7 @@
     The flyby trajectory-response amplitudes $\beta_{\rm fit}$ are distinct
     from the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$;
     Cassini PPN compliance is evaluated through the solar source-charge projection
-    (Section 4.6.1a), where the adopted Paper 0 v0.16 convention gives
+    (Section 4.6.1a), where the adopted Paper 0 v0.19 convention gives
     $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$,
     inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark).
 </p>
@@ -222,7 +224,7 @@
     Model comparison: Step 026 on the full n = 9 catalog gives a large
     information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$).
     The Anderson empirical model, fitted on the same catalogue, attains the nominally smallest BIC
-    overall ($\Delta{\rm BIC}\approx4.8$ ahead of TEP restricted — parity-level; $\Delta{\rm BIC}\approx16694$ ahead of Null),
+    overall ($\Delta{\rm BIC}\approx0.06$ ahead of TEP restricted — parity-level; $\Delta{\rm BIC}\approx16689.6$ ahead of Null),
     confirming that trajectory asymmetry carries genuine signal. The TEP flexible model
     (3 parameters) is penalized by its parameter count and does not outperform the restricted model on BIC.
     Residual diagnostics on the gated ensemble are consistent with normality (Shapiro–Wilk $p\approx0.95$, $n=6$).

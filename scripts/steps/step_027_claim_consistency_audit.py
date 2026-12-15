@@ -90,7 +90,7 @@ class ClaimConsistencyAuditor:
         }
 
     def _manuscript_sources(self) -> list[Path]:
-        sources = [self.project_root / "C15-TEP-EFA-v0.1-Yogyakarta.md"]
+        sources = [self.project_root / "C15-TEP-EFA-v0.5-Yogyakarta.md"]
         sources.extend(sorted((self.project_root / "site/components").glob("*.html")))
         return [path for path in sources if path.exists()]
 
@@ -334,11 +334,20 @@ class ClaimConsistencyAuditor:
                 )
                 return False
 
-        headline_delta_blocks = [
-            f"$\\Delta$BIC $\\approx {b_headline['delta_bic_tep_null']}$",
-            f"$\\Delta$BIC $\\approx {b_headline['delta_bic_tep_anderson']}$",
-        ]
-        if not self._require_substrings(text, headline_delta_blocks, "Model comparison (headline ΔBIC)"):
+        ic_h = headline_block.get("information_criteria", {})
+        exact_diff = None
+        if isinstance(ic_h.get("Anderson"), dict) and isinstance(ic_h.get("TEP_restricted"), dict):
+            exact_diff = float(ic_h["Anderson"]["BIC"]) - float(ic_h["TEP_restricted"]["BIC"])
+        null_blk = f"$\\Delta$BIC $\\approx {b_headline['delta_bic_tep_null']}$"
+        and_cands = [f"$\\Delta$BIC $\\approx {b_headline['delta_bic_tep_anderson']}$"]
+        if exact_diff is not None:
+            and_cands.append(f"$\\Delta$BIC $\\approx {exact_diff:.3f}$")
+            and_cands.append(f"$\\Delta$BIC $\\approx {exact_diff:.2f}$")
+        if null_blk not in text:
+            self.violations.append(f"Model comparison (headline ΔBIC) missing expected values: {null_blk}")
+            return False
+        if not any(c in text for c in and_cands):
+            self.violations.append(f"Model comparison (headline ΔBIC) missing expected values: {' or '.join(and_cands)}")
             return False
 
         # Section 4.5.4: σ_sys = 0.520 mm/s column must use n=9 headline log10 B, not n=3 gated.

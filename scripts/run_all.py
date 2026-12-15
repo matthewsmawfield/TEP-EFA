@@ -74,6 +74,7 @@ CORE_STEPS: list[tuple[str, str]] = [
     
     # Phase 9: Publication tables & validation (039, 027)
     ('step_039_flyby_prediction_table.py', 'Step 039: Flyby Prediction Table'),
+    ('step_039b_juno_falsification_pathway.py', 'Step 039b: Juno Falsification Pathway'),
     ('step_027_claim_consistency_audit.py', 'Step 027: Claim Consistency Audit'),
     
     # Phase 10: DSN Data Framework (028-029)
@@ -95,6 +96,7 @@ CORE_STEPS: list[tuple[str, str]] = [
     
     # Phase 13: Cosmographic Analysis (040)
     ('step_040_cosmographic_shear.py', 'Step 040: Cosmographic Temporal Shear Modulation Test'),
+    ('step_040b_widened_w_scan.py', 'Step 040b: Widened Cosmographic Weight Scan'),
     
     # Phase 14: Reporting (036-037)
     ('step_036_final_report.py', 'Step 036: Final Report Generation'),

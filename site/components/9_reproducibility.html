@@ -31,16 +31,16 @@
         <tr>
             <td>Artefact kernel (flyby sector)</td>
             <td>Clock-sector excursion: Δv<sub>TEP</sub> = β × g(geometry) with canonical normalization Δφ = ψ<sub>uns</sub> = M<sub>⊕</sub>/(4π M<sub>Pl</sub><sup>2</sup> R<sub>⊕</sub>) = 1.39×10⁻⁹ (dimensionless η); the earlier force mapping F<sub>φ</sub> = β<sub>A,eff</sub> c² ∇φ / M<sub>Pl</sub> was retired at v0.3 under the amplitude–shear split (S<sub>Σ</sub> screened; the effect lives in the clock sector)</td>
-            <td>Paper 0 v0.16; Paper 4 (Phantom Mass); methodology §3.2</td>
+            <td>Paper 0 v0.19; Paper 4 (Phantom Mass); methodology §3.2</td>
         </tr>
         <tr>
             <td>Density minimum φ<sub>min</sub>(ρ) — candidate realization</td>
             <td>φ = Λ [ n Λ<sup>n+4</sup> M<sub>Pl</sub> / (2 β ρ<sub>GeV4</sub>) ]<sup>1/(n+1)</sup>, evaluated at reference response amplitude β = 10⁻⁴, in <code>step_007_tep_model.py</code>, <code>step_011_trajectory_integration.py</code>, <code>step_019_3d_field_integration.py</code></td>
-            <td>Paper 10 Appendix C (aligned to this form, May 2026); Paper 6 (scaling φ ∝ ρ<sup>−1/(n+1)</sup> only). Paper 0 v0.16 states screening/PPN mapping; it does not fix the closed φ(ρ) line — this prescription is a candidate microscopic realization, not the defining Temporal-Topology mechanism, and β here is the channel response amplitude, not the bare coupling β_A = −1.</td>
+            <td>Paper 10 Appendix C (aligned to this form, May 2026); Paper 6 (scaling φ ∝ ρ<sup>−1/(n+1)</sup> only). Paper 0 v0.19 states screening/PPN mapping; it does not fix the closed φ(ρ) line — this prescription is a candidate microscopic realization, not the defining Temporal-Topology mechanism, and β here is the channel response amplitude, not the bare coupling β_A = −1.</td>
         </tr>
         <tr>
             <td>PPN γ (magnitude checks)</td>
-            <td><code>ppn_gamma_deviation</code>: report |γ − 1| ≈ 2 β<sub>A,eff</sub>² vs Cassini</td>
+            <td><code>ppn_gamma_deviation</code>: report |γ − 1| ≈ 2|1 − σ| β<sub>A</sub><sup>2</sup> S<sub>Σ</sub><sup>(⊙)</sup> (≡ 0 at linear order on canonical σ = 1); conservative σ = 0 and isotropic diagnostic ceilings are compared against Cassini</td>
             <td>Paper 0 Sec. 7: γ − 1 = −2 α<sub>0</sub>α<sub>eff</sub> (DEF); Papers 5, 11, 12 (screened limit narrative)</td>
         </tr>
         <tr>
@@ -117,11 +117,15 @@ TEP-EFA/
 │   │   ├── step_037_visualizations.py
 │   │   ├── step_038_extract_3d_vectors.py
 │   │   ├── step_039_flyby_prediction_table.py
+│   │   ├── step_039b_juno_falsification_pathway.py
 │   │   ├── step_040_cosmographic_shear.py
+│   │   ├── step_040b_widened_w_scan.py
 │   │   ├── step_041_envelope_heuristic_sensitivity.py
 │   │   ├── step_042_time_resolved_cosmography.py
 │   │   ├── step_043_clock_sector_od.py
 │   │   ├── step_044_lense_thirring.py
+│   │   ├── step_045_eccentric_orbit_bound.py
+│   │   ├── step_046_two_way_cancellation.py
 │   │   └── step_anderson_audit.py
 │   ├── utils/                     # Utility functions
 │   └── build_markdown.js          # Manuscript builder
@@ -181,7 +185,7 @@ TEP-EFA/
 
 <h3>Pipeline Architecture</h3>
 <p>
-    The analysis pipeline comprises 42 deterministic steps organized into logical groups.
+    The analysis pipeline comprises 47 deterministic steps organized into logical groups.
     Each step is a standalone Python script in <code>scripts/steps/</code> that produces JSON outputs and 
     detailed logs in <code>logs/step_*.log</code>.
 </p>
@@ -505,10 +509,24 @@ TEP-EFA/
             <td>~1s</td>
         </tr>
         <tr>
+            <td>Pred</td>
+            <td>039b</td>
+            <td><code>step_039b_juno_falsification_pathway.py</code></td>
+            <td>Juno falsification pathway and prediction-uncertainty power analysis</td>
+            <td>~1s</td>
+        </tr>
+        <tr>
             <td>Cosmo</td>
             <td>040</td>
             <td><code>step_040_cosmographic_shear.py</code></td>
             <td>Cosmographic temporal shear modulation test</td>
+            <td>~1s</td>
+        </tr>
+        <tr>
+            <td>Cosmo</td>
+            <td>040b</td>
+            <td><code>step_040b_widened_w_scan.py</code></td>
+            <td>Widened interior cosmographic weight scan with grid-rescanning permutation null</td>
             <td>~1s</td>
         </tr>
         <tr>
@@ -538,6 +556,20 @@ TEP-EFA/
             <td><code>step_044_lense_thirring.py</code></td>
             <td>Lense–Thirring frame-dragging bound check on the flyby trajectories (auxiliary; not in CORE_STEPS)</td>
             <td>~2s</td>
+        </tr>
+        <tr>
+            <td>Analysis</td>
+            <td>045</td>
+            <td><code>step_045_eccentric_orbit_bound.py</code></td>
+            <td>Eccentric-orbit clock bound on Lambda_TEP from Galileo eccentric-orbit redshift measurements</td>
+            <td>~1s</td>
+        </tr>
+        <tr>
+            <td>Analysis</td>
+            <td>046</td>
+            <td><code>step_046_two_way_cancellation.py</code></td>
+            <td>Coherent two-way link cancellation verification across the flyby catalogue</td>
+            <td>~1s</td>
         </tr>
         <tr>
             <td>Audit</td>
@@ -607,13 +639,13 @@ TEP-EFA/
         <td>~7s</td>
     </tr>
     <tr>
-        <td>Reporting &amp; Extended Validation (036-043)</td>
-        <td>8</td>
-        <td>~13s</td>
+        <td>Reporting &amp; Extended Validation (036-046)</td>
+        <td>12</td>
+        <td>~17s</td>
     </tr>
     <tr style="font-weight: bold;">
         <td>Total</td>
-        <td>43</td>
+        <td>47</td>
         <td>~2 min</td>
     </tr>
 </table>
@@ -682,6 +714,10 @@ python scripts/run_all.py
     <li><code>results/step027_claim_consistency_audit.json</code> — Machine-readable manuscript/pipeline claim audit, including evidence-frame pass/fail status</li>
     <li><code>results/step036_final_report.json</code> — Comprehensive results with Temporal Topology screening</li>
     <li><code>results/step039_flyby_prediction_table.json</code> — Per-flyby raw pooled-β classification (post-OD columns withheld until Step 021 supplies $F_{\rm OD}$)</li>
+    <li><code>results/step039b_juno_falsification_bounds.json</code> — Juno falsification thresholds and prediction-uncertainty power analysis</li>
+    <li><code>results/step040b_widened_w_scan.json</code> — Widened cosmographic scan interior optimum and grid-rescanning permutation calibration</li>
+    <li><code>results/step_045_eccentric_orbit_bound.json</code> — Galileo eccentric-orbit redshift bound on the clock-sector normalization</li>
+    <li><code>results/step046_two_way_cancellation.json</code> — Coherent two-way link cancellation verification</li>
     <li><code>results/step032_tep_suppression_analysis.json</code> — Legacy empirical suppression diagnostic; superseded by Step 039 for manuscript inference</li>
     <li><code>results/step037_figure1_altitude_anomaly.png</code> — Altitude vs anomaly correlation</li>
     <li><code>results/step037_figure2_beta_comparison.png</code> — Fitted β comparison by spacecraft</li>

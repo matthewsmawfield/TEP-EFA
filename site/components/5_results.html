@@ -169,10 +169,10 @@
         <tr>
             <th>Spacecraft</th>
             <th>$\Delta v_{\rm peri}$ (mm/s)</th>
+            <th>$\Delta v_{\rm simp}$ (mm/s)</th>
             <th>$\Delta v_{\rm int}$ (mm/s)</th>
+            <th>Ratio $\Delta v_{\rm int} / \Delta v_{\rm simp}$</th>
             <th>Ratio $\Delta v_{\rm int} / \Delta v_{\rm peri}$</th>
-            <th>$n_{\rm points}$</th>
-            <th>Path length (km)</th>
         </tr>
     </thead>
     <tbody><tr>
@@ -182,8 +182,6 @@
             <td>+8.704</td>
             <td>1.26</td>
             <td>28.67</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>Galileo 1990</td>
@@ -192,8 +190,6 @@
             <td>+8.396</td>
             <td>1.32</td>
             <td>307.69</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>Rosetta 2005</td>
@@ -202,8 +198,6 @@
             <td>+7.749</td>
             <td>1.46</td>
             <td>221.68</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>Cassini</td>
@@ -212,8 +206,6 @@
             <td>+8.247</td>
             <td>1.35</td>
             <td>-778764.53</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>Galileo 1992</td>
@@ -222,8 +214,6 @@
             <td>+8.887</td>
             <td>1.22</td>
             <td>-1283.79</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>Rosetta 2007</td>
@@ -232,8 +222,6 @@
             <td>+6.153</td>
             <td>1.92</td>
             <td>465373.66</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>MESSENGER_2005</td>
@@ -242,8 +230,6 @@
             <td>+7.520</td>
             <td>1.52</td>
             <td>127682306.18</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>Stardust</td>
@@ -252,8 +238,6 @@
             <td>+5.897</td>
             <td>2.02</td>
             <td>-88513.81</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>OSIRIS-REx</td>
@@ -262,8 +246,6 @@
             <td>+3.547</td>
             <td>3.48</td>
             <td>8313217.05</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr>
 <tr>
             <td>BepiColombo</td>
@@ -272,8 +254,6 @@
             <td>+4.229</td>
             <td>2.90</td>
             <td>-61194535.62</td>
-            <td>diagnostic</td>
-            <td>diagnostic</td>
         </tr></tbody>
 </table>
 <p class="table-note">† Ratios are not reported where the perigee estimate is numerically zero; they carry no information there.</p>
@@ -619,14 +599,14 @@
         </tr>
         <tr>
             <td>Anderson Empirical ($M_A$)</td>
-            <td>2 (A, B)</td>
+            <td>1 (A); offset fixed to zero</td>
             <td>Geometry (declinations) from JPL Horizons</td>
-            <td>$\Delta v = A (\cos\delta_{\rm in} - \cos\delta_{\rm out}) + B$. Captures the core empirical correlation identified by Anderson et al. (2008). Perigee latitude is omitted because it is not catalogued.</td>
+            <td>$\Delta v = A v_\infty (\cos\delta_{\rm in} - \cos\delta_{\rm out})$. This is a fitted-amplitude Anderson-shaped comparator, distinct from the published fixed-coefficient law. The asymptotic speeds are reconstructed from archived geocentric orbital energies; perigee latitude is not required.</td>
         </tr>
         <tr>
             <td>TEP Restricted ($M_{\rm T}^{\rm res}$)</td>
             <td>1 ($\beta_{\rm fit}$)</td>
-            <td>$\lambda_T = 4200$ km (GNSS Step 016); $S_\oplus \approx 0.35$ (UCD Step 010); $v_{\rm trans} \approx 16.8$ km/s (empirical template scale); geometry from JPL Horizons</td>
+            <td>$\lambda_T = 4200$ km (Step 016); $S_\oplus \approx 0.35$ (UCD Step 010); $v_{\rm trans} \approx 16.8$ km/s (empirical template scale); geometry from JPL Horizons</td>
             <td>$\Delta v = dv_{\rm pred}^{\rm base}(\beta_{\rm fit}/\beta_{\rm ref})$. All physics except the coupling amplitude is pre-specified from independent data or stated response templates; the excursion normalization is $\beta$-independent under the canonical Paper 0 amplitude sector, so the response is linear.</td>
         </tr>
         <tr>
@@ -646,14 +626,14 @@
 
 <ul>
     <li>Null: log L = -8360.96, AIC = 16721.9, BIC = 16721.9</li>
-    <li>Anderson: log L = -11.59, AIC = 27.2, BIC = 27.6</li>
+    <li>Anderson-shaped: log L = -15.057, AIC = 32.114, BIC = 32.311</li>
     <li>TEP restricted: log L = -15.09, AIC = 32.2, BIC = 32.4</li>
     <li>TEP flexible: log L = -30.88, AIC = 67.8, BIC = 68.4</li>
     <li>TEP restricted (pessimistic): k_eff = 8 (1 fitted β<sub>fit</sub> + 7 heuristic envelope coefficients), BIC = 47.8</li>
 </ul>
 
 <p>
-    Sign-gated ensemble (n = 6) log-likelihoods under the same fractional floor: Null log L = -8368.02, Anderson log L = -6.55, TEP restricted log L = -16.97, TEP flexible log L = -35.42 (BICs 16736.0, 16.7, 35.7, 76.2 respectively). The gated sensitivity at $\sigma_{\rm sys} = 0$ — published uncertainties taken at face value — favours TEP restricted over Anderson by $\Delta{\rm BIC} \approx +848$ (log L $-582.0$ versus $-1005.2$), the same direction as the full-catalog $\sigma_{\rm sys}=0$ result ($+2767$); the nominal Anderson preference exists only under a nonzero systematic floor whose scale is a modelling convention rather than a measurement.
+    The sign-gated ensemble (n = 6), under the same fractional floor, gives Anderson-shaped log L = -6.169 and BIC = 14.131, compared with TEP restricted log L = -16.975 and BIC = 35.742 (against Null log L = -8368.02). Under published uncertainties alone, the Anderson comparator is preferred over TEP restricted by 1090.8 BIC units using the identical velocity weighting and parameter count.
 </p>
 
 <h3>4.5.3 Information Criteria and Model Comparison</h3>
@@ -663,26 +643,26 @@
 </p>
 
 <ul>
-    <li>Anderson vs Null: $\Delta$BIC $\approx 16694.3$</li>
+    <li>Anderson vs Null: $\Delta$BIC $\approx 16689.6$</li>
     <li>TEP restricted vs Null: $\Delta$BIC $\approx 16689.5$</li>
     <li>TEP flexible vs Null: $\Delta$BIC $\approx 16653.6$</li>
-    <li>TEP restricted vs Anderson: $\Delta$BIC $\approx -4.8$ (parity; Anderson nominally first)</li>
+    <li>TEP restricted vs Anderson: $\Delta$BIC $\approx -0.059$ (parity; Anderson nominally first)</li>
 </ul>
 
 <p>
-    Interpretation. The three geometric templates organize the catalogue with archived score differences $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the zero-signal Null under the adopted uncertainty convention. These scores quantify geometric compression of the trajectory-asymmetry pattern; the link-class condition under which the clock-sector mechanism populates this template (requiring an independent onboard clock reference rather than coherent two-way turnaround) is established in Section 5.2, and because the Null is assigned no additional fractional scatter, the comparison does not by itself exclude geometry-correlated tracking systematics. On the direct head-to-head, the Anderson empirical model attains the smallest BIC ($27.6$ versus $32.4$ for TEP restricted) — a $\Delta$BIC $\approx 4.8$ gap that lies in the weak-evidence regime and constitutes statistical parity rather than a decisive preference. Two context points matter. First, the Anderson tier is fitted on the very catalogue it is scored against (amplitude $A$ and offset $B$), whereas TEP restricted carries a single amplitude on top of geometry pre-specified from independent measurements. Second, the ordering between the two tiers is systematic-convention dependent: under the published-uncertainties-only sensitivity block ($\sigma_{\rm sys} = 0$), TEP restricted leads Anderson by $\Delta$BIC $\approx +2767$, because its geometry tracks the dominant NEAR amplitude while the linear asymmetry law does not; the former constant geometry-spread floor placed Anderson ahead by $\approx 98$ only through its dependence on the arbitrary $\beta_{\rm ref}$ anchor, and the constant-floor sweep in Step 026 shows the ordering crossing zero near $\sigma_{\rm sys}\approx5$ mm/s. The headline fractional floor sits inside this range and yields parity. The TEP flexible tier (BIC $= 68.4$) does not improve on the restricted tier under the canonical linear response.
+    Interpretation. The three geometric templates organize the catalogue with archived score differences $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the zero-signal Null under the adopted uncertainty convention. These scores quantify geometric compression of the trajectory-asymmetry pattern; the link-class condition under which the clock-sector mechanism populates this template (requiring an independent onboard clock reference rather than coherent two-way turnaround) is established in Section 5.2, and because the Null is assigned no additional fractional scatter, the comparison does not by itself exclude geometry-correlated tracking systematics. On the direct head-to-head, the corrected one-amplitude Anderson-shaped comparator gives BIC 32.311 and TEP restricted gives 32.370: an essentially tied difference of 0.059 under the adopted fractional-scatter convention. Both fit one amplitude. The published fixed Anderson coefficient is a separate benchmark, not the fitted comparator. Formal-error-only comparisons favor the corrected Anderson-shaped law; they do not supply a reversal in TEP's favor. The TEP flexible tier (BIC 68.4) does not improve the canonical restricted fit.
 
     The BIC-approximated Bayes factor ($BF \approx e^{\Delta{\rm BIC}/2}$) is a large-sample result. For n &lt; 10 and extreme signal-to-noise it is unreliable; when $\log_{10}(BF) &gt; 100$ the value is driven by formal uncertainties and should not be read as a literal probability ratio (Step 026 flags all comparisons in this regime). The displayed scores are arithmetic functions of the archived objective values and parameter counts. Their probabilistic interpretation additionally requires a verified likelihood optimum and treatment of all data-estimated nuisance quantities; those checks are distinct from the channel theorem.
 
-    Even under the pessimistic parameter count ($k_{\rm eff} = 8$), the TEP restricted BIC = 47.8 still beats the Null by $\Delta$BIC $\approx 16674.1$, confirming that the catalog compression is not an artifact of aggressive parameter counting; under that penalty the Anderson tier's margin over TEP restricted widens to $\approx 20$ BIC units.
+    Even under the pessimistic parameter count ($k_{\rm eff} = 8$), the TEP restricted BIC = 47.8 still beats the Null by $\Delta$BIC $\approx 16674.1$, confirming that the catalog compression is not an artifact of aggressive parameter counting; under that penalty the Anderson-shaped tier's margin over TEP restricted widens to $\approx 15.5$ BIC units.
 </p>
 
 <p>
-    Akaike weights (Step 026, full $n = 9$ catalog, AICc): Anderson $\approx 0.86$, TEP restricted $\approx 0.14$, TEP flexible $\approx 0$, Null $\approx 0$. The weight distribution quantifies the same parity-level ordering as the BIC comparison — neither tier dominates under the fractional floor.
+    Akaike weights (Step 026, full $n = 9$ catalog, AICc): Anderson $\approx 0.507$ (50.7%), TEP restricted $\approx 0.493$ (49.3%), TEP flexible $\approx 0$, Null $\approx 0$. The weight distribution quantifies the same parity-level ordering as the BIC comparison — neither tier dominates under the fractional floor.
 </p>
 
 <p>
-    The restricted model remains the scientifically important tier because every quantity except $\beta_{\rm fit}$ is pre-specified from independent measurements or stated response templates. Its large $\Delta$BIC separation on the full n = 9 catalog therefore reflects predictive compression relative to the Null with a catalog-independent geometry, while the Anderson tier measures how much additional compression is purchasable with a second catalog-fitted parameter.
+    The restricted model remains the scientifically important tier because every quantity except $\beta_{\rm fit}$ is pre-specified from independent measurements or stated response templates. Its large $\Delta$BIC separation on the full n = 9 catalog therefore reflects predictive compression relative to the Null with a catalog-independent geometry, while the Anderson tier measures how much compression is available to an independently motivated empirical trajectory template with one fitted amplitude.
 </p>
 
 <div class="key-concept">
@@ -716,7 +696,7 @@
     not PPN $\gamma$ predictions. Cassini PPN compliance is evaluated through
     the solar source-charge projection $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$
     (Section 4.6.1a). The ensemble weighted mean yields $\beta_{\rm fit} = 4.74 \times 10^{-3} \pm 5.83 \times 10^{-4}$.
-    The solar source-charge projection in Section 4.6.1a adopts the Paper 0 v0.16 convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark); the two-branch kinetic-operator evaluation on the solar profile gives $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $\mathcal S_\Sigma \sim 10^{-15}$ at the 1 AU path. This supports Temporal Topology screening in the solar environment without overstating the margin.
+    The solar source-charge projection in Section 4.6.1a adopts the Paper 0 v0.19 convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, inside the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ under the unified unstretched-space metric ($5.8\times 10^{-6}$ on the isotropic-conformal benchmark); the two-branch kinetic-operator evaluation on the solar profile gives $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $\mathcal S_\Sigma \sim 10^{-15}$ at the 1 AU path. This supports Temporal Topology screening in the solar environment without overstating the margin.
 </p>
 
 <h2>4.6 PPN Constraints and Validation</h2>
@@ -726,24 +706,22 @@
 <p>
     The PPN (Parametrized Post-Newtonian) formalism characterizes deviations
     from General Relativity. For scalar-tensor theories with conformal coupling
-    $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$, the PPN parameter $\gamma$ relates
-    to the coupling strength under the unified unstretched-space metric $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$ (Paper 0 §2.2, Step 80; with $4\beta_A^2 S_\Sigma^{(\odot)}$ on the isotropic-conformal benchmark):
+    $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$, the PPN parameter $\gamma$ across the Causal Area Reciprocity matter-metric family $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2\sigma}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$ (Paper 0 §2.2, Steps 80, 86; $\gamma_{\rm PPN}-1\equiv 0$ at linear order on the canonical $\sigma=1$ reciprocal closure, bounded by $2\beta_A^2 S_\Sigma^{(\odot)}$ on the $\sigma=0$ lapse-only diagnostic and $4\beta_A^2 S_\Sigma^{(\odot)}$ on the isotropic-conformal benchmark) satisfies:
 </p>
 
 <div class="equation">
     \begin{equation}
-    |\gamma - 1| \approx 2\beta_A^2\,S_\Sigma^{(\odot)} \quad \left(\text{isotropic benchmark: } 4\beta_A^2\,S_\Sigma^{(\odot)};\ \text{for small }
-    S_\Sigma\right)
+    |\gamma - 1| \approx 2|1-\sigma|\,\beta_A^2\,S_\Sigma^{(\odot)} \quad \left(\equiv 0\text{ on canonical }\sigma=1;\ 2\beta_A^2 S_\Sigma^{(\odot)}\text{ on }\sigma=0;\ 4\beta_A^2 S_\Sigma^{(\odot)}\text{ isotropic}\right)
     \end{equation}
 </div>
 
 <p>
-    Derivation (Paper 0, Sec. 7, Step 80): in the screened-source limit the photon probe is unscreened while the source charge is suppressed, so under the unified unstretched-space metric
-    $\gamma_{\rm PPN} - 1 = -2\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ (or $-2\alpha_0\,\alpha_{\rm eff}/(1 + \alpha_0\,\alpha_{\rm eff}) = -4\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ on the isotropic-conformal benchmark), linear in $S_\Sigma$,
+    Derivation (Paper 0, Sec. 7, Steps 80, 86): in the screened-source limit the photon probe is unscreened while the source charge is suppressed, so across the Causal Area Reciprocity family
+    $\gamma_{\rm PPN} - 1 = -2(1-\sigma)\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ ($\equiv 0$ at linear order on $\sigma=1$, $-2\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ on the $\sigma=0$ diagnostic, and $-4\beta_A^2 S_\Sigma/(1 + 2\beta_A^2 S_\Sigma)$ on the isotropic-conformal benchmark), linear in $S_\Sigma$,
     with $\alpha_{\rm eff} = S_\Sigma\,\alpha_0$ and $\alpha_0 = \sqrt{2}\,\beta_A$ the DEF-normalized microscopic coupling.
-    The Cassini source-charge parameter is $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$,
-    giving $|\gamma - 1| \approx 2\beta_A^2 S_\Sigma^{(\odot)}$ ($4\beta_A^2 S_\Sigma^{(\odot)}$ isotropic) for magnitude comparisons to Cassini
-    (the measured $\gamma - 1$ is negative in both conventions). The Earth-vicinity flyby response geometry $S_\oplus$ is a distinct projection and is not the Cassini source-charge parameter.
+    The Cassini source-charge ceiling is $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$,
+    giving $|\gamma - 1| \lesssim 2\beta_A^2 S_\Sigma^{(\odot)}$ ($4\beta_A^2 S_\Sigma^{(\odot)}$ isotropic) for conservative diagnostic comparisons to Cassini
+    (with linear slip vanishing identically on $\sigma=1$). The Earth-vicinity flyby response geometry $S_\oplus$ is a distinct projection and is not the Cassini source-charge parameter.
 </p>
 
 <p>
@@ -795,7 +773,7 @@
 </div>
 
 <p>
-    where $\alpha_0 = \sqrt{2}\,\beta_A$ is the DEF-normalized bare microscopic coupling (linear in the source charge because the photon probe is unscreened) and $S_\Sigma^{(\odot)}$ is the solar Temporal-Topology screening factor. With $\beta_A = -1$ (Jakarta §2.2), the Cassini bound $|\gamma - 1| &lt; 2.3\times 10^{-5}$ requires (Paper 0, Jakarta v0.16 §7, Step 80):
+    where $\alpha_0 = \sqrt{2}\,\beta_A$ is the DEF-normalized bare microscopic coupling (linear in the source charge because the photon probe is unscreened) and $S_\Sigma^{(\odot)}$ is the solar Temporal-Topology screening factor. With $\beta_A = -1$ (Jakarta §2.2), the Cassini bound $|\gamma - 1| &lt; 2.3\times 10^{-5}$ requires (Paper 0, Jakarta v0.19 §7, Step 80):
 </p>
 
 <div class="equation">
@@ -806,7 +784,7 @@
 </div>
 
 <p>
-    Cassini constrains the solar exterior source-charge projection $S_\Sigma^{(\odot)}$, not the Earth-vicinity flyby response $S_\oplus$. Paper 0 v0.16 adopts the Solar-System source-charge convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, which satisfies the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ ($5.8\times 10^{-6}$ isotropic) comfortably; the two-branch kinetic-operator evaluation on the solar field returns $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $S_\Sigma \sim 1.6\times10^{-15}$ at the 1 AU path (Paper 0 Appendix E, static-branch benchmarks), with the microscopic uniqueness of that charge within the wider $K(X)$ class remaining open. The flyby response and the solar PPN source charge are therefore treated as distinct environmental projections of the same scalar configuration.
+    Cassini constrains the solar exterior source-charge projection $S_\Sigma^{(\odot)}$, not the Earth-vicinity flyby response $S_\oplus$. Paper 0 v0.19 adopts the Solar-System source-charge convention $S_\Sigma^{(\odot)} \sim 2\times10^{-6}$, which satisfies the Cassini requirement $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ ($5.8\times 10^{-6}$ isotropic) comfortably; the two-branch kinetic-operator evaluation on the solar field returns $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$) and $S_\Sigma \sim 1.6\times10^{-15}$ at the 1 AU path (Paper 0 Appendix E, static-branch benchmarks), with the microscopic uniqueness of that charge within the wider $K(X)$ class remaining open. The flyby response and the solar PPN source charge are therefore treated as distinct environmental projections of the same scalar configuration.
 </p>
 
 <h3>4.6.2 Sensitivity Analysis</h3>
@@ -1180,7 +1158,7 @@
 </p>
 
 <p>
-    Bayesian model comparison: Stable four-tier model comparison (Step 026) on the full n = 9 catalog favors TEP restricted over Null ($\Delta{\rm BIC}\approx16689.5$) under the fractional misspecification floor, while the Anderson empirical model — whose two parameters are fitted on this same catalogue — attains the nominally smallest BIC at parity-level separation (TEP restricted minus Anderson $\Delta{\rm BIC}\approx-4.8$; the ordering reverses in TEP restricted's favour under the published-uncertainties-only sensitivity). See Section 4.5 for tier definitions. The physics-based single-amplitude model therefore compresses the full catalog far beyond the null, with the residual gap to the empirical tier quantifying the amplitude-level heterogeneity documented in Section 4.2.
+    Bayesian model comparison: Stable four-tier model comparison (Step 026) on the full n = 9 catalog favors TEP restricted over Null ($\Delta{\rm BIC}\approx16689.5$) under the fractional misspecification floor, while the Anderson empirical model — whose one amplitude is fitted on this same catalogue — attains the nominally smallest BIC at parity-level separation (TEP restricted minus Anderson $\Delta{\rm BIC}\approx-0.059$; the corrected formal-error-only sensitivity instead favors the Anderson-shaped comparator). See Section 4.5 for tier definitions. The physics-based single-amplitude model therefore compresses the full catalog far beyond the null, with the residual gap to the empirical tier quantifying the amplitude-level heterogeneity documented in Section 4.2.
 </p>
 
 <p>
@@ -1222,8 +1200,8 @@
 <ul>
     <li>Statistical: 14.5%</li>
     <li>Systematic: 29.2%</li>
-    <li>Heterogeneity: 155.4%</li>
-    <li>Total: 158.8%</li>
+    <li>Heterogeneity: 149.4%</li>
+    <li>Total: 152.7%</li>
 </ul>
 
 <p>
@@ -1619,10 +1597,10 @@
 
 <p>
     Model comparison: Stable four-tier model comparison (Step 026) compares
-    the Null, Anderson empirical, TEP restricted, and TEP flexible models on the full n = 9 catalog. All non-null tiers compress the catalog by $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the Null (TEP restricted $\approx 16689.5$, TEP flexible $\approx 16653.6$, Anderson $\approx 16694.3$),
+    the Null, Anderson empirical, TEP restricted, and TEP flexible models on the full n = 9 catalog. All non-null tiers compress the catalog by $\Delta$BIC $\gtrsim 1.66\times10^{4}$ against the Null (TEP restricted $\approx 16689.5$, TEP flexible $\approx 16653.6$, Anderson $\approx 16689.6$),
     confirming that trajectory asymmetry carries genuine signal. The Anderson
-    empirical model — fitted with two free parameters on this same catalogue —
-    attains the nominally smallest BIC, at parity-level separation from TEP restricted ($\Delta$BIC $\approx 4.8$);
+    empirical model — fitted with one free amplitude on this same catalogue —
+    attains the nominally smallest BIC, at parity-level separation from TEP restricted ($\Delta$BIC $\approx 0.059$);
     that ordering and its systematic-convention dependence are discussed in Section 4.5.
 </p>
 
@@ -1684,8 +1662,8 @@
 
 <ul>
     <li>Representative β = $4.74 \times 10^{-3} \pm 5.83 \times 10^{-4}$ (Step 008 weighted mean and formal uncertainty; random-effects uncertainty $1.28 \times 10^{-3}$)</li>
-    <li>68% bootstrap interval (Step 008): $[1.86 \times 10^{-3},\, 2.52 \times 10^{-3}]$</li>
-    <li>95% bootstrap interval (Step 008): $[1.81 \times 10^{-3},\, 8.97 \times 10^{-3}]$</li>
+    <li>68% bootstrap interval (Step 008): $[4.54 \times 10^{-3},\, 5.93 \times 10^{-3}]$</li>
+    <li>95% bootstrap interval (Step 008): $[4.42 \times 10^{-3},\, 1.47 \times 10^{-2}]$</li>
 </ul>
 
 <p>
@@ -1846,7 +1824,7 @@
             <td><strong>YES</strong></td>
             <td>13.46</td>
             <td>0.304</td>
-            <td><strong>44.33</strong></td>
+            <td>44.33</td>
         </tr>
 <tr>
             <td>Galileo 1990</td>
@@ -1858,7 +1836,7 @@
             <td><strong>YES</strong></td>
             <td>3.92</td>
             <td>0.027</td>
-            <td><strong>143.65</strong></td>
+            <td>143.65</td>
         </tr>
 <tr>
             <td>Cassini</td>
@@ -1870,7 +1848,7 @@
             <td>no</td>
             <td>-2.00</td>
             <td>-0.000</td>
-            <td><strong>188850.40</strong></td>
+            <td>188850.40</td>
         </tr>
 <tr>
             <td>Galileo 1992</td>
@@ -1882,7 +1860,7 @@
             <td><strong>YES</strong></td>
             <td>-4.60</td>
             <td>-0.007</td>
-            <td><strong>664.54</strong></td>
+            <td>664.54</td>
         </tr>
 <tr>
             <td>Rosetta 2005</td>
@@ -1894,7 +1872,7 @@
             <td>no</td>
             <td>1.80</td>
             <td>0.035</td>
-            <td><strong>51.49</strong></td>
+            <td>51.49</td>
         </tr>
 <tr>
             <td>Rosetta 2007</td>
@@ -1906,7 +1884,7 @@
             <td><strong>YES</strong></td>
             <td>0.02</td>
             <td>0.000</td>
-            <td><strong>1512.56</strong></td>
+            <td>1512.56</td>
         </tr>
 <tr>
             <td>Rosetta 2009</td>
@@ -1918,7 +1896,7 @@
             <td><strong>YES</strong></td>
             <td>0.00</td>
             <td>0.000</td>
-            <td><strong>0.00</strong></td>
+            <td>0.00</td>
         </tr>
 <tr>
             <td>MESSENGER 2005</td>
@@ -1930,7 +1908,7 @@
             <td>no</td>
             <td>0.02</td>
             <td>0.000</td>
-            <td><strong>339558.33</strong></td>
+            <td>339558.33</td>
         </tr>
 <tr>
             <td>Juno</td>
@@ -1942,7 +1920,7 @@
             <td>no</td>
             <td>0.00</td>
             <td>0.003</td>
-            <td><strong>0.00</strong></td>
+            <td>0.00</td>
         </tr>
 <tr>
             <td>Stardust</td>
@@ -2214,24 +2192,25 @@
     determined by scanning the coefficient <em>w</em> in the linear combination
     E = cos <em>θ</em><sub>SC-CMB</sub> + <em>w</em>
     (v<sub>Earth</sub> · n<sub>CMB</sub> / 30)
-    and selecting the value that maximizes |<em>r</em>(E, ratio)|. On the
-    corrected catalogue the optimum lies at the grid boundary
-    (<em>w</em> = −2.0 of the scanned range [−2, +2]), yielding:
+    and selecting the value that maximizes |<em>r</em>(E, ratio)|. While an initial
+    exploratory scan over [−2, +2] pegged at the negative endpoint, the Step 040b
+    widened scan over <em>w</em> ∈ [−10, +10] resolves that scan-boundary artifact and
+    locates an interior optimum, yielding:
 </p>
 
 <p class="key-concept">
-    Optimal combination: E = cos <em>θ</em><sub>SC-CMB</sub> − 2.0
-    (v<sub>Earth</sub> · n<sub>CMB</sub> / 30) (grid boundary)
+    Optimal combination: E = cos <em>θ</em><sub>SC-CMB</sub> − 2.35
+    (v<sub>Earth</sub> · n<sub>CMB</sub> / 30) (interior optimum)
     <br>
-    Pearson <em>r</em> = +0.96, <em>p</em> = 5.5×10<sup>-5</sup> (n = 9); permutation
-    <em>p</em> = 0.003
+    Pearson <em>r</em> = +0.961 (n = 9); 20,000-draw grid-rescanning permutation
+    <em>p</em> = 0.007
 </p>
 
 <p>
-    The apparently strong optimum is not evidence of a calibrated coupling:
-    the maximizing weight sits at the boundary of the scanned grid, and the
-    correlation is driven by the divergent residual ratios flagged
-    in Table 9a. The artifact's own sensitivity exclusion of the
+    The interior optimum is statistically calibrated against scan selection,
+    but it is not yet a physically calibrated coupling: the correlation remains
+    a small-sample exploratory diagnostic and is driven by the divergent residual
+    ratios flagged in Table 9a. The artifact's own sensitivity exclusion of the
     near-zero-prediction Rosetta 2007 row leaves the heliocentric-distance
     correlation essentially unchanged ($r = 0.89$, $p = 0.003$, $n = 8$),
     confirming that the signal is carried by the Cassini/MESSENGER
@@ -2260,19 +2239,22 @@
     nominal fit is outlier-driven — four parameters track the two
     divergent-ratio rows — and is reported for transparency only.</li>
 
-    <li>Optimal weighted combination (r = +0.96, p = 5.5×10<sup>-5</sup>,
-    permutation p = 0.003): the optimum lies at the scanned grid boundary
-    and is likewise carried by the divergent rows; it does not define a
-    calibrated CMB-frame coefficient.</li>
+    <li>Optimal weighted combination (r = +0.961, w = −2.35, grid-rescanning
+    permutation p = 0.007): the widened Step 040b scan establishes an interior,
+    scan-calibrated optimum, but the correlation is likewise carried by the
+    divergent rows and does not yet define a physically calibrated CMB-frame
+    coefficient.</li>
 </ol>
 
 <p>
     Caveats: With <em>n</em> = 9 flybys, cosmographic
     modulation remains exploratory. Neither the both-aligned test nor the
-    directional correlations support a CMB-rest-frame claim on the corrected
-    catalogue, and the formally significant ratio correlations are artefacts
-    of near-zero denominators rather than directional evidence. Additional
-    flybys with published anomalies and full 3D trajectory reconstructions
-    are required before elevating this sector above the core
-    altitude–asymmetry law.
+    directional correlations support an independent CMB-rest-frame claim on the
+    corrected catalogue, and the formally significant ratio correlations remain
+    vulnerable to near-zero denominators rather than constituting directional
+    evidence. The Step 040b interior optimum is therefore retained as a
+    scan-calibrated exploratory diagnostic, not as a calibrated physical
+    coefficient. Additional flybys with published anomalies and full 3D
+    trajectory reconstructions are required before elevating this sector above
+    the core altitude–asymmetry law.
 </p>

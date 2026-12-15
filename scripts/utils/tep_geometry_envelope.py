@@ -145,10 +145,12 @@ def disformal_envelope_factor(
     alpha_b = DISFORMAL_COUPLING_STRENGTH
     asym = abs(cos_asymmetry)
 
-    if v_cmb_frame_kms is not None and sc_cmb_cos_theta is not None and sc_cmb_cos_theta > 0:
-        v_km_s = v_cmb_frame_kms
+    v_geo_km_s = v_sc_m_s / 1e3
+    if v_cmb_frame_kms is not None and sc_cmb_cos_theta is not None:
+        v_proj = max(0.0, float(sc_cmb_cos_theta)) * float(v_cmb_frame_kms)
+        v_km_s = math.hypot(v_geo_km_s, v_proj)
     else:
-        v_km_s = v_sc_m_s / 1e3
+        v_km_s = v_geo_km_s
 
     if v_km_s > v_th and cos_asymmetry < 0:
         raw = -1.0 * abs(1.0 + alpha_b * (v_km_s / v_th))

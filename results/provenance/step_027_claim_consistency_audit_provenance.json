@@ -1,14 +1,14 @@
 {
   "step_name": "step_027_claim_consistency_audit",
   "step_number": "027",
-  "timestamp": "2026-10-17T21:38:06.756117+00:00",
+  "timestamp": "2026-12-09T15:42:19.832868+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step027_claim_consistency_audit.json",
       "description": "machine-readable claim consistency audit report",
-      "size_bytes": 2460,
-      "hash": "e07e1cb77acf325227959c1486cec8d6d827defa560b2a8c88ec6c5260c9c4cb"
+      "size_bytes": 2468,
+      "hash": "60c3f1bfafc627c16f9cee1bf27cbb56d8ebe4233febfbd8446484b746641518"
     }
   ],
   "parameters": {},

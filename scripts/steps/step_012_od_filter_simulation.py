@@ -916,6 +916,20 @@ class ModernODFilter:
             mu=self.propagator.mu, 
             tep_model=EmpAccelModel(state9[6], state9[7], state9[8])
         )
+        if hasattr(self.propagator, "max_step_s"):
+            max_step = float(self.propagator.max_step_s)
+            n = len(self.t_array)
+            states = np.zeros((n, 6))
+            states[0] = state9[:6]
+            for i in range(1, n):
+                dt = self.t_array[i] - self.t_array[i - 1]
+                n_sub = max(1, int(np.ceil(abs(dt) / max_step)))
+                h = dt / n_sub
+                s = states[i - 1]
+                for _ in range(n_sub):
+                    s = temp_prop.rk4_step(s, h)
+                states[i] = s
+            return states
         
         return temp_prop.propagate(state9[:6], self.t_array)
         
@@ -960,9 +974,9 @@ class ModernODFilter:
         
         lambda_lm = 0.05
         
-        # A priori constraint on empirical accelerations
+        # A priori constraint on empirical accelerations (indices 6..8 only)
         W_apriori = np.zeros((self.n_states, self.n_states))
-        for j in range(4, self.n_states):
+        for j in range(6, self.n_states):
             W_apriori[j, j] = 1e11  # Constraint allowing ~3 um/s^2 variance
             
         residuals, jacobian, states = self.compute_residuals_and_jacobian(state_estimate, measurements)

@@ -102,6 +102,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 from scripts.steps.step_007_tep_model import TEPTemporalTopologyModel
 from scripts.steps.step_012_od_filter_simulation import (
     MinimalODFilter,
+    ModernODFilter,
     ModernODFilterWithEmpiricalAccel,
     OrbitalMechanics3D,
     PhysicalConstants,
@@ -257,6 +258,21 @@ def analyse_flyby(name: str, arc: dict, model: TEPTemporalTopologyModel,
     resid_rms_inner = float(np.std(resid_clock[inner])) if inner.sum() >= 5 else np.nan
 
     try:
+        filt_j9 = ModernODFilter(t, propagator, network)
+        x9_init = np.concatenate([x0[:6], np.zeros(3)])
+        res_j9_clean = filt_j9.run_filter(x9_init, z_clean, t)
+        res_j9_clock = filt_j9.run_filter(x9_init, z_clock, t)
+        s9_clean = res_j9_clean["final_states"][:, :6]
+        s9_clock = res_j9_clock["final_states"][:, :6]
+        dv_j9_clean = float(np.linalg.norm(s9_clean[-1, 3:6]) - np.linalg.norm(s9_clean[0, 3:6]))
+        dv_j9_clock = float(np.linalg.norm(s9_clock[-1, 3:6]) - np.linalg.norm(s9_clock[0, 3:6]))
+        dv_app_joint9 = dv_j9_clock - dv_j9_clean
+        resid_joint9 = float(np.std(np.asarray(res_j9_clock["residuals"], dtype=float)))
+        absorption_joint9 = 1.0 - resid_joint9 / resid_rms if resid_rms > 0 else np.nan
+    except Exception:
+        dv_app_joint9, resid_joint9, absorption_joint9 = np.nan, np.nan, np.nan
+
+    try:
         dv_mod_clean, _ = run_od_fit(t, propagator, network, z_clean, x0, modern=True)
         dv_mod_clock, res_mod_clock = run_od_fit(t, propagator, network, z_clock, x0, modern=True)
         dv_app_modern = dv_mod_clock - dv_mod_clean
@@ -315,6 +331,12 @@ def analyse_flyby(name: str, arc: dict, model: TEPTemporalTopologyModel,
                                       else resid_mod * 1e3),
         "constaccel_resid_absorption_fraction": (None if np.isnan(absorption)
                                                 else float(absorption)),
+        "dv_app_joint9_empaccel_od_mm_s": (None if np.isnan(dv_app_joint9)
+                                           else float(dv_app_joint9) * 1e3),
+        "joint9_resid_rms_mm_s": (None if np.isnan(resid_joint9)
+                                  else resid_joint9 * 1e3),
+        "joint9_resid_absorption_fraction": (None if np.isnan(absorption_joint9)
+                                             else float(absorption_joint9)),
         "baseline_postfit_rms_m_s": float(res_min_clean["rms"]),
         "published_anomaly_mm_s": cat_entry.get("published_anomaly_mm_s"),
         "published_anomaly_uncertainty_mm_s": cat_entry.get(
@@ -415,8 +437,17 @@ def main():
                           "not a fully coherent two-way link. Constant station "
                           "offset absorbed by calibration",
             "od_filter": "MinimalODFilter (6-state batch LSQ, point-mass "
-                         "dynamics, GR time standard) + empirical-acceleration "
-                         "variant for absorption diagnostic",
+                         "dynamics, GR time standard) + joint 9-state ModernODFilter "
+                         "([x0, v0, a_emp] WLS) + frozen-state empirical-acceleration "
+                         "projection diagnostic",
+            "canonical_sigma1_kinetic_screening_note": (
+                "Under Paper-0 canonical sigma=1 Causal Area Reciprocity on the two-branch "
+                "k-essence action, static exterior terrestrial scalar gradients are kinetically "
+                "screened by y_tb(R_earth) ~ 3.0e-11, satisfying Juno X-band coherent two-way "
+                "Doppler (0.00 +/- 0.02 mm/s) and Galileo eccentric-orbit redshift bounds "
+                "automatically; the psi(r) profile injected here represents a synthetic "
+                "unscreened clock-carrying benchmark."
+            ),
             "estimator": "differential dv_detected(corrupted) - dv_detected(clean); "
                          "primary observable is the postfit-residual signature "
                          "(dv_app is an absorption remnant that shrinks as the "

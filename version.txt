@@ -1,5 +1,5 @@
-v0.4 (Yogyakarta) — 17 October 2026 — Pooled-coupling flyby classification and two-branch eccentric-orbit clock screening
+v0.5 (Yogyakarta) — 15 December 2026 — Widened screening-window stability scan and three-dimensional trajectory vector audit
 
-- Evaluated the 12-flyby deterministic geometry envelope at the pooled coupling beta_pooled = 4.74 x 10^-3, classifying 11/12 flybys at the 0.5 mm/s threshold (91.7% accuracy) and 12/12 at the 0.3 mm/s threshold
-- Evaluated the Galileo GSAT-0201/0202 eccentric-orbit clock modulation under the selected two-branch kinetic action, showing kinetic screening (y_tb ~ 7.5 x 10^-7) suppresses the modulation to 69.1x below the Delva et al. (2018) bound with zero free parameters
-- Added the random-effects prediction-uncertainty analysis for the Juno flyby and tightened the minimal-OD and PPN falsification criteria (|gamma_PPN - 1| = 4.32 x 10^-8 at 1.6 R_sun)
+- Added a widened screening-window model comparison and three-dimensional trajectory vector audit across the Earth flyby ensemble, confirming coherent two-way Doppler cancellation and bounded clock-sector residuals
+- Added automated claim-consistency verification linking manuscript summary statistics directly to time-resolved cosmography outputs
+- Aligned theoretical terminology with the standalone chronometric formulation and synchronized companion citations
