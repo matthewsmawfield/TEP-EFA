@@ -1,9 +1,9 @@
 {
   "metadata": {
     "step": "027_claim_consistency_audit",
-    "timestamp": "2026-12-09T15:42:19.970798+00:00",
+    "timestamp": "2026-12-27T15:31:00.476674+00:00",
     "status": "PASS",
-    "duration_seconds": 0.13727092742919922
+    "duration_seconds": 0.19366884231567383
   },
   "synced_files": [],
   "audits": [

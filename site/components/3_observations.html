@@ -3,137 +3,137 @@
 <h2>2.1 The Flyby Spacecraft Sample</h2>
 
 <p>
-    This analysis utilizes nine spacecraft spanning twelve Earth flyby events between 1990 and 2020: Galileo (1990, 1992), NEAR (1998), Cassini (1999), Rosetta (2005, 2007, 2009), MESSENGER (2005), Juno (2013), Stardust (2001), OSIRIS-REx (2017), and BepiColombo (2020). The dataset is divided into three data quality classes: <em>published anomalies</em> (six flybys with measured nonzero Δv and formal uncertainties — the four positive detections plus the two negative or marginal entries of Anderson et al. 2008 Table I), <em>published nulls/bounds</em> (three flybys with explicitly reported null results or upper limits), and <em>no public anomaly report</em> (three flybys with no published search or measurement). The latter class is not used in quantitative likelihood. Table 1 summarizes the key parameters for each flyby.
+ This analysis utilizes nine spacecraft spanning twelve Earth flyby events between 1990 and 2020: Galileo (1990, 1992), NEAR (1998), Cassini (1999), Rosetta (2005, 2007, 2009), MESSENGER (2005), Juno (2013), Stardust (2001), OSIRIS-REx (2017), and BepiColombo (2020). The dataset is divided into three data quality classes: <em>published anomalies</em> (six flybys with measured nonzero Δv and formal uncertainties — the four positive detections plus the two negative or marginal entries of Anderson et al. 2008 Table I), <em>published nulls/bounds</em> (three flybys with explicitly reported null results or upper limits), and <em>no public anomaly report</em> (three flybys with no published search or measurement). The latter class is not used in quantitative likelihood. Table 1 summarizes the key parameters for each flyby.
 </p>
 
 <div class="key-concept">
-    <h4>Physical Constants</h4>
-    <p>The analysis uses the following CODATA 2018 values: Earth radius $R_\oplus = 6.371 \times 10^6$ m, gravitational constant $G = 6.67430 \times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$, and speed of light $c = 299\,792\,458$ m/s (exact). The reduced Planck mass $M_{\rm Pl} = 2.435 \times 10^{18}$ GeV is derived from $\hbar c/G^{1/2}$.</p>
+ <h4>Physical Constants</h4>
+ <p>The analysis uses the following CODATA 2018 values: Earth radius $R_\oplus = 6.371 \times 10^6$ m, gravitational constant $G = 6.67430 \times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$, and speed of light $c = 299\,792\,458$ m/s (exact). The reduced Planck mass $M_{\rm Pl} = 2.435 \times 10^{18}$ GeV is derived from $\hbar c/G^{1/2}$.</p>
 </div>
 
 <table class="data-table">
-    <caption>Table 1: Earth Flyby Spacecraft Parameters</caption>
-    <thead>
-        <tr>
-            <th>Spacecraft</th>
-            <th>Date</th>
-            <th>Perigee (km)</th>
-            <th>$v_\infty$ (km/s)</th>
-            <th>$\Delta v_{\rm obs}$ (mm/s)</th>
-            <th>$\sigma$ (mm/s)</th>
-            <th>Data class</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-          <td>Galileo</td>
-          <td>1990-12-08</td>
-          <td>960</td>
-          <td>13.73</td>
-          <td>3.92</td>
-          <td>0.08</td>
-          <td>Published anomaly</td>
-        </tr>
-        <tr>
-          <td>Galileo</td>
-          <td>1992-12-08</td>
-          <td>303</td>
-          <td>14.08</td>
-          <td>−4.60</td>
-          <td>1.00</td>
-          <td>Published anomaly (negative)</td>
-        </tr>
-        <tr>
-          <td>NEAR</td>
-          <td>1998-01-23</td>
-          <td>539</td>
-          <td>12.72</td>
-          <td>13.46</td>
-          <td>0.13</td>
-          <td>Published anomaly</td>
-        </tr>
-        <tr>
-          <td>Cassini</td>
-          <td>1999-08-18</td>
-          <td>1175</td>
-          <td>19.02</td>
-          <td>−2.00</td>
-          <td>1.00</td>
-          <td>Published anomaly (negative)</td>
-        </tr>
-        <tr>
-          <td>Rosetta</td>
-          <td>2005-03-04</td>
-          <td>1955</td>
-          <td>10.51</td>
-          <td>1.80</td>
-          <td>0.03</td>
-          <td>Published anomaly</td>
-        </tr>
-        <tr>
-          <td>Rosetta</td>
-          <td>2007-11-13</td>
-          <td>5301</td>
-          <td>12.46</td>
-          <td>0.02</td>
-          <td>0.05</td>
-          <td>Published null/bound</td>
-        </tr>
-        <tr>
-          <td>Rosetta</td>
-          <td>2009-11-13</td>
-          <td>2572</td>
-          <td>13.31</td>
-          <td>0.00</td>
-          <td>0.05</td>
-          <td>Published null/bound</td>
-        </tr>
-        <tr>
-          <td>MESSENGER</td>
-          <td>2005-08-02</td>
-          <td>2347</td>
-          <td>10.39</td>
-          <td>0.02</td>
-          <td>0.01</td>
-          <td>Published anomaly (marginal)</td>
-        </tr>
-        <tr>
-          <td>Juno</td>
-          <td>2013-10-09</td>
-          <td>817</td>
-          <td>14.79</td>
-          <td>0.00</td>
-          <td>0.02</td>
-          <td>Published null/bound</td>
-        </tr>
-        <tr>
-          <td>Stardust</td>
-          <td>2001-01-15</td>
-          <td>6009</td>
-          <td>10.31</td>
-          <td>—</td>
-          <td>—</td>
-          <td>No public anomaly report</td>
-        </tr>
-        <tr>
-          <td>OSIRIS-REx</td>
-          <td>2017-09-22</td>
-          <td>17239</td>
-          <td>8.52</td>
-          <td>—</td>
-          <td>—</td>
-          <td>No public anomaly report</td>
-        </tr>
-        <tr>
-          <td>BepiColombo</td>
-          <td>2020-04-10</td>
-          <td>12697</td>
-          <td>7.59</td>
-          <td>—</td>
-          <td>—</td>
-          <td>No public anomaly report</td>
-        </tr>
-    </tbody>
+ <caption>Table 1: Earth Flyby Spacecraft Parameters</caption>
+ <thead>
+ <tr>
+ <th>Spacecraft</th>
+ <th>Date</th>
+ <th>Perigee (km)</th>
+ <th>$v_\infty$ (km/s)</th>
+ <th>$\Delta v_{\rm obs}$ (mm/s)</th>
+ <th>$\sigma$ (mm/s)</th>
+ <th>Data class</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Galileo</td>
+ <td>1990-12-08</td>
+ <td>960</td>
+ <td>13.73</td>
+ <td>3.92</td>
+ <td>0.08</td>
+ <td>Published anomaly</td>
+ </tr>
+ <tr>
+ <td>Galileo</td>
+ <td>1992-12-08</td>
+ <td>303</td>
+ <td>14.08</td>
+ <td>−4.60</td>
+ <td>1.00</td>
+ <td>Published anomaly (negative)</td>
+ </tr>
+ <tr>
+ <td>NEAR</td>
+ <td>1998-01-23</td>
+ <td>539</td>
+ <td>12.72</td>
+ <td>13.46</td>
+ <td>0.13</td>
+ <td>Published anomaly</td>
+ </tr>
+ <tr>
+ <td>Cassini</td>
+ <td>1999-08-18</td>
+ <td>1175</td>
+ <td>19.02</td>
+ <td>−2.00</td>
+ <td>1.00</td>
+ <td>Published anomaly (negative)</td>
+ </tr>
+ <tr>
+ <td>Rosetta</td>
+ <td>2005-03-04</td>
+ <td>1955</td>
+ <td>10.51</td>
+ <td>1.80</td>
+ <td>0.03</td>
+ <td>Published anomaly</td>
+ </tr>
+ <tr>
+ <td>Rosetta</td>
+ <td>2007-11-13</td>
+ <td>5301</td>
+ <td>12.46</td>
+ <td>0.02</td>
+ <td>0.05</td>
+ <td>Published null/bound</td>
+ </tr>
+ <tr>
+ <td>Rosetta</td>
+ <td>2009-11-13</td>
+ <td>2572</td>
+ <td>13.31</td>
+ <td>0.00</td>
+ <td>0.05</td>
+ <td>Published null/bound</td>
+ </tr>
+ <tr>
+ <td>MESSENGER</td>
+ <td>2005-08-02</td>
+ <td>2347</td>
+ <td>10.39</td>
+ <td>0.02</td>
+ <td>0.01</td>
+ <td>Published anomaly (marginal)</td>
+ </tr>
+ <tr>
+ <td>Juno</td>
+ <td>2013-10-09</td>
+ <td>817</td>
+ <td>14.79</td>
+ <td>0.00</td>
+ <td>0.02</td>
+ <td>Published null/bound</td>
+ </tr>
+ <tr>
+ <td>Stardust</td>
+ <td>2001-01-15</td>
+ <td>6009</td>
+ <td>10.31</td>
+ <td>—</td>
+ <td>—</td>
+ <td>No public anomaly report</td>
+ </tr>
+ <tr>
+ <td>OSIRIS-REx</td>
+ <td>2017-09-22</td>
+ <td>17239</td>
+ <td>8.52</td>
+ <td>—</td>
+ <td>—</td>
+ <td>No public anomaly report</td>
+ </tr>
+ <tr>
+ <td>BepiColombo</td>
+ <td>2020-04-10</td>
+ <td>12697</td>
+ <td>7.59</td>
+ <td>—</td>
+ <td>—</td>
+ <td>No public anomaly report</td>
+ </tr>
+ </tbody>
 </table>
 
 <p><em>Note:</em> $\Delta v_{\rm obs}$ values for the published anomaly and published null/bound classes are from Anderson et al. (2008) and companion papers. Stardust, OSIRIS-REx, and BepiColombo have no public anomaly report; em-dashes indicate that no published measurement or bound exists. These three flybys are not used in quantitative likelihood but are listed for geometry and predicted-null context. Rosetta 2009 is a published null (Müller et al. 2010); the archival catalogue assigns $\sigma = 0.05$ mm/s in the same null/bound precision class as Table&nbsp;1, so the automated gate classifies it as below the headline S/N threshold rather than as a missing-uncertainty row. Perigee values are altitudes above Earth's surface; $v_\infty$ is the hyperbolic excess velocity. The Galileo 1992, Cassini, and MESSENGER entries follow the Anderson et al. (2008) Table I primary-source values (−4.60 ± 1.00, −2 ± 1, and +0.02 ± 0.01 mm/s respectively), confirmed against the mission declination reconstruction in Table 1a.</p>
@@ -141,130 +141,130 @@
 <h2>2.2 Data Sources and Provenance</h2>
 
 <p>
-    The anomaly measurements used in this analysis are taken from the peer-reviewed literature, specifically the comprehensive study by Anderson et al. (2008) and subsequent mission-specific analyses. These values were obtained through NASA's Deep Space Network (DSN) Doppler tracking combined with the Jet Propulsion Laboratory Orbit Determination Program (ODP).
+ The anomaly measurements used in this analysis are taken from the peer-reviewed literature, specifically the comprehensive study by Anderson et al. (2008) and subsequent mission-specific analyses. These values were obtained through NASA's Deep Space Network (DSN) Doppler tracking combined with the Jet Propulsion Laboratory Orbit Determination Program (ODP).
 </p>
 
 <p>
-    Literature sources:
+ Literature sources:
 </p>
 <ul>
-    <li>Primary reference: Anderson, J. D., et al. (2008). "Anomalous Orbital-Energy Changes Observed during Spacecraft Flybys of Earth." <em>Physical Review Letters</em>, 100(9), 091102.</li>
-    <li>Rosetta analysis: Morley, T., &amp; Budnik, F. (2007). "Rosetta Navigation at its First Earth-Swingby." <em>Proceedings of the 20th International Symposium on Space Flight Dynamics</em>.</li>
-    <li>Juno analysis: Aksenov, E. L., &amp; Tuchin, A. G. (2020). "Earth flyby anomalies and the general relativistic theory of the Kerr gravitational field." <em>MNRAS</em>, 492(3), 3703-3711.</li>
+ <li>Primary reference: Anderson, J. D., et al. (2008). "Anomalous Orbital-Energy Changes Observed during Spacecraft Flybys of Earth." <em>Physical Review Letters</em>, 100(9), 091102.</li>
+ <li>Rosetta analysis: Morley, T., &amp; Budnik, F. (2007). "Rosetta Navigation at its First Earth-Swingby." <em>Proceedings of the 20th International Symposium on Space Flight Dynamics</em>.</li>
+ <li>Juno analysis: Aksenov, E. L., &amp; Tuchin, A. G. (2020). "Earth flyby anomalies and the general relativistic theory of the Kerr gravitational field." <em>MNRAS</em>, 492(3), 3703-3711.</li>
 </ul>
 
 <h2>2.3 Data Quality Assessment</h2>
 
 <p>
-    A rigorous analysis requires assessment of data quality for each flyby. All six published detections have complete DSN coverage spanning $\pm 12$ hours around perigee, enabling robust pre/post comparison (catalog-level statement; the inverse-variance $\beta_{\rm fit}$ ensemble in Steps 008 and 026 uses $n=6$ S/N-qualified primary fits when <code>strict_sign_gate</code> is false; with the corrected primary-source anomalies, all six detections agree in sign with the TEP prediction at the reference coupling, so the sign-agreement diagnostic coincides with the gated set). The reported uncertainties (0.01–1.00 mm/s) span the DSN Doppler precision range for the different missions and tracking configurations.
+ A rigorous analysis requires assessment of data quality for each flyby. All six published detections have complete DSN coverage spanning $\pm 12$ hours around perigee, enabling robust pre/post comparison (catalog-level statement; the inverse-variance $\beta_{\rm fit}$ ensemble in Steps 008 and 026 uses $n=6$ S/N-qualified primary fits when <code>strict_sign_gate</code> is false; with the corrected primary-source anomalies, all six detections agree in sign with the TEP prediction at the reference coupling, so the sign-agreement diagnostic coincides with the gated set). The reported uncertainties (0.01–1.00 mm/s) span the DSN Doppler precision range for the different missions and tracking configurations.
 </p>
 
 <p>
-    Ensemble gates (Steps 008 and 026) are applied mechanically: a flyby enters the restricted likelihood only if it carries a published $(\Delta v, \sigma)$ pair, satisfies $|\Delta v|/\sigma &gt; 2$, and shows sign agreement between $\Delta v_{\rm obs}$ and the TEP prediction at the pre-specified reference coupling. Rows that fail a gate are retained in the JSON audit trail with an explicit machine-readable reason (<code>missing_observation</code>, <code>snr_below_threshold</code>, <code>sign_mismatch</code>, etc.) and, where available, the Step&nbsp;003 archival reference string, so exclusions are reviewable rather than tacit.
+ Ensemble gates (Steps 008 and 026) are applied mechanically: a flyby enters the restricted likelihood only if it carries a published $(\Delta v, \sigma)$ pair, satisfies $|\Delta v|/\sigma &gt; 2$, and shows sign agreement between $\Delta v_{\rm obs}$ and the TEP prediction at the pre-specified reference coupling. Rows that fail a gate are retained in the JSON audit trail with an explicit machine-readable reason (<code>missing_observation</code>, <code>snr_below_threshold</code>, <code>sign_mismatch</code>, etc.) and, where available, the Step&nbsp;003 archival reference string, so exclusions are reviewable rather than tacit.
 </p>
 
 <p>
-    Systematic error controls: Antenna phase center, tropospheric delay, and station positions are well-modeled in the JPL ODP software. Residual uncertainties are at the $\sim 0.1$ mm/s level, which is an order of magnitude below the larger anomalies (NEAR, Galileo).
+ Systematic error controls: Antenna phase center, tropospheric delay, and station positions are well-modeled in the JPL ODP software. Residual uncertainties are at the $\sim 0.1$ mm/s level, which is an order of magnitude below the larger anomalies (NEAR, Galileo).
 </p>
 
 <h2>2.4 Trajectory Data from JPL Horizons</h2>
 
 <p>
-    Spacecraft trajectories for the analysis were obtained from NASA's JPL Horizons ephemeris system. For each flyby, state vectors (position and velocity) spanning $\pm 2$ days around perigee passage are reconstructed. These trajectories represent the best-estimate spacecraft paths based on all available tracking data.
+ Spacecraft trajectories for the analysis were obtained from NASA's JPL Horizons ephemeris system. For each flyby, state vectors (position and velocity) spanning $\pm 2$ days around perigee passage are reconstructed. These trajectories represent the best-estimate spacecraft paths based on all available tracking data.
 </p>
 
 <h3>2.4a Geometry Factor Audit: Published Declinations vs Horizons</h3>
 
 <p>
-    The trajectory asymmetry factor used in both the Anderson et al. (2008) empirical formula and the TEP model is $\cos\delta_{\rm in} - \cos\delta_{\rm out}$. Table 1a audits the provenance of this factor by comparing three independent estimates for each flyby with published declinations: (i) the Anderson et al. (2008) published value transcribed directly into the catalog, (ii) the value computed from the published inbound and outbound declination angles, and (iii) the value derived independently from JPL Horizons state-vector reconstruction.
+ The trajectory asymmetry factor used in both the Anderson et al. (2008) empirical formula and the TEP model is $\cos\delta_{\rm in} - \cos\delta_{\rm out}$. Table 1a audits the provenance of this factor by comparing three independent estimates for each flyby with published declinations: (i) the Anderson et al. (2008) published value transcribed directly into the catalog, (ii) the value computed from the published inbound and outbound declination angles, and (iii) the value derived independently from JPL Horizons state-vector reconstruction.
 </p>
 
 <table class="data-table">
-    <caption>
-        Table 1a: Trajectory Asymmetry Factor Audit
-    </caption>
-    <thead>
-        <tr>
-            <th>Flyby</th>
-            <th>$\delta_{\rm in}$ (deg)</th>
-            <th>$\delta_{\rm out}$ (deg)</th>
-            <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (published)</th>
-            <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (computed from decs)</th>
-            <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (Horizons)</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>NEAR</td>
-            <td>$-20.76$</td>
-            <td>$-71.96$</td>
-            <td>$\mathbf{0.625}$</td>
-            <td>$0.625$</td>
-            <td>$0.625$</td>
-        </tr>
-        <tr>
-            <td>Galileo 1990</td>
-            <td>$-12.52$</td>
-            <td>$-34.15$</td>
-            <td>$\mathbf{0.149}$</td>
-            <td>$0.149$</td>
-            <td>$0.149$</td>
-        </tr>
-        <tr>
-            <td>Cassini</td>
-            <td>$-12.92$</td>
-            <td>$-4.99$</td>
-            <td>$\mathbf{-0.022}$</td>
-            <td>$-0.022$</td>
-            <td>$-0.022$</td>
-        </tr>
-        <tr>
-            <td>Galileo 1992</td>
-            <td>$-34.26$</td>
-            <td>$-4.87$</td>
-            <td>$\mathbf{-0.170}$</td>
-            <td>$-0.170$</td>
-            <td>$-0.170$</td>
-        </tr>
-        <tr>
-            <td>Rosetta 2005</td>
-            <td>$-2.81$</td>
-            <td>$-34.29$</td>
-            <td>$\mathbf{0.173}$</td>
-            <td>$0.173$</td>
-            <td>$0.173$</td>
-        </tr>
-        <tr>
-            <td>Rosetta 2007</td>
-            <td>$-10.80$</td>
-            <td>$+18.60$</td>
-            <td>$\mathbf{0.034}$</td>
-            <td>$0.034$</td>
-            <td>$0.034$</td>
-        </tr>
-        <tr>
-            <td>MESSENGER 2005</td>
-            <td>$+31.44$</td>
-            <td>$-31.92$</td>
-            <td>$\mathbf{0.005}$</td>
-            <td>$0.004$</td>
-            <td>$0.005$</td>
-        </tr>
-        <tr>
-            <td>Juno</td>
-            <td>$-26.9$</td>
-            <td>$+34.6$</td>
-            <td>—</td>
-            <td>$0.069$</td>
-            <td>$0.069$</td>
-        </tr>
-    </tbody>
+ <caption>
+ Table 1a: Trajectory Asymmetry Factor Audit
+ </caption>
+ <thead>
+ <tr>
+ <th>Flyby</th>
+ <th>$\delta_{\rm in}$ (deg)</th>
+ <th>$\delta_{\rm out}$ (deg)</th>
+ <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (published)</th>
+ <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (computed from decs)</th>
+ <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (Horizons)</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>NEAR</td>
+ <td>$-20.76$</td>
+ <td>$-71.96$</td>
+ <td>$\mathbf{0.625}$</td>
+ <td>$0.625$</td>
+ <td>$0.625$</td>
+ </tr>
+ <tr>
+ <td>Galileo 1990</td>
+ <td>$-12.52$</td>
+ <td>$-34.15$</td>
+ <td>$\mathbf{0.149}$</td>
+ <td>$0.149$</td>
+ <td>$0.149$</td>
+ </tr>
+ <tr>
+ <td>Cassini</td>
+ <td>$-12.92$</td>
+ <td>$-4.99$</td>
+ <td>$\mathbf{-0.022}$</td>
+ <td>$-0.022$</td>
+ <td>$-0.022$</td>
+ </tr>
+ <tr>
+ <td>Galileo 1992</td>
+ <td>$-34.26$</td>
+ <td>$-4.87$</td>
+ <td>$\mathbf{-0.170}$</td>
+ <td>$-0.170$</td>
+ <td>$-0.170$</td>
+ </tr>
+ <tr>
+ <td>Rosetta 2005</td>
+ <td>$-2.81$</td>
+ <td>$-34.29$</td>
+ <td>$\mathbf{0.173}$</td>
+ <td>$0.173$</td>
+ <td>$0.173$</td>
+ </tr>
+ <tr>
+ <td>Rosetta 2007</td>
+ <td>$-10.80$</td>
+ <td>$+18.60$</td>
+ <td>$\mathbf{0.034}$</td>
+ <td>$0.034$</td>
+ <td>$0.034$</td>
+ </tr>
+ <tr>
+ <td>MESSENGER 2005</td>
+ <td>$+31.44$</td>
+ <td>$-31.92$</td>
+ <td>$\mathbf{0.005}$</td>
+ <td>$0.004$</td>
+ <td>$0.005$</td>
+ </tr>
+ <tr>
+ <td>Juno</td>
+ <td>$-26.9$</td>
+ <td>$+34.6$</td>
+ <td>—</td>
+ <td>$0.069$</td>
+ <td>$0.069$</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>
-    Key finding: With the re-transcribed Anderson et al. (2008) Table I declinations, the computed $\cos\delta_{\rm in} - \cos\delta_{\rm out}$ agrees with the published asymmetry factor for every row, and both agree with the independent JPL Horizons state-vector reconstruction. An earlier version of this catalogue carried declination transcription errors (most consequentially NEAR's outbound leg, entered as $-19.7^\circ$ rather than $-71.96^\circ$, and both Galileo 1992 legs); those errors manufactured an apparent convention mismatch between the tabulated declinations and the published asymmetry factors that does not exist in the primary source. The three-way agreement now shown — published asymmetry, recomputed from the published declinations, and Horizons-derived — removes the declination-provenance question entirely and validates the adopted geometry factors used by both the Anderson empirical model and the TEP kernel. The TEP pipeline loads the published literature values when available (from Anderson et al. 2008 Table I) and computes from Horizons-derived declinations otherwise.
+ Key finding: With the re-transcribed Anderson et al. (2008) Table I declinations, the computed $\cos\delta_{\rm in} - \cos\delta_{\rm out}$ agrees with the published asymmetry factor for every row, and both agree with the independent JPL Horizons state-vector reconstruction. An earlier version of this catalogue carried declination transcription errors (most consequentially NEAR's outbound leg, entered as $-19.7^\circ$ rather than $-71.96^\circ$, and both Galileo 1992 legs); those errors manufactured an apparent convention mismatch between the tabulated declinations and the published asymmetry factors that does not exist in the primary source. The three-way agreement now shown — published asymmetry, recomputed from the published declinations, and Horizons-derived — removes the declination-provenance question entirely and validates the adopted geometry factors used by both the Anderson empirical model and the TEP kernel. The TEP pipeline loads the published literature values when available (from Anderson et al. 2008 Table I) and computes from Horizons-derived declinations otherwise.
 </p>
 
 <p>
-    Provenance of the corrected values. The transcription errors were identified by auditing the catalogue against the Anderson et al. (2008) primary source and its companion trajectory paper (Anderson, Campbell &amp; Nieto 2006), cross-checked against independent reproductions. Corrections were confined to the published tabulated quantities: NEAR's outbound declination ($-71.96^\circ$, not $-19.7^\circ$) and uncertainty ($\pm 0.13$ mm/s, not $\pm 0.01$), Galileo 1992's two declinations ($-34.26^\circ/-4.87^\circ$, not $-30.3^\circ/-33.8^\circ$) and its anomaly ($-4.60 \pm 1.00$ mm/s, previously entered as a null), Cassini's anomaly ($-2 \pm 1$ mm/s, previously entered as $+0.11 \pm 0.05$), MESSENGER's anomaly ($+0.02 \pm 0.01$ mm/s, previously a null), Galileo 1990's inbound declination ($-12.52^\circ$, not $-25.1^\circ$) and uncertainty ($\pm 0.08$ mm/s, not $\pm 0.03$), and Rosetta 2005's anomaly ($+1.80 \pm 0.03$ mm/s) and inbound declination ($-2.81^\circ$, not $-3.4^\circ$). Perigee altitudes were likewise aligned to the primary-source tabulation (539, 960, 303, 1175, 1955, 2347 km). All downstream results in this paper use the corrected catalogue; the corrected geometry factors are corroborated independently by the Horizons column of Table 1a.
+ Provenance of the corrected values. The transcription errors were identified by auditing the catalogue against the Anderson et al. (2008) primary source and its companion trajectory paper (Anderson, Campbell &amp; Nieto 2006), cross-checked against independent reproductions. Corrections were confined to the published tabulated quantities: NEAR's outbound declination ($-71.96^\circ$, not $-19.7^\circ$) and uncertainty ($\pm 0.13$ mm/s, not $\pm 0.01$), Galileo 1992's two declinations ($-34.26^\circ/-4.87^\circ$, not $-30.3^\circ/-33.8^\circ$) and its anomaly ($-4.60 \pm 1.00$ mm/s, previously entered as a null), Cassini's anomaly ($-2 \pm 1$ mm/s, previously entered as $+0.11 \pm 0.05$), MESSENGER's anomaly ($+0.02 \pm 0.01$ mm/s, previously a null), Galileo 1990's inbound declination ($-12.52^\circ$, not $-25.1^\circ$) and uncertainty ($\pm 0.08$ mm/s, not $\pm 0.03$), and Rosetta 2005's anomaly ($+1.80 \pm 0.03$ mm/s) and inbound declination ($-2.81^\circ$, not $-3.4^\circ$). Perigee altitudes were likewise aligned to the primary-source tabulation (539, 960, 303, 1175, 1955, 2347 km). All downstream results in this paper use the corrected catalogue; the corrected geometry factors are corroborated independently by the Horizons column of Table 1a.
 </p>

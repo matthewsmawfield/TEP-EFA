@@ -1,5 +1,4 @@
-v0.5 (Yogyakarta) — 15 December 2026 — Widened screening-window stability scan and three-dimensional trajectory vector audit
+v0.6 (Yogyakarta) — 27 December 2026 — Canonical sigma = 1 reciprocal-metric closure and Cassini PPN alignment
 
-- Added a widened screening-window model comparison and three-dimensional trajectory vector audit across the Earth flyby ensemble, confirming coherent two-way Doppler cancellation and bounded clock-sector residuals
-- Added automated claim-consistency verification linking manuscript summary statistics directly to time-resolved cosmography outputs
-- Aligned theoretical terminology with the standalone chronometric formulation and synchronized companion citations
+- Upgraded the matter-metric and Cassini PPN analysis throughout the manuscript to Paper 0's canonical sigma = 1 Causal Area Reciprocity closure (gamma_PPN - 1 = 0 identically at B_eff = 0 and delta gamma_disf = +4.62e-8 at 1.6 R_sun for B_0 = +1), positioning isotropic and lapse-only forms as explicit diagnostic comparators.
+- Aligned cross-paper handoffs with Paper 0 (Jakarta) and Paper 17 (Lucknow) and standardized equation boxing, sequential numbering, and print formatting.
