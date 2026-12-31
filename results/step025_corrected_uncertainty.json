@@ -1,14 +1,14 @@
 {
   "corrected_uncertainty_budget": {
-    "statistical_relative_uncertainty": 0.12302338460891651,
+    "statistical_relative_uncertainty": 0.008065526027787621,
     "systematic_relative_uncertainty": 0.29172075688918675,
-    "heterogeneity_relative_uncertainty": 1.4943139620069683,
-    "total_relative_uncertainty": 1.527484851057318,
+    "heterogeneity_relative_uncertainty": 1.496672202682984,
+    "total_relative_uncertainty": 1.5248585950815374,
     "variance_contributions": {
-      "statistical": 0.006486665732563199,
-      "systematic": 0.03647378550862064,
-      "heterogeneity": 0.9570395487588159,
-      "total": 0.9999999999999998
+      "statistical": 2.797732899666802e-05,
+      "systematic": 0.03659953092047108,
+      "heterogeneity": 0.9633724917505323,
+      "total": 1.0
     }
   },
   "systematic_breakdown": {
@@ -19,13 +19,13 @@
     "total_systematic": 0.29172075688918675
   },
   "heterogeneity_metrics": {
-    "I_squared_percent": 99.57569245757963,
-    "heterogeneity_relative_uncertainty": 1.4943139620069683
+    "I_squared_percent": 99.6372140827798,
+    "heterogeneity_relative_uncertainty": 1.496672202682984
   },
   "resolution": {
     "issue": "Contradiction between 0.03% and 102% claims",
     "root_cause": "Confusion between variance contributions and total relative uncertainty",
     "fix": "Clearly distinguish between fractional variance contributions and total relative uncertainty",
-    "interpretation": "Total uncertainty is 152.7%, with heterogeneity (95.7%) and systematic (3.6%) as dominant sources"
+    "interpretation": "Total uncertainty is 152.5%, with heterogeneity (96.3%) and systematic (3.7%) as dominant sources"
   }
 }

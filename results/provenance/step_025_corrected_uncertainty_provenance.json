@@ -1,14 +1,14 @@
 {
   "step_name": "step_025_corrected_uncertainty",
   "step_number": "025",
-  "timestamp": "2026-09-26T17:21:42.218191+00:00",
+  "timestamp": "2026-12-31T08:56:56.304739+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step025_corrected_uncertainty.json",
       "description": "Corrected uncertainty budget",
-      "size_bytes": 1278,
-      "hash": "88945ffefab37118478a34762df0684fba366f443bd3bc1acf065b40762d5609"
+      "size_bytes": 1263,
+      "hash": "4a2628cb9535d0a20c05f2f2de74847e1ef9ea5786bccf4e674039c4d0c147cf"
     }
   ],
   "parameters": {},

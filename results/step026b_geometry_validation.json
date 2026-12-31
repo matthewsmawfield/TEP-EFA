@@ -1,0 +1,5008 @@
+{
+  "geometry": {
+    "NEAR": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": -20.56982867710629,
+          "outgoing": -71.97638890322526,
+          "asymmetry": 0.6268357915464181
+        },
+        {
+          "hours": 1,
+          "incoming": -20.56829661955066,
+          "outgoing": -71.9763946036111,
+          "asymmetry": 0.626845280690149
+        },
+        {
+          "hours": 2,
+          "incoming": -20.56961017543313,
+          "outgoing": -71.97653148628214,
+          "asymmetry": 0.6268394978633259
+        },
+        {
+          "hours": 4,
+          "incoming": -20.57150324971781,
+          "outgoing": -71.97608381981777,
+          "asymmetry": 0.6268204589297184
+        }
+      ],
+      "catalogue_asymmetry": 0.625,
+      "cmb_speed_km_s": 396.45514356702785,
+      "alignment": 0.24076648477853319,
+      "factor": 1.1791237163169896
+    },
+    "Galileo_1990": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": -12.475528223463016,
+          "outgoing": -34.17117759529748,
+          "asymmetry": 0.14902513892479619
+        },
+        {
+          "hours": 1,
+          "incoming": -12.475880068232286,
+          "outgoing": -34.17092936248749,
+          "asymmetry": 0.14902137893977518
+        },
+        {
+          "hours": 2,
+          "incoming": -12.476804131344592,
+          "outgoing": -34.170751825173,
+          "asymmetry": 0.14901615434259563
+        },
+        {
+          "hours": 4,
+          "incoming": -12.475181562696017,
+          "outgoing": -34.170563599303996,
+          "asymmetry": 0.1490204270039227
+        }
+      ],
+      "catalogue_asymmetry": 0.149,
+      "cmb_speed_km_s": 403.1120782761932,
+      "alignment": 0.25801449993994086,
+      "factor": 1.04652306952379
+    },
+    "Cassini": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": -12.92097708336481,
+          "outgoing": -4.992012460907616,
+          "asymmetry": -0.0215274459783783
+        },
+        {
+          "hours": 1,
+          "incoming": -12.920883497478181,
+          "outgoing": -4.991048103047699,
+          "asymmetry": -0.02152854520294578
+        },
+        {
+          "hours": 2,
+          "incoming": -12.921386935492615,
+          "outgoing": -4.9909319246332755,
+          "asymmetry": -0.021530686390745846
+        },
+        {
+          "hours": 4,
+          "incoming": -12.920380242942699,
+          "outgoing": -4.991088959213204,
+          "asymmetry": -0.02152651917629611
+        }
+      ],
+      "catalogue_asymmetry": -0.022,
+      "cmb_speed_km_s": 339.7097502662063,
+      "alignment": -0.9566495241543538,
+      "factor": 0.9547546428571428
+    },
+    "Galileo_1992": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": -34.29681511975306,
+          "outgoing": -4.8201808869114595,
+          "asymmetry": -0.17033370643983248
+        },
+        {
+          "hours": 1,
+          "incoming": -34.29535267070932,
+          "outgoing": -4.820093285173234,
+          "asymmetry": -0.17031945260547043
+        },
+        {
+          "hours": 2,
+          "incoming": -34.295424188651296,
+          "outgoing": -4.820248232401669,
+          "asymmetry": -0.17031992868698576
+        },
+        {
+          "hours": 4,
+          "incoming": -34.297128985574396,
+          "outgoing": -4.821300530456392,
+          "asymmetry": -0.1703351509551302
+        }
+      ],
+      "catalogue_asymmetry": -0.17,
+      "cmb_speed_km_s": 411.60310557662257,
+      "alignment": 0.8635029792354623,
+      "factor": 0.48003309806870853
+    },
+    "Rosetta_2005": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": -1.9429211159961408,
+          "outgoing": -34.07366482946206,
+          "asymmetry": 0.17110716178570928
+        },
+        {
+          "hours": 1,
+          "incoming": -1.9401708776670683,
+          "outgoing": -34.07216617861619,
+          "asymmetry": 0.1710941339914892
+        },
+        {
+          "hours": 2,
+          "incoming": -1.9393526209593892,
+          "outgoing": -34.072941148489996,
+          "asymmetry": 0.1711021951062588
+        },
+        {
+          "hours": 4,
+          "incoming": -1.9363967625557659,
+          "outgoing": -34.073576002473175,
+          "asymmetry": 0.17111014740849018
+        }
+      ],
+      "catalogue_asymmetry": 0.173,
+      "cmb_speed_km_s": 369.946800448484,
+      "alignment": -0.5717577487937904,
+      "factor": 1.005411398809524
+    },
+    "Rosetta_2007": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": -10.804753873557763,
+          "outgoing": 18.58970094728325,
+          "asymmetry": 0.03444597178765041
+        },
+        {
+          "hours": 1,
+          "incoming": -10.803719089015866,
+          "outgoing": 18.589412752406986,
+          "asymmetry": 0.034447753800097236
+        },
+        {
+          "hours": 2,
+          "incoming": -10.804941658366923,
+          "outgoing": 18.588202211063066,
+          "asymmetry": 0.03443701886078365
+        },
+        {
+          "hours": 4,
+          "incoming": -10.804698368678167,
+          "outgoing": 18.586919996999804,
+          "asymmetry": 0.03443068153138551
+        }
+      ],
+      "catalogue_asymmetry": 0.034,
+      "cmb_speed_km_s": 403.2486430658749,
+      "alignment": 0.6122746857681072,
+      "factor": 1.0250156152993661
+    },
+    "Rosetta_2009": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": 18.477186139217107,
+          "outgoing": 24.37072732486137,
+          "asymmetry": 0.03755532455868227
+        },
+        {
+          "hours": 1,
+          "incoming": 18.47731653841386,
+          "outgoing": 24.370733384569437,
+          "asymmetry": 0.037554646904961575
+        },
+        {
+          "hours": 2,
+          "incoming": 18.476000567784617,
+          "outgoing": 24.370451187063217,
+          "asymmetry": 0.037559893540112355
+        },
+        {
+          "hours": 4,
+          "incoming": 18.480092326807526,
+          "outgoing": 24.37128459115013,
+          "asymmetry": 0.03754326141923836
+        }
+      ],
+      "catalogue_asymmetry": 0.0373620390694388,
+      "cmb_speed_km_s": 406.41179447116986,
+      "alignment": 0.7957032125800406,
+      "factor": 1.035989536235456
+    },
+    "MESSENGER_2005": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": 32.25023739204391,
+          "outgoing": -32.73429983794571,
+          "asymmetry": 0.004538391833609379
+        },
+        {
+          "hours": 1,
+          "incoming": 32.251202019522424,
+          "outgoing": -32.73814257463919,
+          "asymmetry": 0.0045656764906845115
+        },
+        {
+          "hours": 2,
+          "incoming": 32.24985269962375,
+          "outgoing": -32.74072009919585,
+          "asymmetry": 0.004602572790878945
+        },
+        {
+          "hours": 4,
+          "incoming": 32.24779444775107,
+          "outgoing": -32.744092630853565,
+          "asymmetry": 0.004653577506251616
+        }
+      ],
+      "catalogue_asymmetry": 0.005,
+      "cmb_speed_km_s": 351.31355890755077,
+      "alignment": 0.005186524759897411,
+      "factor": 1.0001569726313764
+    },
+    "Juno": {
+      "arcs": [
+        {
+          "hours": 0.5,
+          "incoming": 14.161976959533284,
+          "outgoing": 39.486741926784404,
+          "asymmetry": 0.19783617973681378
+        },
+        {
+          "hours": 1,
+          "incoming": 14.162414542255036,
+          "outgoing": 39.48633447664267,
+          "asymmetry": 0.19782978906302728
+        },
+        {
+          "hours": 2,
+          "incoming": 14.163320503312669,
+          "outgoing": 39.48660490519828,
+          "asymmetry": 0.1978289215425767
+        },
+        {
+          "hours": 4,
+          "incoming": 14.163420999622296,
+          "outgoing": 39.485865950268675,
+          "asymmetry": 0.19782029112786592
+        }
+      ],
+      "catalogue_asymmetry": 0.1975719169474418,
+      "cmb_speed_km_s": 377.86470732010315,
+      "alignment": -0.45786998208674706,
+      "factor": 1.0087790140476944
+    }
+  },
+  "cases": {
+    "perigee": {
+      "flexible": {
+        "beta": 0.005571586230711976,
+        "b_disf": -1.5197122742181575,
+        "offset": 0.007114628786877916
+      },
+      "fractional_scatter": 1.7302771608947785,
+      "bic": {
+        "Null": 16721.911581131808,
+        "Anderson": 28.715253951577377,
+        "TEP_restricted": 29.156489220901147,
+        "TEP_flexible": 24.50919190356831
+      },
+      "shared_holdout": {
+        "folds": {
+          "NEAR": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 0.8743326808518511,
+            "flexible_parameters": {
+              "beta": 0.005835957162359538,
+              "b_disf": -5.728502058949114,
+              "offset": -0.06756750842418845
+            },
+            "training_names": [
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 5.405645435233804,
+              "TEP_restricted": 7.947612873076663,
+              "TEP_flexible": -0.2574004244271268
+            },
+            "log_score": {
+              "Anderson": -42.30833952281153,
+              "TEP_restricted": -20.24020196746012,
+              "TEP_flexible": -121.2059154479453
+            }
+          },
+          "Galileo_1990": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.0028601165614020006,
+              "b_disf": 15.975466600480136,
+              "offset": -0.30484439285444836
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 3.3898509761813416,
+              "TEP_restricted": 2.180470326378159,
+              "TEP_flexible": 0.9264409900800845
+            },
+            "log_score": {
+              "Anderson": -1.3265566692782602,
+              "TEP_restricted": -2.0276917368059326,
+              "TEP_flexible": -3.5437874864112135
+            }
+          },
+          "Cassini": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.4778879251355268,
+            "flexible_parameters": {
+              "beta": 0.010577758819970817,
+              "b_disf": 0.2736947343073922,
+              "offset": -0.8918678261165911
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -0.911798996700776,
+              "TEP_restricted": -0.0009678430193535285,
+              "TEP_flexible": -0.8930842844444866
+            },
+            "log_score": {
+              "Anderson": -1.6839808680634514,
+              "TEP_restricted": -2.1255344600208006,
+              "TEP_flexible": -1.6904317172193086
+            }
+          },
+          "Galileo_1992": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.0028601165614020006,
+              "b_disf": 15.975466600480136,
+              "offset": -0.30484439285444836
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -3.8365422718511795,
+              "TEP_restricted": -0.665341460122,
+              "TEP_flexible": 3.12835261613782
+            },
+            "log_score": {
+              "Anderson": -1.558778123943798,
+              "TEP_restricted": -4.083058558776081,
+              "TEP_flexible": -11.5796370800159
+            }
+          },
+          "Rosetta_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011595776686614384,
+              "b_disf": 0.08235952354454022,
+              "offset": -1.4850996936931293
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 1.7548324765542933,
+              "TEP_restricted": 2.8408824009209965,
+              "TEP_flexible": 2.2189789411394214
+            },
+            "log_score": {
+              "Anderson": -1.4634312753175511,
+              "TEP_restricted": -1.6455324724421105,
+              "TEP_flexible": -1.4926482755535295
+            }
+          },
+          "Rosetta_2007": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011595776686614384,
+              "b_disf": 0.08235952354454022,
+              "offset": -1.4850996936931293
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.8347713655468024,
+              "TEP_restricted": 0.0011533625131278861,
+              "TEP_flexible": -1.483622265343299
+            },
+            "log_score": {
+              "Anderson": -1.5750860030897245,
+              "TEP_restricted": -1.4634168722521228,
+              "TEP_flexible": -1.8438718878097775
+            }
+          },
+          "Rosetta_2009": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011595776686614384,
+              "b_disf": 0.08235952354454022,
+              "offset": -1.4850996936931293
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.9194993231403799,
+              "TEP_restricted": 0.009691147701393841,
+              "TEP_flexible": -1.4728059980629737
+            },
+            "log_score": {
+              "Anderson": -1.6056544638589128,
+              "TEP_restricted": -1.463372898259423,
+              "TEP_flexible": -1.8284346531794005
+            }
+          },
+          "MESSENGER_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.2011598146474425,
+            "flexible_parameters": {
+              "beta": 0.011291724227895827,
+              "b_disf": 0.10635930338968386,
+              "offset": -1.2947754153937214
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.05284107480929073,
+              "TEP_restricted": 5.34553216172619e-06,
+              "TEP_flexible": -1.2947684985680077
+            },
+            "log_score": {
+              "Anderson": -1.708044562064729,
+              "TEP_restricted": -1.7079745185832629,
+              "TEP_flexible": -1.8863174975075672
+            }
+          },
+          "Juno": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.043275156444229,
+            "flexible_parameters": {
+              "beta": 0.013533085718183662,
+              "b_disf": -0.9585916739185552,
+              "offset": -0.6423128579668873
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 6.346790676257405,
+              "TEP_restricted": 3.5914452779696076,
+              "TEP_flexible": 4.5036256234214
+            },
+            "log_score": {
+              "Anderson": -6.457270947414867,
+              "TEP_restricted": -3.178130340074609,
+              "TEP_flexible": -4.062382348923384
+            }
+          }
+        },
+        "sum_log_score": {
+          "Anderson": -59.68714243584282,
+          "TEP_restricted": -37.93491382467446,
+          "TEP_flexible": -149.13342639456542
+        }
+      },
+      "folds": {
+        "NEAR": {
+          "training_cv": 3.095468650363367,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0025680900980224702,
+            "b_disf": -114.46764331171701,
+            "offset": 0.005020312714112754
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 2.4267400933017376,
+            "TEP_restricted": 10.27091534984649,
+            "TEP_flexible": -62.39345598355307
+          },
+          "log_score": {
+            "Anderson": -4.013897999334622,
+            "TEP_restricted": -4.383233003198001,
+            "TEP_flexible": -6.259462492267423
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.7456814132039278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004719781102270496,
+            "b_disf": -114.41560430325192,
+            "offset": 0.008229383742354051
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.1630139789174443,
+            "TEP_restricted": 0.7317083927664464,
+            "TEP_flexible": -5.030539628543497
+          },
+          "log_score": {
+            "Anderson": -2.548462523281666,
+            "TEP_restricted": -4.268653617676025,
+            "TEP_flexible": -3.61101797755719
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.7300313580346278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005571380810656109,
+            "b_disf": -1.519688086780392,
+            "offset": 0.007176637467527118
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.3433817479067784,
+            "TEP_restricted": -0.0010570258620204588,
+            "TEP_flexible": 0.006483279099482881
+          },
+          "log_score": {
+            "Anderson": -2.0843201953497914,
+            "TEP_restricted": -2.916820031070661,
+            "TEP_flexible": -2.9317357945807316
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.7456814132039278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004719781102270496,
+            "b_disf": -114.41560430325192,
+            "offset": 0.008229383742354051
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3162679788056608,
+            "TEP_restricted": -0.2232710642916208,
+            "TEP_flexible": -46.8963279930281
+          },
+          "log_score": {
+            "Anderson": -2.6961449797291404,
+            "TEP_restricted": -9.304408963439352,
+            "TEP_flexible": -5.457542662136622
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 2.63941460996897,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009057086978103588,
+            "b_disf": -115.76341428466269,
+            "offset": 0.005598548696952382
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.5444525217076873,
+            "TEP_restricted": 2.6942151371152114,
+            "TEP_flexible": 0.11362582313454193
+          },
+          "log_score": {
+            "Anderson": -1.6632541659063447,
+            "TEP_restricted": -2.8885176955539684,
+            "TEP_flexible": -15.372157655375572
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 2.63941460996897,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009057086978103588,
+            "b_disf": -115.76341428466269,
+            "offset": 0.005598548696952382
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2589953064430105,
+            "TEP_restricted": 0.0010938174492696319,
+            "TEP_flexible": 0.005380217844670649
+          },
+          "log_score": {
+            "Anderson": -0.6020081911342433,
+            "TEP_restricted": 2.0038783190582,
+            "TEP_flexible": 1.9984494907959778
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 2.63941460996897,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009057086978103588,
+            "b_disf": -115.76341428466269,
+            "offset": 0.005598548696952382
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2852829155380648,
+            "TEP_restricted": 0.00919081931186235,
+            "TEP_flexible": 0.002567213678804133
+          },
+          "log_score": {
+            "Anderson": -0.7088784809179205,
+            "TEP_restricted": 1.9574260875641762,
+            "TEP_flexible": 2.0664000213393043
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.7300312189009388,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005608008600076571,
+            "b_disf": -1.5026020768868582,
+            "offset": -0.0013957148977854505
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.021690609478069525,
+            "TEP_restricted": 5.825825755105447e-06,
+            "TEP_flexible": -0.0013922805399627961
+          },
+          "log_score": {
+            "Anderson": 2.3285470159263233,
+            "TEP_restricted": 1.6873981707993784,
+            "TEP_flexible": 1.4953583962747556
+          }
+        },
+        "Juno": {
+          "training_cv": 0.4074349871194649,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.012582672724380411,
+            "b_disf": -1.5319644160084989,
+            "offset": 0.015723686187431266
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 4.7787849454459765,
+            "TEP_restricted": 5.001694795628786,
+            "TEP_flexible": 4.775980736625286
+          },
+          "log_score": {
+            "Anderson": -4.596974817115544,
+            "TEP_restricted": -4.642588405799127,
+            "TEP_flexible": -4.59638752988581
+          }
+        }
+      },
+      "spacecraft_scores": {
+        "Anderson": -16.58539433684295,
+        "TEP_restricted": -22.75551913931538,
+        "TEP_flexible": -32.668096203393304
+      },
+      "galileo": {
+        "Galileo_1990": {
+          "training_cv": 1.7456814132039278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004719781102270496,
+            "b_disf": -114.41560430325192,
+            "offset": 0.008229383742354051
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.1630139789174443,
+            "TEP_restricted": 0.7317083927664464,
+            "TEP_flexible": -5.030539628543497
+          },
+          "log_score": {
+            "Anderson": -2.548462523281666,
+            "TEP_restricted": -4.268653617676025,
+            "TEP_flexible": -3.61101797755719
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.7456814132039278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004719781102270496,
+            "b_disf": -114.41560430325192,
+            "offset": 0.008229383742354051
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3162679788056608,
+            "TEP_restricted": -0.2232710642916208,
+            "TEP_flexible": -46.8963279930281
+          },
+          "log_score": {
+            "Anderson": -2.6961449797291404,
+            "TEP_restricted": -9.304408963439352,
+            "TEP_flexible": -5.457542662136622
+          }
+        }
+      }
+    },
+    "states": {
+      "flexible": {
+        "beta": 0.005562184775364388,
+        "b_disf": -1.5200959706656314,
+        "offset": 0.007102494902677749
+      },
+      "fractional_scatter": 1.7305899914456984,
+      "bic": {
+        "Null": 16721.911581131808,
+        "Anderson": 28.63390753983167,
+        "TEP_restricted": 29.165521049124283,
+        "TEP_flexible": 24.499221602474755
+      },
+      "shared_holdout": {
+        "folds": {
+          "NEAR": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 0.8743326808518511,
+            "flexible_parameters": {
+              "beta": 0.00584650054670812,
+              "b_disf": -5.7048629686882455,
+              "offset": -0.06524954882313096
+            },
+            "training_names": [
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 5.409202851190186,
+              "TEP_restricted": 8.021604237016913,
+              "TEP_flexible": -0.24772145755654024
+            },
+            "log_score": {
+              "Anderson": -42.271677230803945,
+              "TEP_restricted": -19.721704851625734,
+              "TEP_flexible": -121.03605286926576
+            }
+          },
+          "Galileo_1990": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.002853981901435011,
+              "b_disf": 15.858123727312796,
+              "offset": -0.30146688150219053
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 3.3826863466837325,
+              "TEP_restricted": 2.167651931219549,
+              "TEP_flexible": 0.9209037519757539
+            },
+            "log_score": {
+              "Anderson": -1.3285102021705715,
+              "TEP_restricted": -2.0391249151336868,
+              "TEP_flexible": -3.552263405169759
+            }
+          },
+          "Cassini": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.4778879251355268,
+            "flexible_parameters": {
+              "beta": 0.010579755025501899,
+              "b_disf": 0.2410647371948327,
+              "offset": -0.8822038669721752
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -0.8904998594854334,
+              "TEP_restricted": -0.0008799534073244354,
+              "TEP_flexible": -0.8833151843555753
+            },
+            "log_score": {
+              "Anderson": -1.6913311967611375,
+              "TEP_restricted": -2.1255896389140556,
+              "TEP_flexible": -1.693842762175734
+            }
+          },
+          "Galileo_1992": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.002853981901435011,
+              "b_disf": 15.858123727312796,
+              "offset": -0.30146688150219053
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -3.835222585074959,
+              "TEP_restricted": -0.6627192427610188,
+              "TEP_flexible": 3.109687744487432
+            },
+            "log_score": {
+              "Anderson": -1.5591198287946937,
+              "TEP_restricted": -4.086555920250195,
+              "TEP_flexible": -11.530816011913785
+            }
+          },
+          "Rosetta_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011566604956659671,
+              "b_disf": 0.06531954255651531,
+              "offset": -1.4768540998359798
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 1.7317763401130473,
+              "TEP_restricted": 2.792855930214324,
+              "TEP_flexible": 2.172969347635327
+            },
+            "log_score": {
+              "Anderson": -1.4638715197131769,
+              "TEP_restricted": -1.6290848259883457,
+              "TEP_flexible": -1.4865124467195285
+            }
+          },
+          "Rosetta_2007": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011566604956659671,
+              "b_disf": 0.06531954255651531,
+              "offset": -1.4768540998359798
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.8436471338201301,
+              "TEP_restricted": 0.0012042917960803476,
+              "TEP_flexible": -1.4753089381667566
+            },
+            "log_score": {
+              "Anderson": -1.5775335152099856,
+              "TEP_restricted": -1.4634165495972018,
+              "TEP_flexible": -1.8396758883002087
+            }
+          },
+          "Rosetta_2009": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011566604956659671,
+              "b_disf": 0.06531954255651531,
+              "offset": -1.4768540998359798
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.922341727294762,
+              "TEP_restricted": 0.010471626191249575,
+              "TEP_flexible": -1.463549731849143
+            },
+            "log_score": {
+              "Anderson": -1.60653557771401,
+              "TEP_restricted": -1.4633755467917078,
+              "TEP_flexible": -1.823860206630504
+            }
+          },
+          "MESSENGER_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.2011598146474425,
+            "flexible_parameters": {
+              "beta": 0.011287489325563251,
+              "b_disf": 0.07741557652721,
+              "offset": -1.283242881242755
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.04853916260289297,
+              "TEP_restricted": 3.85448442843638e-06,
+              "TEP_flexible": -1.2832378760482013
+            },
+            "log_score": {
+              "Anderson": -1.7080173132261154,
+              "TEP_restricted": -1.7079745247365832,
+              "TEP_flexible": -1.8832023304309646
+            }
+          },
+          "Juno": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.043275156444229,
+            "flexible_parameters": {
+              "beta": 0.013549863834714591,
+              "b_disf": -0.9854881465047478,
+              "offset": -0.6306169173408172
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 6.339752851930033,
+              "TEP_restricted": 3.5742042841657042,
+              "TEP_flexible": 4.518772027739343
+            },
+            "log_score": {
+              "Anderson": -6.446579009608465,
+              "TEP_restricted": -3.1633361038586303,
+              "TEP_flexible": -4.078746979196829
+            }
+          }
+        },
+        "sum_log_score": {
+          "Anderson": -59.653175394002105,
+          "TEP_restricted": -37.40016287689615,
+          "TEP_flexible": -148.9249728998031
+        }
+      },
+      "folds": {
+        "NEAR": {
+          "training_cv": 3.141157251757707,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002507962523978169,
+            "b_disf": -114.35378472823129,
+            "offset": 0.005001787454905877
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 2.41729677405136,
+            "TEP_restricted": 10.151589803355703,
+            "TEP_flexible": -61.375128078842316
+          },
+          "log_score": {
+            "Anderson": -4.003519096181452,
+            "TEP_restricted": -4.386550578761632,
+            "TEP_flexible": -6.2558731598738095
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.745793569995082,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0046572748559654455,
+            "b_disf": -114.30148330284165,
+            "offset": 0.008300531509125016
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.1706755736242282,
+            "TEP_restricted": 0.7291273958127371,
+            "TEP_flexible": -4.9482848465002025
+          },
+          "log_score": {
+            "Anderson": -2.537931884832197,
+            "TEP_restricted": -4.291779179313039,
+            "TEP_flexible": -3.6021179040296443
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.7303439730919745,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005562033274752781,
+            "b_disf": -1.5200861837268942,
+            "offset": 0.007164320265488159
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.33712150722843565,
+            "TEP_restricted": -0.0009612254203121082,
+            "TEP_flexible": 0.006534020520072981
+          },
+          "log_score": {
+            "Anderson": -2.096939767091742,
+            "TEP_restricted": -2.9170124000676747,
+            "TEP_flexible": -2.9318345346236088
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.745793569995082,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0046572748559654455,
+            "b_disf": -114.30148330284165,
+            "offset": 0.008300531509125016
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3272887106902085,
+            "TEP_restricted": -0.22291713382114461,
+            "TEP_flexible": -46.40579832624141
+          },
+          "log_score": {
+            "Anderson": -2.6854859487424294,
+            "TEP_restricted": -9.308888450287672,
+            "TEP_flexible": -5.446769353640313
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 2.62033253760199,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009157004423886083,
+            "b_disf": -115.62828079665366,
+            "offset": 0.005633066292227379
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.5427608458515109,
+            "TEP_restricted": 2.678097391121273,
+            "TEP_flexible": 0.11560960111995047
+          },
+          "log_score": {
+            "Anderson": -1.6619312084180273,
+            "TEP_restricted": -2.8751840772971464,
+            "TEP_flexible": -15.037512957598366
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 2.62033253760199,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009157004423886083,
+            "b_disf": -115.62828079665366,
+            "offset": 0.005633066292227379
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2644097978163426,
+            "TEP_restricted": 0.0011548074078364752,
+            "TEP_flexible": 0.005397389446644341
+          },
+          "log_score": {
+            "Anderson": -0.6164808638313188,
+            "TEP_restricted": 2.0041967190204426,
+            "TEP_flexible": 1.9988210743224228
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 2.62033253760199,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009157004423886083,
+            "b_disf": -115.62828079665366,
+            "offset": 0.005633066292227379
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2890736895261946,
+            "TEP_restricted": 0.010041346737649505,
+            "TEP_flexible": 0.0022876536427195596
+          },
+          "log_score": {
+            "Anderson": -0.715845173848804,
+            "TEP_restricted": 1.9387752158220863,
+            "TEP_flexible": 2.0686264588390313
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.7303438136010296,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005601331179986959,
+            "b_disf": -1.5024045990775123,
+            "offset": -0.0016529820980671116
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.01998930606980463,
+            "TEP_restricted": 4.201784463707044e-06,
+            "TEP_flexible": -0.0016504988750067427
+          },
+          "log_score": {
+            "Anderson": 2.4051606353151898,
+            "TEP_restricted": 1.687072713866016,
+            "TEP_flexible": 1.4800531610774001
+          }
+        },
+        "Juno": {
+          "training_cv": 0.3981133443149036,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.012631171795088528,
+            "b_disf": -1.5322007892033738,
+            "offset": 0.015784548900627075
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 4.82663451621933,
+            "TEP_restricted": 4.94345516679706,
+            "TEP_flexible": 4.792774572239846
+          },
+          "log_score": {
+            "Anderson": -4.726470763802809,
+            "TEP_restricted": -4.750399268239573,
+            "TEP_flexible": -4.719426736022012
+          }
+        }
+      },
+      "spacecraft_scores": {
+        "Anderson": -16.639444071433587,
+        "TEP_restricted": -22.899769305258193,
+        "TEP_flexible": -32.446033951548905
+      },
+      "galileo": {
+        "Galileo_1990": {
+          "training_cv": 1.745793569995082,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0046572748559654455,
+            "b_disf": -114.30148330284165,
+            "offset": 0.008300531509125016
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.1706755736242282,
+            "TEP_restricted": 0.7291273958127371,
+            "TEP_flexible": -4.9482848465002025
+          },
+          "log_score": {
+            "Anderson": -2.537931884832197,
+            "TEP_restricted": -4.291779179313039,
+            "TEP_flexible": -3.6021179040296443
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.745793569995082,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0046572748559654455,
+            "b_disf": -114.30148330284165,
+            "offset": 0.008300531509125016
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3272887106902085,
+            "TEP_restricted": -0.22291713382114461,
+            "TEP_flexible": -46.40579832624141
+          },
+          "log_score": {
+            "Anderson": -2.6854859487424294,
+            "TEP_restricted": -9.308888450287672,
+            "TEP_flexible": -5.446769353640313
+          }
+        }
+      }
+    },
+    "independent_arcs": {
+      "flexible": {
+        "beta": 0.005550480759685048,
+        "b_disf": -1.5173448689265088,
+        "offset": 0.0070924104887301765
+      },
+      "fractional_scatter": 1.7360572854744394,
+      "bic": {
+        "Null": 16721.911581131808,
+        "Anderson": 28.64612822507318,
+        "TEP_restricted": 29.15518533308763,
+        "TEP_flexible": 24.501579275787954
+      },
+      "shared_holdout": {
+        "folds": {
+          "NEAR": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 0.8743326808518511,
+            "flexible_parameters": {
+              "beta": 0.005840692022847608,
+              "b_disf": -5.709401165596255,
+              "offset": -0.06565748228584292
+            },
+            "training_names": [
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 5.409202851190186,
+              "TEP_restricted": 7.991769723428592,
+              "TEP_flexible": -0.25320097773294803
+            },
+            "log_score": {
+              "Anderson": -42.271677230803945,
+              "TEP_restricted": -19.929928248603158,
+              "TEP_flexible": -121.13220186088125
+            }
+          },
+          "Galileo_1990": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.00284667796139391,
+              "b_disf": 15.96086147654902,
+              "offset": -0.3012077965002286
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 3.3826863466837325,
+              "TEP_restricted": 2.175687980738125,
+              "TEP_flexible": 0.9240039866186593
+            },
+            "log_score": {
+              "Anderson": -1.3285102021705715,
+              "TEP_restricted": -2.0319474628724663,
+              "TEP_flexible": -3.54751590785341
+            }
+          },
+          "Cassini": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.4778879251355268,
+            "flexible_parameters": {
+              "beta": 0.010579959031977674,
+              "b_disf": 0.2537785130808759,
+              "offset": -0.885526105905021
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -0.8904998594854334,
+              "TEP_restricted": -0.0008866881392869729,
+              "TEP_flexible": -0.8866435659812555
+            },
+            "log_score": {
+              "Anderson": -1.6913311967611375,
+              "TEP_restricted": -2.1255854106259724,
+              "TEP_flexible": -1.6926772357430682
+            }
+          },
+          "Galileo_1992": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.00284667796139391,
+              "b_disf": 15.96086147654902,
+              "offset": -0.3012077965002286
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -3.835222585074959,
+              "TEP_restricted": -0.6637005519644389,
+              "TEP_flexible": 3.1260482885697236
+            },
+            "log_score": {
+              "Anderson": -1.5591198287946937,
+              "TEP_restricted": -4.085246834110613,
+              "TEP_flexible": -11.573603341481709
+            }
+          },
+          "Rosetta_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011570532702432924,
+              "b_disf": 0.07703338773837388,
+              "offset": -1.4821556205042767
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 1.7317763401130473,
+              "TEP_restricted": 2.8007702165804944,
+              "TEP_flexible": 2.1731920489251833
+            },
+            "log_score": {
+              "Anderson": -1.4638715197131769,
+              "TEP_restricted": -1.631741776689638,
+              "TEP_flexible": -1.486540429026977
+            }
+          },
+          "Rosetta_2007": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011570532702432924,
+              "b_disf": 0.07703338773837388,
+              "offset": -1.4821556205042767
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.8436471338201301,
+              "TEP_restricted": 0.0012104001206788217,
+              "TEP_flexible": -1.4806043074303883
+            },
+            "log_score": {
+              "Anderson": -1.5775335152099856,
+              "TEP_restricted": -1.4634165109574546,
+              "TEP_flexible": -1.842345939174458
+            }
+          },
+          "Rosetta_2009": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011570532702432924,
+              "b_disf": 0.07703338773837388,
+              "offset": -1.4821556205042767
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.922341727294762,
+              "TEP_restricted": 0.009868942485490906,
+              "TEP_flexible": -1.4696289848486097
+            },
+            "log_score": {
+              "Anderson": -1.60653557771401,
+              "TEP_restricted": -1.4633734835666978,
+              "TEP_flexible": -1.826861322724095
+            }
+          },
+          "MESSENGER_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.2011598146474425,
+            "flexible_parameters": {
+              "beta": 0.011289816153021442,
+              "b_disf": 0.0890466666000053,
+              "offset": -1.2872213237989418
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.04853916260289297,
+              "TEP_restricted": 3.8290448939948565e-06,
+              "TEP_flexible": -1.2872163583968574
+            },
+            "log_score": {
+              "Anderson": -1.7080173132261154,
+              "TEP_restricted": -1.707974524841572,
+              "TEP_flexible": -1.884274075290261
+            }
+          },
+          "Juno": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.043275156444229,
+            "flexible_parameters": {
+              "beta": 0.013556644530531245,
+              "b_disf": -0.9773331038546286,
+              "offset": -0.6336909695740744
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 6.339752851930033,
+              "TEP_restricted": 3.587164112447483,
+              "TEP_flexible": 4.526996738898191
+            },
+            "log_score": {
+              "Anderson": -6.446579009608465,
+              "TEP_restricted": -3.174450092545478,
+              "TEP_flexible": -4.087656222612041
+            }
+          }
+        },
+        "sum_log_score": {
+          "Anderson": -59.653175394002105,
+          "TEP_restricted": -37.61366434481305,
+          "TEP_flexible": -149.07367633478725
+        }
+      },
+      "folds": {
+        "NEAR": {
+          "training_cv": 3.142620025237849,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002509940804247156,
+            "b_disf": -114.32526778132237,
+            "offset": 0.00496645665212932
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 2.4162979938270945,
+            "TEP_restricted": 10.158811077904758,
+            "TEP_flexible": -61.26915033632979
+          },
+          "log_score": {
+            "Anderson": -4.003652059325533,
+            "TEP_restricted": -4.387691156794443,
+            "TEP_flexible": -6.254587240308679
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.7521122558852988,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004657970667997085,
+            "b_disf": -114.27285313410212,
+            "offset": 0.00822586390073845
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.167236044730784,
+            "TEP_restricted": 0.7298240661525559,
+            "TEP_flexible": -4.958117136624355
+          },
+          "log_score": {
+            "Anderson": -2.5396514243804815,
+            "TEP_restricted": -4.26662535581563,
+            "TEP_flexible": -3.6030057649541463
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.7358109388599716,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005550328392658402,
+            "b_disf": -1.517334654463258,
+            "offset": 0.007154045243702523
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.3362849040978705,
+            "TEP_restricted": -0.0009673666308973274,
+            "TEP_flexible": 0.0065213194767002455
+          },
+          "log_score": {
+            "Anderson": -2.097796825436841,
+            "TEP_restricted": -2.9170000439141575,
+            "TEP_flexible": -2.9318085848818165
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.7521122558852988,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004657970667997085,
+            "b_disf": -114.27285313410212,
+            "offset": 0.00822586390073845
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3233890411547555,
+            "TEP_restricted": -0.22263515716902108,
+            "TEP_flexible": -46.39800571280336
+          },
+          "log_score": {
+            "Anderson": -2.6871038953879722,
+            "TEP_restricted": -9.305123482770673,
+            "TEP_flexible": -5.449250566179589
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 2.6330052163540643,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009092244779174113,
+            "b_disf": -115.60728291865563,
+            "offset": 0.0056101932396887
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.5405650145124836,
+            "TEP_restricted": 2.6698064952975793,
+            "TEP_flexible": 0.11508019863233103
+          },
+          "log_score": {
+            "Anderson": -1.6634636449079139,
+            "TEP_restricted": -2.8767344829484593,
+            "TEP_flexible": -15.040245368410098
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 2.6330052163540643,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009092244779174113,
+            "b_disf": -115.60728291865563,
+            "offset": 0.0056101932396887
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.26334008299658607,
+            "TEP_restricted": 0.0011538019381121256,
+            "TEP_flexible": 0.005375479500409884
+          },
+          "log_score": {
+            "Anderson": -0.6166129603940961,
+            "TEP_restricted": 2.0041767329170073,
+            "TEP_flexible": 1.9986508144397535
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 2.6330052163540643,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009092244779174113,
+            "b_disf": -115.60728291865563,
+            "offset": 0.0056101932396887
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.28790419273658374,
+            "TEP_restricted": 0.009407471770979758,
+            "TEP_flexible": 0.0024860047431664563
+          },
+          "log_score": {
+            "Anderson": -0.7159168091582337,
+            "TEP_restricted": 1.9528453202985376,
+            "TEP_flexible": 2.0670819830071516
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.7358107762892687,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005587714626497917,
+            "b_disf": -1.5000796160102519,
+            "offset": -0.0014720487799394619
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.01993997656740737,
+            "TEP_restricted": 4.168807827243762e-06,
+            "TEP_flexible": -0.0014695917975894191
+          },
+          "log_score": {
+            "Anderson": 2.404528353076367,
+            "TEP_restricted": 1.687066112469272,
+            "TEP_flexible": 1.4908043010055096
+          }
+        },
+        "Juno": {
+          "training_cv": 0.39917490118848803,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.012624051282405346,
+            "b_disf": -1.5290298054373064,
+            "offset": 0.01579826305852482
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 4.823476458583902,
+            "TEP_restricted": 4.954029295501801,
+            "TEP_flexible": 4.797962404617957
+          },
+          "log_score": {
+            "Anderson": -4.711725423938983,
+            "TEP_restricted": -4.738446543868075,
+            "TEP_flexible": -4.706418793193713
+          }
+        }
+      },
+      "spacecraft_scores": {
+        "Anderson": -16.631394689853686,
+        "TEP_restricted": -22.84753290042663,
+        "TEP_flexible": -32.42877921947562
+      },
+      "galileo": {
+        "Galileo_1990": {
+          "training_cv": 1.7521122558852988,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004657970667997085,
+            "b_disf": -114.27285313410212,
+            "offset": 0.00822586390073845
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.167236044730784,
+            "TEP_restricted": 0.7298240661525559,
+            "TEP_flexible": -4.958117136624355
+          },
+          "log_score": {
+            "Anderson": -2.5396514243804815,
+            "TEP_restricted": -4.26662535581563,
+            "TEP_flexible": -3.6030057649541463
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.7521122558852988,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004657970667997085,
+            "b_disf": -114.27285313410212,
+            "offset": 0.00822586390073845
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3233890411547555,
+            "TEP_restricted": -0.22263515716902108,
+            "TEP_flexible": -46.39800571280336
+          },
+          "log_score": {
+            "Anderson": -2.6871038953879722,
+            "TEP_restricted": -9.305123482770673,
+            "TEP_flexible": -5.449250566179589
+          }
+        }
+      }
+    },
+    "integrated": {
+      "flexible": {
+        "beta": 0.002420514294952423,
+        "b_disf": -1.486508690887234,
+        "offset": 0.0074820069881791655
+      },
+      "fractional_scatter": 1.6390618727336952,
+      "bic": {
+        "Null": 16721.911581131808,
+        "Anderson": 28.507128328305253,
+        "TEP_restricted": 28.475138464498944,
+        "TEP_flexible": 24.19736293799819
+      },
+      "shared_holdout": {
+        "folds": {
+          "NEAR": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 0.8743326808518511,
+            "flexible_parameters": {
+              "beta": 0.0024265706800674415,
+              "b_disf": -5.552177268327739,
+              "offset": -0.030632828922017245
+            },
+            "training_names": [
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 5.405645435233804,
+              "TEP_restricted": 8.709825860911812,
+              "TEP_flexible": 0.011450013365834576
+            },
+            "log_score": {
+              "Anderson": -42.30833952281153,
+              "TEP_restricted": -15.23464681771617,
+              "TEP_flexible": -116.53226965692515
+            }
+          },
+          "Galileo_1990": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.0012310334382652605,
+              "b_disf": 14.101582576953385,
+              "offset": -0.29827738236195883
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 3.3898509761813416,
+              "TEP_restricted": 1.9582822744075277,
+              "TEP_flexible": 0.834238202012135
+            },
+            "log_score": {
+              "Anderson": -1.3265566692782602,
+              "TEP_restricted": -2.237751614606872,
+              "TEP_flexible": -3.6869645355666227
+            }
+          },
+          "Cassini": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.4778879251355268,
+            "flexible_parameters": {
+              "beta": 0.004382243229367947,
+              "b_disf": -0.041200454257874365,
+              "offset": -0.7821472135000581
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -0.911798996700776,
+              "TEP_restricted": -0.0007624687346779743,
+              "TEP_flexible": -0.7831558394303404
+            },
+            "log_score": {
+              "Anderson": -1.6839808680634514,
+              "TEP_restricted": -2.1256634019795513,
+              "TEP_flexible": -1.7305440064671624
+            }
+          },
+          "Galileo_1992": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.0012310334382652605,
+              "b_disf": 14.101582576953385,
+              "offset": -0.29827738236195883
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -3.8365422718511795,
+              "TEP_restricted": -0.6736361351986005,
+              "TEP_flexible": 2.9493341246729643
+            },
+            "log_score": {
+              "Anderson": -1.558778123943798,
+              "TEP_restricted": -4.072010944333126,
+              "TEP_flexible": -11.116248218119626
+            }
+          },
+          "Rosetta_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.004727042036540867,
+              "b_disf": -0.15976262954329395,
+              "offset": -1.3338460950804936
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 1.7548324765542933,
+              "TEP_restricted": 2.5808462886222423,
+              "TEP_flexible": 2.113960255496612
+            },
+            "log_score": {
+              "Anderson": -1.4634312753175511,
+              "TEP_restricted": -1.5657614098201917,
+              "TEP_flexible": -1.479686558364743
+            }
+          },
+          "Rosetta_2007": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.004727042036540867,
+              "b_disf": -0.15976262954329395,
+              "offset": -1.3338460950804936
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.8347713655468024,
+              "TEP_restricted": 0.0007007573618767506,
+              "TEP_flexible": -1.33293072190138
+            },
+            "log_score": {
+              "Anderson": -1.5750860030897245,
+              "TEP_restricted": -1.4634197780217846,
+              "TEP_flexible": -1.7714240850548173
+            }
+          },
+          "Rosetta_2009": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.004727042036540867,
+              "b_disf": -0.15976262954329395,
+              "offset": -1.3338460950804936
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.9194993231403799,
+              "TEP_restricted": 0.007308759327999087,
+              "TEP_flexible": -1.324416693231265
+            },
+            "log_score": {
+              "Anderson": -1.6056544638589128,
+              "TEP_restricted": -1.4633660818893632,
+              "TEP_flexible": -1.7585754390427566
+            }
+          },
+          "MESSENGER_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.2011598146474425,
+            "flexible_parameters": {
+              "beta": 0.004640515727068789,
+              "b_disf": -0.16481757380172005,
+              "offset": -1.1632905820414525
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.05284107480929073,
+              "TEP_restricted": 4.681960505963275e-06,
+              "TEP_flexible": -1.1632843469179874
+            },
+            "log_score": {
+              "Anderson": -1.708044562064729,
+              "TEP_restricted": -1.7079745213216624,
+              "TEP_flexible": -1.8524227096655057
+            }
+          },
+          "Juno": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.043275156444229,
+            "flexible_parameters": {
+              "beta": 0.005513806564179836,
+              "b_disf": -1.1373500861144357,
+              "offset": -0.5229767122580156
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 6.346790676257405,
+              "TEP_restricted": 3.3202228404246914,
+              "TEP_flexible": 4.366264689531745
+            },
+            "log_score": {
+              "Anderson": -6.457270947414867,
+              "TEP_restricted": -2.9536474842045033,
+              "TEP_flexible": -3.9164820532616904
+            }
+          }
+        },
+        "sum_log_score": {
+          "Anderson": -59.68714243584282,
+          "TEP_restricted": -32.82424205389322,
+          "TEP_flexible": -143.84461726246803
+        }
+      },
+      "folds": {
+        "NEAR": {
+          "training_cv": 3.2098705543749593,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0010962293766087678,
+            "b_disf": -114.44135937820546,
+            "offset": 0.004762868831352611
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 2.349763087978296,
+            "TEP_restricted": 10.297850153191174,
+            "TEP_flexible": -67.7241905346053
+          },
+          "log_score": {
+            "Anderson": -4.024219315481517,
+            "TEP_restricted": -4.421687753865839,
+            "TEP_flexible": -6.370347644263413
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.634623487147331,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002202586660314123,
+            "b_disf": -114.38919434575429,
+            "offset": 0.008489359391025263
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.2264756506681442,
+            "TEP_restricted": 0.7012283524392526,
+            "TEP_flexible": -5.2795230030272675
+          },
+          "log_score": {
+            "Anderson": -2.5163799010223356,
+            "TEP_restricted": -4.981466729382914,
+            "TEP_flexible": -3.64234763224823
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.6388208830590703,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002420461172373724,
+            "b_disf": -1.4865111372992474,
+            "offset": 0.007549824256947219
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.35824008118917094,
+            "TEP_restricted": -0.0008868526951601238,
+            "TEP_flexible": 0.006956363165216264
+          },
+          "log_score": {
+            "Anderson": -2.0692548025618254,
+            "TEP_restricted": -2.917162056296276,
+            "TEP_flexible": -2.9326787255270657
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.634623487147331,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002202586660314123,
+            "b_disf": -114.38919434575429,
+            "offset": 0.008489359391025263
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3880921940955544,
+            "TEP_restricted": -0.24121790990105105,
+            "TEP_flexible": -55.48775364837229
+          },
+          "log_score": {
+            "Anderson": -2.6659806460275224,
+            "TEP_restricted": -9.212494818666151,
+            "TEP_flexible": -5.5839412716543615
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 2.3869432733703637,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.00044910526966219355,
+            "b_disf": -115.64946910799858,
+            "offset": 0.006088668474844919
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.5920411003329501,
+            "TEP_restricted": 2.685743397667313,
+            "TEP_flexible": 0.1287623736169185
+          },
+          "log_score": {
+            "Anderson": -1.630164511972748,
+            "TEP_restricted": -2.7864653434658946,
+            "TEP_flexible": -14.388121920337701
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 2.3869432733703637,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.00044910526966219355,
+            "b_disf": -115.64946910799858,
+            "offset": 0.006088668474844919
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2816331270294207,
+            "TEP_restricted": 0.0007292392678805998,
+            "TEP_flexible": 0.00592337472756633
+          },
+          "log_score": {
+            "Anderson": -0.5998800850389026,
+            "TEP_restricted": 2.0020055944490456,
+            "TEP_flexible": 2.0016349042222874
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 2.3869432733703637,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.00044910526966219355,
+            "b_disf": -115.64946910799858,
+            "offset": 0.006088668474844919
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.3102184386833068,
+            "TEP_restricted": 0.007605819919167643,
+            "TEP_flexible": 0.00323940602384157
+          },
+          "log_score": {
+            "Anderson": -0.7081076105087167,
+            "TEP_restricted": 2.0046508353791115,
+            "TEP_flexible": 2.062927129245236
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.6388207877719363,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0024345719606987826,
+            "b_disf": -1.4703528486384998,
+            "offset": -0.00047869340622857604
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.022623006479959126,
+            "TEP_restricted": 5.434276376971361e-06,
+            "TEP_flexible": -0.00047542291934448767
+          },
+          "log_score": {
+            "Anderson": 2.3384264742747525,
+            "TEP_restricted": 1.6873195492394755,
+            "TEP_flexible": 1.5996391210499228
+          }
+        },
+        "Juno": {
+          "training_cv": 0.3749012615532338,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005361153216901311,
+            "b_disf": -1.5123305258428459,
+            "offset": 0.016207399521538855
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 4.873775690928352,
+            "TEP_restricted": 5.0683661269379785,
+            "TEP_flexible": 4.754279541328744
+          },
+          "log_score": {
+            "Anderson": -5.07877727962736,
+            "TEP_restricted": -5.117954430685452,
+            "TEP_flexible": -5.053934874974501
+          }
+        }
+      },
+      "spacecraft_scores": {
+        "Anderson": -16.954337677966173,
+        "TEP_restricted": -23.74325515329489,
+        "TEP_flexible": -32.30717091448783
+      },
+      "galileo": {
+        "Galileo_1990": {
+          "training_cv": 1.634623487147331,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002202586660314123,
+            "b_disf": -114.38919434575429,
+            "offset": 0.008489359391025263
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.2264756506681442,
+            "TEP_restricted": 0.7012283524392526,
+            "TEP_flexible": -5.2795230030272675
+          },
+          "log_score": {
+            "Anderson": -2.5163799010223356,
+            "TEP_restricted": -4.981466729382914,
+            "TEP_flexible": -3.64234763224823
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.634623487147331,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002202586660314123,
+            "b_disf": -114.38919434575429,
+            "offset": 0.008489359391025263
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3880921940955544,
+            "TEP_restricted": -0.24121790990105105,
+            "TEP_flexible": -55.48775364837229
+          },
+          "log_score": {
+            "Anderson": -2.6659806460275224,
+            "TEP_restricted": -9.212494818666151,
+            "TEP_flexible": -5.5839412716543615
+          }
+        }
+      }
+    },
+    "geocentric_speed": {
+      "flexible": {
+        "beta": 0.011926229590659919,
+        "b_disf": -114.06450072843954,
+        "offset": 0.006401011619040323
+      },
+      "fractional_scatter": 1.9409787750028749,
+      "bic": {
+        "Null": 16721.911581131808,
+        "Anderson": 29.15446218800542,
+        "TEP_restricted": 24.41589097170806,
+        "TEP_flexible": 18.817320544400953
+      },
+      "shared_holdout": {
+        "folds": {
+          "NEAR": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 0.8743326808518511,
+            "flexible_parameters": {
+              "beta": 0.018179779505286747,
+              "b_disf": -103.81972653620771,
+              "offset": 0.04499026913710266
+            },
+            "training_names": [
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 5.405645435233804,
+              "TEP_restricted": 7.3250194912649675,
+              "TEP_flexible": -32.9407930497013
+            },
+            "log_score": {
+              "Anderson": -42.30833952281153,
+              "TEP_restricted": -24.880570003750872,
+              "TEP_flexible": -1378.5472586963933
+            }
+          },
+          "Galileo_1990": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.0002783971679220727,
+              "b_disf": 1630.2255345178112,
+              "offset": -0.33914944810689096
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 3.3898509761813416,
+              "TEP_restricted": 2.3441626971635454,
+              "TEP_flexible": 0.4120212669076184
+            },
+            "log_score": {
+              "Anderson": -1.3265566692782602,
+              "TEP_restricted": -1.8890690417699665,
+              "TEP_flexible": -4.398082735959067
+            }
+          },
+          "Cassini": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.4778879251355268,
+            "flexible_parameters": {
+              "beta": 0.008759822459935762,
+              "b_disf": 11.68865568314013,
+              "offset": -0.7776935685284924
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -0.911798996700776,
+              "TEP_restricted": -0.0010908563361401436,
+              "TEP_flexible": -0.7781741454144897
+            },
+            "log_score": {
+              "Anderson": -1.6839808680634514,
+              "TEP_restricted": -2.125457233822331,
+              "TEP_flexible": -1.732451689435326
+            }
+          },
+          "Galileo_1992": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.0002783971679220727,
+              "b_disf": 1630.2255345178112,
+              "offset": -0.33914944810689096
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -3.8365422718511795,
+              "TEP_restricted": -1.5389292282283626,
+              "TEP_flexible": 0.14626522427470068
+            },
+            "log_score": {
+              "Anderson": -1.558778123943798,
+              "TEP_restricted": -3.047607353256285,
+              "TEP_flexible": -5.276776316017113
+            }
+          },
+          "Rosetta_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011037855070700585,
+              "b_disf": 2.8480948970881945,
+              "offset": -1.4561298471519915
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 1.7548324765542933,
+              "TEP_restricted": 3.230858958113672,
+              "TEP_flexible": 2.1224762392456675
+            },
+            "log_score": {
+              "Anderson": -1.4634312753175511,
+              "TEP_restricted": -1.8078515404536288,
+              "TEP_flexible": -1.4805992370625913
+            }
+          },
+          "Rosetta_2007": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011037855070700585,
+              "b_disf": 2.8480948970881945,
+              "offset": -1.4561298471519915
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.8347713655468024,
+              "TEP_restricted": 0.001281289659831901,
+              "TEP_flexible": -1.4547213558360088
+            },
+            "log_score": {
+              "Anderson": -1.5750860030897245,
+              "TEP_restricted": -1.4634160634464646,
+              "TEP_flexible": -1.8293848242546027
+            }
+          },
+          "Rosetta_2009": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.011037855070700585,
+              "b_disf": 2.8480948970881945,
+              "offset": -1.4561298471519915
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.9194993231403799,
+              "TEP_restricted": 0.010654348020485033,
+              "TEP_flexible": -1.4444130547505176
+            },
+            "log_score": {
+              "Anderson": -1.6056544638589128,
+              "TEP_restricted": -1.4633761964743035,
+              "TEP_flexible": -1.8144943085738776
+            }
+          },
+          "MESSENGER_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.2011598146474425,
+            "flexible_parameters": {
+              "beta": 0.010243867020683353,
+              "b_disf": 5.487205103311937,
+              "offset": -1.236042875483359
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.05284107480929073,
+              "TEP_restricted": 6.0349334081979885e-06,
+              "TEP_flexible": -1.2360365953112242
+            },
+            "log_score": {
+              "Anderson": -1.708044562064729,
+              "TEP_restricted": -1.707974515738367,
+              "TEP_flexible": -1.8707362898265736
+            }
+          },
+          "Juno": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.043275156444229,
+            "flexible_parameters": {
+              "beta": 0.014651740412953328,
+              "b_disf": -9.437843237317368,
+              "offset": -0.7981623824340146
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 6.346790676257405,
+              "TEP_restricted": 4.123942974200426,
+              "TEP_flexible": 4.354898356642139
+            },
+            "log_score": {
+              "Anderson": -6.457270947414867,
+              "TEP_restricted": -3.6701134647817977,
+              "TEP_flexible": -3.904611540890312
+            }
+          }
+        },
+        "sum_log_score": {
+          "Anderson": -59.68714243584282,
+          "TEP_restricted": -42.05543541349402,
+          "TEP_flexible": -1400.8543956384126
+        }
+      },
+      "folds": {
+        "NEAR": {
+          "training_cv": 3.1282229779232424,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.008708146135542718,
+            "b_disf": -114.05038365189043,
+            "offset": 0.0042112755671653785
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 2.404194906159341,
+            "TEP_restricted": 5.3107653873877085,
+            "TEP_flexible": -18.422068652616254
+          },
+          "log_score": {
+            "Anderson": -4.016923551268673,
+            "TEP_restricted": -3.8494707147367895,
+            "TEP_flexible": -5.125989741635464
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.9743966422349983,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005116204565067839,
+            "b_disf": -114.27819210247252,
+            "offset": 0.006418091055446846
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.0505928590544624,
+            "TEP_restricted": 0.7120326288759745,
+            "TEP_flexible": 0.39077620897688664
+          },
+          "log_score": {
+            "Anderson": -2.6046681940843652,
+            "TEP_restricted": -3.8563049264723883,
+            "TEP_flexible": -11.015375326025767
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.940719811157092,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0119066896134971,
+            "b_disf": -114.06608817592664,
+            "offset": 0.0064554510133346945
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.3132531630482482,
+            "TEP_restricted": -0.0006410116691015884,
+            "TEP_flexible": -0.002086452987781251
+          },
+          "log_score": {
+            "Anderson": -2.1148693951661612,
+            "TEP_restricted": -2.917654395908636,
+            "TEP_flexible": -2.9147432784437495
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.9743966422349983,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005116204565067839,
+            "b_disf": -114.27819210247252,
+            "offset": 0.006418091055446846
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.1890327753605094,
+            "TEP_restricted": -0.4674452952243472,
+            "TEP_flexible": -1.5183404536544707
+          },
+          "log_score": {
+            "Anderson": -2.7491297928525684,
+            "TEP_restricted": -5.8382405159656985,
+            "TEP_flexible": -2.545029632045031
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 3.207220167042523,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.008845931307843216,
+            "b_disf": -114.06597087325416,
+            "offset": 0.004763526052151393
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.4608029031581815,
+            "TEP_restricted": 1.382386897338102,
+            "TEP_flexible": 1.085794840762331
+          },
+          "log_score": {
+            "Anderson": -1.7201498301388818,
+            "TEP_restricted": -2.412613534883489,
+            "TEP_flexible": -2.18772208266112
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 3.207220167042523,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.008845931307843216,
+            "b_disf": -114.06597087325416,
+            "offset": 0.004763526052151393
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2192032993785233,
+            "TEP_restricted": 0.0005482251192050013,
+            "TEP_flexible": 0.005726517222995491
+          },
+          "log_score": {
+            "Anderson": -0.6090512251346596,
+            "TEP_restricted": 2.000594968967269,
+            "TEP_flexible": 1.9776073219060706
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 3.207220167042523,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.008845931307843216,
+            "b_disf": -114.06597087325416,
+            "offset": 0.004763526052151393
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2414520834416303,
+            "TEP_restricted": 0.00455867349647408,
+            "TEP_flexible": 0.012535575680531754
+          },
+          "log_score": {
+            "Anderson": -0.713745702540057,
+            "TEP_restricted": 2.031941901860481,
+            "TEP_flexible": 1.8083636484009273
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.940719651601015,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.01216228042895188,
+            "b_disf": -113.80320823996162,
+            "offset": -0.0041789232403705735
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.019797466623111708,
+            "TEP_restricted": 3.5325752977518035e-06,
+            "TEP_flexible": -0.00417160435930394
+          },
+          "log_score": {
+            "Anderson": 2.307418033398889,
+            "TEP_restricted": 1.686938810132315,
+            "TEP_flexible": 1.6695106574070169
+          }
+        },
+        "Juno": {
+          "training_cv": 0.4834520781930014,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.01528576612788662,
+            "b_disf": -19.08604741252197,
+            "offset": 0.014732617677376747
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 4.549888912659563,
+            "TEP_restricted": 5.001922204119622,
+            "TEP_flexible": 4.89428413465951
+          },
+          "log_score": {
+            "Anderson": -3.8463606471002656,
+            "TEP_restricted": -3.9411034918983576,
+            "TEP_flexible": -3.919344248063097
+          }
+        }
+      },
+      "spacecraft_scores": {
+        "Anderson": -16.067480304886743,
+        "TEP_restricted": -17.09591189890529,
+        "TEP_flexible": -22.25272268116021
+      },
+      "galileo": {
+        "Galileo_1990": {
+          "training_cv": 1.9743966422349983,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005116204565067839,
+            "b_disf": -114.27819210247252,
+            "offset": 0.006418091055446846
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.0505928590544624,
+            "TEP_restricted": 0.7120326288759745,
+            "TEP_flexible": 0.39077620897688664
+          },
+          "log_score": {
+            "Anderson": -2.6046681940843652,
+            "TEP_restricted": -3.8563049264723883,
+            "TEP_flexible": -11.015375326025767
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.9743966422349983,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005116204565067839,
+            "b_disf": -114.27819210247252,
+            "offset": 0.006418091055446846
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.1890327753605094,
+            "TEP_restricted": -0.4674452952243472,
+            "TEP_flexible": -1.5183404536544707
+          },
+          "log_score": {
+            "Anderson": -2.7491297928525684,
+            "TEP_restricted": -5.8382405159656985,
+            "TEP_flexible": -2.545029632045031
+          }
+        }
+      }
+    },
+    "no_plasma_core": {
+      "flexible": {
+        "beta": 0.002211510075457604,
+        "b_disf": -0.05858777536401714,
+        "offset": 0.006764492338211204
+      },
+      "fractional_scatter": 1.8814357517973688,
+      "bic": {
+        "Null": 16721.911581131808,
+        "Anderson": 29.03606657391376,
+        "TEP_restricted": 23.042655308103942,
+        "TEP_flexible": 23.628740404208074
+      },
+      "shared_holdout": {
+        "folds": {
+          "NEAR": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 0.8743326808518511,
+            "flexible_parameters": {
+              "beta": 0.0026721973489911253,
+              "b_disf": -2.016501488827944,
+              "offset": 0.08304817462197331
+            },
+            "training_names": [
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 5.405645435233804,
+              "TEP_restricted": 10.837277948412265,
+              "TEP_flexible": 5.01188117387889
+            },
+            "log_score": {
+              "Anderson": -42.30833952281153,
+              "TEP_restricted": -5.197320340749487,
+              "TEP_flexible": -46.46654054319056
+            }
+          },
+          "Galileo_1990": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.00098267173382096,
+              "b_disf": 21.17153433518986,
+              "offset": -0.14178177093050323
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 3.3898509761813416,
+              "TEP_restricted": 1.9211884616312558,
+              "TEP_flexible": 0.8093892962227065
+            },
+            "log_score": {
+              "Anderson": -1.3265566692782602,
+              "TEP_restricted": -2.2752773311896943,
+              "TEP_flexible": -3.7262940948146683
+            }
+          },
+          "Cassini": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.4778879251355268,
+            "flexible_parameters": {
+              "beta": 0.0045907125085094,
+              "b_disf": 0.07500442276036358,
+              "offset": -0.3247310947178628
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -0.911798996700776,
+              "TEP_restricted": -0.0006354365739902641,
+              "TEP_flexible": -0.325509555754422
+            },
+            "log_score": {
+              "Anderson": -1.6839808680634514,
+              "TEP_restricted": -2.1257431643384272,
+              "TEP_flexible": -1.9383243256636944
+            }
+          },
+          "Galileo_1992": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.396808037372087,
+            "flexible_parameters": {
+              "beta": 0.00098267173382096,
+              "b_disf": 21.17153433518986,
+              "offset": -0.14178177093050323
+            },
+            "training_names": [
+              "NEAR",
+              "Cassini",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": -3.8365422718511795,
+              "TEP_restricted": -1.4612610576721394,
+              "TEP_flexible": 7.810836973524214
+            },
+            "log_score": {
+              "Anderson": -1.558778123943798,
+              "TEP_restricted": -3.129192581466589,
+              "TEP_flexible": -27.557122222821064
+            }
+          },
+          "Rosetta_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.004678659825853378,
+              "b_disf": 0.30387048338915207,
+              "offset": -0.975115585986593
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 1.7548324765542933,
+              "TEP_restricted": 1.4948232867079059,
+              "TEP_flexible": 0.8076317357444482
+            },
+            "log_score": {
+              "Anderson": -1.4634312753175511,
+              "TEP_restricted": -1.4787707925151221,
+              "TEP_flexible": -1.6289217988086984
+            }
+          },
+          "Rosetta_2007": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.004678659825853378,
+              "b_disf": 0.30387048338915207,
+              "offset": -0.975115585986593
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.8347713655468024,
+              "TEP_restricted": 0.0005174569647640458,
+              "TEP_flexible": -0.9745066624594312
+            },
+            "log_score": {
+              "Anderson": -1.5750860030897245,
+              "TEP_restricted": -1.4634209744461824,
+              "TEP_flexible": -1.6298169214554146
+            }
+          },
+          "Rosetta_2009": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 1.722880538083986,
+            "flexible_parameters": {
+              "beta": 0.004678659825853378,
+              "b_disf": 0.30387048338915207,
+              "offset": -0.975115585986593
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "MESSENGER_2005",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.9194993231403799,
+              "TEP_restricted": 0.004961980129124914,
+              "TEP_flexible": -0.9693192497187954
+            },
+            "log_score": {
+              "Anderson": -1.6056544638589128,
+              "TEP_restricted": -1.463361235291149,
+              "TEP_flexible": -1.6214919913102441
+            }
+          },
+          "MESSENGER_2005": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.2011598146474425,
+            "flexible_parameters": {
+              "beta": 0.0046875299283582195,
+              "b_disf": 0.14080726058686238,
+              "offset": -0.6494595588477989
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "Juno"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 0.05284107480929073,
+              "TEP_restricted": 2.5260751326439355e-06,
+              "TEP_flexible": -0.6494565426530982
+            },
+            "log_score": {
+              "Anderson": -1.708044562064729,
+              "TEP_restricted": -1.7079745302191067,
+              "TEP_flexible": -1.7541822971771814
+            }
+          },
+          "Juno": {
+            "training_cv": 0.0,
+            "training_tau_mm_s": 2.043275156444229,
+            "flexible_parameters": {
+              "beta": 0.0050406353924941204,
+              "b_disf": -0.3262544630463577,
+              "offset": -0.04005885891169177
+            },
+            "training_names": [
+              "NEAR",
+              "Galileo_1990",
+              "Cassini",
+              "Galileo_1992",
+              "Rosetta_2005",
+              "Rosetta_2007",
+              "Rosetta_2009",
+              "MESSENGER_2005"
+            ],
+            "prediction_mm_s": {
+              "Anderson": 6.346790676257405,
+              "TEP_restricted": 3.2276244030874426,
+              "TEP_flexible": 3.860974245552574
+            },
+            "log_score": {
+              "Anderson": -6.457270947414867,
+              "TEP_restricted": -2.881040753060039,
+              "TEP_flexible": -3.4186648701163174
+            }
+          }
+        },
+        "sum_log_score": {
+          "Anderson": -59.68714243584282,
+          "TEP_restricted": -21.722101703275793,
+          "TEP_flexible": -89.74135906535786
+        }
+      },
+      "folds": {
+        "NEAR": {
+          "training_cv": 6.144178241072268,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0010951266634354776,
+            "b_disf": -114.25710364431083,
+            "offset": 0.0026696239514200173
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.2933986773271176,
+            "TEP_restricted": 3.608010596191029,
+            "TEP_flexible": -61.551495551852454
+          },
+          "log_score": {
+            "Anderson": -4.163506164077069,
+            "TEP_restricted": -4.11636786762884,
+            "TEP_flexible": -6.873988492072738
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.912344176039801,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0036590382327888527,
+            "b_disf": -114.21083601227089,
+            "offset": 0.007641343931728701
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.078938363184167,
+            "TEP_restricted": 0.7661333153658668,
+            "TEP_flexible": -7.688764132955958
+          },
+          "log_score": {
+            "Anderson": -2.590568736825917,
+            "TEP_restricted": -3.612415998254692,
+            "TEP_flexible": -3.9187052566670544
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.8811748781170408,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.002211496993284049,
+            "b_disf": -0.05872327546580575,
+            "offset": 0.006820910759860946
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.32123243647712574,
+            "TEP_restricted": -0.00044039098473415417,
+            "TEP_flexible": 0.006443623763241387
+          },
+          "log_score": {
+            "Anderson": -2.106778661160579,
+            "TEP_restricted": -2.918056819312371,
+            "TEP_flexible": -2.9316242831523214
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.912344176039801,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0036590382327888527,
+            "b_disf": -114.21083601227089,
+            "offset": 0.007641343931728701
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.2211134554773235,
+            "TEP_restricted": -0.5827230389353989,
+            "TEP_flexible": -178.65551175317486
+          },
+          "log_score": {
+            "Anderson": -2.735822192625525,
+            "TEP_restricted": -4.922013463094432,
+            "TEP_flexible": -6.8825028326212925
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 2.239355185514319,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.001996188594725588,
+            "b_disf": -0.028268460076988203,
+            "offset": 0.006457032299759727
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.6238228618053601,
+            "TEP_restricted": 0.9733794346182039,
+            "TEP_flexible": 0.7657159489820814
+          },
+          "log_score": {
+            "Anderson": -1.6077482499314821,
+            "TEP_restricted": -1.7701334259127568,
+            "TEP_flexible": -1.6401947663907572
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 2.239355185514319,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.001996188594725588,
+            "b_disf": -0.028268460076988203,
+            "offset": 0.006457032299759727
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.296751666706724,
+            "TEP_restricted": 0.00033695084380880406,
+            "TEP_flexible": 0.0067146921943312884
+          },
+          "log_score": {
+            "Anderson": -0.5993210897853343,
+            "TEP_restricted": 1.9993703894123795,
+            "TEP_flexible": 2.0011311665139973
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 2.239355185514319,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.001996188594725588,
+            "b_disf": -0.028268460076988203,
+            "offset": 0.006457032299759727
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.3268714859413969,
+            "TEP_restricted": 0.0032310771819131757,
+            "TEP_flexible": 0.008900844789691142
+          },
+          "log_score": {
+            "Anderson": -0.7085094126948455,
+            "TEP_restricted": 2.0643861448891,
+            "TEP_flexible": 1.9893788108554018
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.8811747272892758,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0022271100369077594,
+            "b_disf": -0.04166524397205908,
+            "offset": 0.00034882155742799317
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.02029915616132881,
+            "TEP_restricted": 1.744655670785886e-06,
+            "TEP_flexible": 0.00035025455203081964
+          },
+          "log_score": {
+            "Anderson": 2.3131478088412973,
+            "TEP_restricted": 1.686580730233927,
+            "TEP_flexible": 1.7618482287774802
+          }
+        },
+        "Juno": {
+          "training_cv": 0.3124225252945092,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005574504942815351,
+            "b_disf": 0.02664645472866878,
+            "offset": 0.01702520482024031
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 5.043773000588191,
+            "TEP_restricted": 4.83512142709607,
+            "TEP_flexible": 4.344633319264349
+          },
+          "log_score": {
+            "Anderson": -6.49548931132961,
+            "TEP_restricted": -6.453175510298696,
+            "TEP_flexible": -6.34601742780454
+          }
+        }
+      },
+      "spacecraft_scores": {
+        "Anderson": -18.694596009589063,
+        "TEP_restricted": -18.041825819966377,
+        "TEP_flexible": -22.840674852561822
+      },
+      "galileo": {
+        "Galileo_1990": {
+          "training_cv": 1.912344176039801,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0036590382327888527,
+            "b_disf": -114.21083601227089,
+            "offset": 0.007641343931728701
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.078938363184167,
+            "TEP_restricted": 0.7661333153658668,
+            "TEP_flexible": -7.688764132955958
+          },
+          "log_score": {
+            "Anderson": -2.590568736825917,
+            "TEP_restricted": -3.612415998254692,
+            "TEP_flexible": -3.9187052566670544
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.912344176039801,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0036590382327888527,
+            "b_disf": -114.21083601227089,
+            "offset": 0.007641343931728701
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.2211134554773235,
+            "TEP_restricted": -0.5827230389353989,
+            "TEP_flexible": -178.65551175317486
+          },
+          "log_score": {
+            "Anderson": -2.735822192625525,
+            "TEP_restricted": -4.922013463094432,
+            "TEP_flexible": -6.8825028326212925
+          }
+        }
+      }
+    }
+  },
+  "ranks": {
+    "published_cos_asymmetry": {
+      "n": 9,
+      "rho": 0.3025316904537665,
+      "p": 0.4287796272981064
+    },
+    "published_dv_pred_base": {
+      "n": 9,
+      "rho": 0.2857243743174461,
+      "p": 0.4560861494086981
+    },
+    "nonzero_cos_asymmetry": {
+      "n": 7,
+      "rho": 0.6847124716486249,
+      "p": 0.08966645319106836
+    },
+    "nonzero_dv_pred_base": {
+      "n": 7,
+      "rho": 0.6486749731408026,
+      "p": 0.11499598135612579
+    }
+  },
+  "sign_tests": {
+    "all": {
+      "nominal": {
+        "coefficients": [
+          95.10260217911363
+        ],
+        "log_likelihood": -13.479632321782466,
+        "contributions": {
+          "NEAR": -4.104365411730026,
+          "Galileo_1990": -2.4257769453336837,
+          "Cassini": -2.9168194734488324,
+          "Galileo_1992": -4.173867768344314,
+          "Rosetta_2005": -2.6114818483259965,
+          "Rosetta_2007": 2.005612462885952,
+          "Rosetta_2009": 1.9965336512635858,
+          "MESSENGER_2005": 1.6873982852431568,
+          "Juno": -2.936865273992309
+        },
+        "omitted_mm_s": {}
+      },
+      "nominal_offset": {
+        "coefficients": [
+          95.32925446690781,
+          0.0068275339385009196
+        ],
+        "log_likelihood": -12.444338612655791,
+        "contributions": {
+          "NEAR": -4.107268095132667,
+          "Galileo_1990": -2.4293077889268644,
+          "Cassini": -2.930340063276118,
+          "Galileo_1992": -4.200347376129709,
+          "Rosetta_2005": -2.6164635361065205,
+          "Rosetta_2007": 2.012839251557874,
+          "Rosetta_2009": 1.8801971793886136,
+          "MESSENGER_2005": 2.8874471689841448,
+          "Juno": -2.9410953530145445
+        },
+        "omitted_mm_s": {}
+      },
+      "gradient": {
+        "coefficients": [
+          63.09584391067578
+        ],
+        "log_likelihood": -10.925243970357005,
+        "contributions": {
+          "NEAR": -3.6138488895736596,
+          "Galileo_1990": -2.294543192874387,
+          "Cassini": -2.917466961347672,
+          "Galileo_1992": -3.144144491575096,
+          "Rosetta_2005": -2.1695698102926277,
+          "Rosetta_2007": 2.0027546113368744,
+          "Rosetta_2009": 2.042396986510927,
+          "MESSENGER_2005": 1.687005231787646,
+          "Juno": -2.5178274543290096
+        },
+        "omitted_mm_s": {}
+      },
+      "gradient_offset": {
+        "coefficients": [
+          62.982202420332854,
+          0.006998775834932022
+        ],
+        "log_likelihood": -9.842006932267335,
+        "contributions": {
+          "NEAR": -3.6133096243472917,
+          "Galileo_1990": -2.293822519722225,
+          "Cassini": -2.9313112019806438,
+          "Galileo_1992": -3.165026935161331,
+          "Rosetta_2005": -2.1712946948643066,
+          "Rosetta_2007": 2.0138855038958297,
+          "Rosetta_2009": 1.9455131100754117,
+          "MESSENGER_2005": 2.892277745458668,
+          "Juno": -2.5189183156214474
+        },
+        "omitted_mm_s": {}
+      },
+      "nonnegative": {
+        "coefficients": [
+          22.120415701090472,
+          470.9696992020292
+        ],
+        "log_likelihood": -10.657058142991666,
+        "contributions": {
+          "NEAR": -4.052430905199838,
+          "Galileo_1990": -2.683160768120923,
+          "Cassini": -2.9189196405109996,
+          "Galileo_1992": -3.606918257016741,
+          "Rosetta_2005": -1.504515950841153,
+          "Rosetta_2007": 2.0001108530261744,
+          "Rosetta_2009": 2.063340672667936,
+          "MESSENGER_2005": 1.6865036280566434,
+          "Juno": -1.6410677750527656
+        },
+        "omitted_mm_s": {}
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          21.778738028747355,
+          468.6025695960633,
+          0.007208774393705716
+        ],
+        "log_likelihood": -9.520426938324785,
+        "contributions": {
+          "NEAR": -4.045802580848263,
+          "Galileo_1990": -2.690954841006677,
+          "Cassini": -2.9331334534547864,
+          "Galileo_1992": -3.606735652397078,
+          "Rosetta_2005": -1.5044528589238464,
+          "Rosetta_2007": 2.014471443703706,
+          "Rosetta_2009": 1.9835932407439858,
+          "MESSENGER_2005": 2.896988616830933,
+          "Juno": -1.6344008529727616
+        },
+        "omitted_mm_s": {}
+      },
+      "signed": {
+        "coefficients": [
+          56.008245881158594,
+          -84.32053392650927
+        ],
+        "log_likelihood": -10.070869100831914,
+        "contributions": {
+          "NEAR": -3.545595075216518,
+          "Galileo_1990": -2.4188886730062626,
+          "Cassini": -2.917543390581278,
+          "Galileo_1992": -2.5042669711851726,
+          "Rosetta_2005": -2.040386164379048,
+          "Rosetta_2007": 2.001943159402994,
+          "Rosetta_2009": 2.0523187417586732,
+          "MESSENGER_2005": 1.686918113393018,
+          "Juno": -2.3853688410183205
+        },
+        "omitted_mm_s": {}
+      },
+      "signed_offset": {
+        "coefficients": [
+          55.715862224079615,
+          -84.67207955042626,
+          0.007114628747327298
+        ],
+        "log_likelihood": -8.958759085779825,
+        "contributions": {
+          "NEAR": -3.548974077703818,
+          "Galileo_1990": -2.4193176886387446,
+          "Cassini": -2.931614910709343,
+          "Galileo_1992": -2.5070771097050586,
+          "Rosetta_2005": -2.039105843855212,
+          "Rosetta_2007": 2.013898242851032,
+          "Rosetta_2009": 1.9617524633509351,
+          "MESSENGER_2005": 2.8950575244156287,
+          "Juno": -2.383377685785246
+        },
+        "omitted_mm_s": {}
+      }
+    },
+    "Cassini": {
+      "nominal": {
+        "coefficients": [
+          95.07769246849469
+        ],
+        "log_likelihood": -10.562703954694982,
+        "contributions": {
+          "NEAR": -4.103958389913741,
+          "Galileo_1990": -2.4254728781569557,
+          "Galileo_1992": -4.1752963327748684,
+          "Rosetta_2005": -2.6110646491437084,
+          "Rosetta_2007": 2.0056106685458794,
+          "Rosetta_2009": 1.9965883557442727,
+          "MESSENGER_2005": 1.6873979788867537,
+          "Juno": -2.936508707882614
+        },
+        "omitted_mm_s": {
+          "Cassini": -0.0010570258620204588
+        }
+      },
+      "nominal_offset": {
+        "coefficients": [
+          95.31011567711498,
+          0.006885037130274571
+        ],
+        "log_likelihood": -9.513785187144101,
+        "contributions": {
+          "NEAR": -4.106927054202491,
+          "Galileo_1990": -2.429060229642965,
+          "Galileo_1992": -4.201856972812304,
+          "Rosetta_2005": -2.6161332810367988,
+          "Rosetta_2007": 2.0126140433979267,
+          "Rosetta_2009": 1.879178720754733,
+          "MESSENGER_2005": 2.8892154847448084,
+          "Juno": -2.940815898347013
+        },
+        "omitted_mm_s": {
+          "Cassini": 0.005825427304170983
+        }
+      },
+      "gradient": {
+        "coefficients": [
+          63.09325760228293
+        ],
+        "log_likelihood": -8.007600654906689,
+        "contributions": {
+          "NEAR": -3.6137066327593605,
+          "Galileo_1990": -2.29452129208139,
+          "Galileo_1992": -3.1444613348172545,
+          "Rosetta_2005": -2.1693859982058163,
+          "Rosetta_2007": 2.0027544792033463,
+          "Rosetta_2009": 2.0424067795296295,
+          "MESSENGER_2005": 1.6870051998636528,
+          "Juno": -2.5176918556394963
+        },
+        "omitted_mm_s": {
+          "Cassini": -0.0007346798906098114
+        }
+      },
+      "gradient_offset": {
+        "coefficients": [
+          62.979840026079046,
+          0.007058756413443557
+        ],
+        "log_likelihood": -6.9104115245186595,
+        "contributions": {
+          "NEAR": -3.6131741171378193,
+          "Galileo_1990": -2.2937881768325723,
+          "Galileo_1992": -3.1654857582244595,
+          "Rosetta_2005": -2.17114528766731,
+          "Rosetta_2007": 2.013671878170551,
+          "Rosetta_2009": 1.944519862301545,
+          "MESSENGER_2005": 2.893801144451841,
+          "Juno": -2.518811069580436
+        },
+        "omitted_mm_s": {
+          "Cassini": 0.006325397196637023
+        }
+      },
+      "nonnegative": {
+        "coefficients": [
+          22.114327912607386,
+          471.22329232560435
+        ],
+        "log_likelihood": -7.738105608691222,
+        "contributions": {
+          "NEAR": -4.052656377659733,
+          "Galileo_1990": -2.6830637539948183,
+          "Galileo_1992": -3.607066564770639,
+          "Rosetta_2005": -1.5044487029339049,
+          "Rosetta_2007": 2.00011090383926,
+          "Rosetta_2009": 2.0633414308658455,
+          "MESSENGER_2005": 1.686503553899459,
+          "Juno": -1.6408260979366924
+        },
+        "omitted_mm_s": {
+          "Cassini": -9.241674232637062e-06
+        }
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          21.77028406303349,
+          468.8285726369512,
+          0.00727213769528422
+        ],
+        "log_likelihood": -6.587148654532095,
+        "contributions": {
+          "NEAR": -4.045965853376037,
+          "Galileo_1990": -2.6909097875567114,
+          "Galileo_1992": -3.6068796379161876,
+          "Rosetta_2005": -1.5043897274744147,
+          "Rosetta_2007": 2.014259910336788,
+          "Rosetta_2009": 1.9826512753692265,
+          "MESSENGER_2005": 2.898206697884338,
+          "Juno": -1.6341215317990985
+        },
+        "omitted_mm_s": {
+          "Cassini": 0.007265640523027262
+        }
+      },
+      "signed": {
+        "coefficients": [
+          56.00793949935218,
+          -84.31164601004477
+        ],
+        "log_likelihood": -7.153122119111065,
+        "contributions": {
+          "NEAR": -3.5455667590764866,
+          "Galileo_1990": -2.418943023052025,
+          "Galileo_1992": -2.504287880515972,
+          "Rosetta_2005": -2.040239492800658,
+          "Rosetta_2007": 2.001943219838145,
+          "Rosetta_2009": 2.052323808324153,
+          "MESSENGER_2005": 1.6869181095015098,
+          "Juno": -2.385270101329732
+        },
+        "omitted_mm_s": {
+          "Cassini": -0.0006965957957075934
+        }
+      },
+      "signed_offset": {
+        "coefficients": [
+          55.71380811395252,
+          -84.6676103419955,
+          0.007176637506385335
+        ],
+        "log_likelihood": -6.026829948848018,
+        "contributions": {
+          "NEAR": -3.5489717505109324,
+          "Galileo_1990": -2.419360661818032,
+          "Galileo_1992": -2.5071180130197632,
+          "Rosetta_2005": -2.0389622252719124,
+          "Rosetta_2007": 2.013677274384739,
+          "Rosetta_2009": 1.9607653002119663,
+          "MESSENGER_2005": 2.8964159920703967,
+          "Juno": -2.3832758648944794
+        },
+        "omitted_mm_s": {
+          "Cassini": 0.006483279138311252
+        }
+      }
+    },
+    "Galileo": {
+      "nominal": {
+        "coefficients": [
+          28.311857784506497
+        ],
+        "log_likelihood": -4.15444106121474,
+        "contributions": {
+          "NEAR": -3.721894181156503,
+          "Cassini": -2.9183086161333907,
+          "Rosetta_2005": -1.5383819238393321,
+          "Rosetta_2007": 1.999648224178437,
+          "Rosetta_2009": 2.069068831608098,
+          "MESSENGER_2005": 1.686578676469278,
+          "Juno": -1.7311520723413296
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": 0.7317083927664464,
+          "Galileo_1992": -0.2232710642916208
+        }
+      },
+      "nominal_offset": {
+        "coefficients": [
+          28.125905665815964,
+          0.00713109175811134
+        ],
+        "log_likelihood": -3.0245897691646464,
+        "contributions": {
+          "NEAR": -3.728649264073916,
+          "Cassini": -2.9323841693715806,
+          "Rosetta_2005": -1.5388468674405458,
+          "Rosetta_2007": 2.0143978124166013,
+          "Rosetta_2009": 1.9984686016371411,
+          "MESSENGER_2005": 2.8935192867772823,
+          "Juno": -1.7310951691096295
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": 0.7340336280196897,
+          "Galileo_1992": -0.21467352947055945
+        }
+      },
+      "gradient": {
+        "coefficients": [
+          32.239760174458496
+        ],
+        "log_likelihood": -4.3869762643362264,
+        "contributions": {
+          "NEAR": -3.773408689334708,
+          "Cassini": -2.918187137755212,
+          "Rosetta_2005": -1.597111418108296,
+          "Rosetta_2007": 1.9999528463995841,
+          "Rosetta_2009": 2.0674745732792403,
+          "MESSENGER_2005": 1.6866267787868605,
+          "Juno": -1.8523232176036941
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": 0.796182567666168,
+          "Galileo_1992": -0.5296447773144629
+        }
+      },
+      "gradient_offset": {
+        "coefficients": [
+          32.03214623536909,
+          0.007119983028545281
+        ],
+        "log_likelihood": -3.2603481155200553,
+        "contributions": {
+          "NEAR": -3.780889874581728,
+          "Cassini": -2.9322453468233047,
+          "Rosetta_2005": -1.5973835859849579,
+          "Rosetta_2007": 2.014297294130044,
+          "Rosetta_2009": 1.9942216062762492,
+          "MESSENGER_2005": 2.8932941576476874,
+          "Juno": -1.8516423661840462
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": 0.7981753847910895,
+          "Galileo_1992": -0.5191140481159289
+        }
+      },
+      "nonnegative": {
+        "coefficients": [
+          17.98437257312695,
+          155.5353708418823
+        ],
+        "log_likelihood": -3.6435817030483655,
+        "contributions": {
+          "NEAR": -3.52057892496615,
+          "Cassini": -2.918683522920138,
+          "Rosetta_2005": -1.6196654978508007,
+          "Rosetta_2007": 1.9989635797067193,
+          "Rosetta_2009": 2.0717874120389292,
+          "MESSENGER_2005": 1.6864523268393083,
+          "Juno": -1.3418570758962354
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": 0.6228336453611235,
+          "Galileo_1992": 1.0331578959672991
+        }
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          17.679343820816346,
+          156.11365944641042,
+          0.007195817707191267
+        ],
+        "log_likelihood": -2.497813666696948,
+        "contributions": {
+          "NEAR": -3.5207474243065318,
+          "Cassini": -2.9328771982466044,
+          "Rosetta_2005": -1.6236087801198953,
+          "Rosetta_2007": 2.014489637166239,
+          "Rosetta_2009": 2.006191432498651,
+          "MESSENGER_2005": 2.894775855554191,
+          "Juno": -1.3360371892429994
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": 0.623160979290745,
+          "Galileo_1992": 1.0503046645096636
+        }
+      },
+      "signed": {
+        "coefficients": [
+          46.50712209886456,
+          -5296.978961806201
+        ],
+        "log_likelihood": -2.411585793186071,
+        "contributions": {
+          "NEAR": -6.403939186570535,
+          "Cassini": -2.912229009022439,
+          "Rosetta_2005": -1.6783597648050859,
+          "Rosetta_2007": 1.9872080304186936,
+          "Rosetta_2009": 1.9160344994136103,
+          "MESSENGER_2005": 1.6867915407491985,
+          "Juno": 2.992908096630485
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": -4.937272462270212,
+          "Galileo_1992": -46.0117679313962
+        }
+      },
+      "signed_offset": {
+        "coefficients": [
+          47.19781115156422,
+          -5400.166084764077,
+          0.0082293837344768
+        ],
+        "log_likelihood": -1.060089492669273,
+        "contributions": {
+          "NEAR": -6.422547601445772,
+          "Cassini": -2.9285121006586645,
+          "Rosetta_2005": -1.6528898926808124,
+          "Rosetta_2007": 2.015588423808206,
+          "Rosetta_2009": 2.0350405217151932,
+          "MESSENGER_2005": 2.9002827630649723,
+          "Juno": 2.9929483935276044
+        },
+        "omitted_mm_s": {
+          "Galileo_1990": -5.030539642385282,
+          "Galileo_1992": -46.89632812166773
+        }
+      }
+    },
+    "Juno": {
+      "nominal": {
+        "coefficients": [
+          129.29541520559118
+        ],
+        "log_likelihood": -10.602818230940601,
+        "contributions": {
+          "NEAR": -3.2207778472428266,
+          "Galileo_1990": -1.3191684804077022,
+          "Cassini": -2.916064170293358,
+          "Galileo_1992": -6.464646793818829,
+          "Rosetta_2005": -2.4102139963440585,
+          "Rosetta_2007": 2.0096250271886467,
+          "Rosetta_2009": 2.0306122961880444,
+          "MESSENGER_2005": 1.687815733789482
+        },
+        "omitted_mm_s": {
+          "Juno": 5.001694795628786
+        }
+      },
+      "nominal_offset": {
+        "coefficients": [
+          127.8378468005364,
+          0.015206116496906574
+        ],
+        "log_likelihood": -9.046929022324697,
+        "contributions": {
+          "NEAR": -3.1972629799461925,
+          "Galileo_1990": -1.3208815002555916,
+          "Cassini": -2.946555116625683,
+          "Galileo_1992": -6.585189805920367,
+          "Rosetta_2005": -2.3912653175710323,
+          "Rosetta_2007": 2.0655103646481163,
+          "Rosetta_2009": 1.8877983483097438,
+          "MESSENGER_2005": 3.4409169850363086
+        },
+        "omitted_mm_s": {
+          "Juno": 4.960515986997115
+        }
+      },
+      "gradient": {
+        "coefficients": [
+          132.0211815558921
+        ],
+        "log_likelihood": -6.7501696372468984,
+        "contributions": {
+          "NEAR": -2.920703910320873,
+          "Galileo_1990": -1.3275603824832296,
+          "Cassini": -2.9158645262444898,
+          "Galileo_1992": -2.866868121694915,
+          "Rosetta_2005": -2.4485160306271583,
+          "Rosetta_2007": 2.0095782739196224,
+          "Rosetta_2009": 2.031916188534528,
+          "MESSENGER_2005": 1.6878488716696163
+        },
+        "omitted_mm_s": {
+          "Juno": 5.062693536010879
+        }
+      },
+      "gradient_offset": {
+        "coefficients": [
+          131.4830849152715,
+          0.015457515842917964
+        ],
+        "log_likelihood": -5.1514247218322415,
+        "contributions": {
+          "NEAR": -2.9147683297940503,
+          "Galileo_1990": -1.3272548442377041,
+          "Cassini": -2.946839276804939,
+          "Galileo_1992": -2.9119939424354886,
+          "Rosetta_2005": -2.447504399125055,
+          "Rosetta_2007": 2.0655292359519946,
+          "Rosetta_2009": 1.8859449417434062,
+          "MESSENGER_2005": 3.4454618928695937
+        },
+        "omitted_mm_s": {
+          "Juno": 5.057516344967267
+        }
+      },
+      "nonnegative": {
+        "coefficients": [
+          132.0211818410027,
+          0.0
+        ],
+        "log_likelihood": -6.7501696372469,
+        "contributions": {
+          "NEAR": -2.9207039144126448,
+          "Galileo_1990": -1.3275603814837342,
+          "Cassini": -2.9158645262378524,
+          "Galileo_1992": -2.8668681131051716,
+          "Rosetta_2005": -2.4485160359694325,
+          "Rosetta_2007": 2.0095782739458348,
+          "Rosetta_2009": 2.0319161883429926,
+          "MESSENGER_2005": 1.6878488716731084
+        },
+        "omitted_mm_s": {
+          "Juno": 5.062693546944181
+        }
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          131.48308495716586,
+          0.0,
+          0.015457515874288872
+        ],
+        "log_likelihood": -5.151424721832241,
+        "contributions": {
+          "NEAR": -2.9147683303976386,
+          "Galileo_1990": -1.327254844088682,
+          "Cassini": -2.946839276866916,
+          "Galileo_1992": -2.911993941200114,
+          "Rosetta_2005": -2.4475043999288406,
+          "Rosetta_2007": 2.0655292359524497,
+          "Rosetta_2009": 1.8859449413013043,
+          "MESSENGER_2005": 3.445461893396195
+        },
+        "omitted_mm_s": {
+          "Juno": 5.057516346605185
+        }
+      },
+      "signed": {
+        "coefficients": [
+          126.40007139061775,
+          -192.18208165446808
+        ],
+        "log_likelihood": -5.143088578171013,
+        "contributions": {
+          "NEAR": -2.5520177699636784,
+          "Galileo_1990": -1.4585068517799211,
+          "Cassini": -2.9157929593082352,
+          "Galileo_1992": -1.633134745567321,
+          "Rosetta_2005": -2.3199875511347345,
+          "Rosetta_2007": 2.008615440113707,
+          "Rosetta_2009": 2.0399562074717092,
+          "MESSENGER_2005": 1.6877796519974604
+        },
+        "omitted_mm_s": {
+          "Juno": 4.782438669039174
+        }
+      },
+      "signed_offset": {
+        "coefficients": [
+          125.82672724123425,
+          -192.7620687939215,
+          0.015723686186556195
+        ],
+        "log_likelihood": -3.4989124360619286,
+        "contributions": {
+          "NEAR": -2.5536088013668254,
+          "Galileo_1990": -1.457935171246656,
+          "Cassini": -2.947301811498787,
+          "Galileo_1992": -1.6357519519466948,
+          "Rosetta_2005": -2.3183175739979456,
+          "Rosetta_2007": 2.0655270704739825,
+          "Rosetta_2009": 1.8989054875392601,
+          "MESSENGER_2005": 3.4495703159817355
+        },
+        "omitted_mm_s": {
+          "Juno": 4.775980736501082
+        }
+      }
+    },
+    "MESSENGER": {
+      "nominal": {
+        "coefficients": [
+          95.09331889945086
+        ],
+        "log_likelihood": -15.166921824708735,
+        "contributions": {
+          "NEAR": -4.104124567884759,
+          "Galileo_1990": -2.4255849876873885,
+          "Cassini": -2.9168196821560595,
+          "Galileo_1992": -4.174653232977374,
+          "Rosetta_2005": -2.6112421939560577,
+          "Rosetta_2007": 2.0056119349680506,
+          "Rosetta_2009": 1.9965638990650192,
+          "Juno": -2.936672994080167
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": 5.825825755105447e-06
+        }
+      },
+      "nominal_offset": {
+        "coefficients": [
+          95.48482755381866,
+          -0.00647117592908826
+        ],
+        "log_likelihood": -15.114181732646664,
+        "contributions": {
+          "NEAR": -4.107816364740402,
+          "Galileo_1990": -2.426598666551043,
+          "Cassini": -2.9036493078818286,
+          "Galileo_1992": -4.125404444117557,
+          "Rosetta_2005": -2.61339877171638,
+          "Rosetta_2007": 1.9374558422934711,
+          "Rosetta_2009": 2.0642581476667354,
+          "Juno": -2.939028167599661
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": -0.006465326117828933
+        }
+      },
+      "gradient": {
+        "coefficients": [
+          63.09769646679504
+        ],
+        "log_likelihood": -12.612072752817669,
+        "contributions": {
+          "NEAR": -3.6137482406716406,
+          "Galileo_1990": -2.2945020580937197,
+          "Cassini": -2.9174669187662046,
+          "Galileo_1992": -3.144291845611013,
+          "Rosetta_2005": -2.169458501266658,
+          "Rosetta_2007": 2.0027548661412733,
+          "Rosetta_2009": 2.042402098017022,
+          "Juno": -2.5177621525667297
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": 3.86502959338852e-06
+        }
+      },
+      "gradient_offset": {
+        "coefficients": [
+          63.197159295026836,
+          -0.0029928597250509417
+        ],
+        "log_likelihood": -12.599670386329588,
+        "contributions": {
+          "NEAR": -3.6144571056532584,
+          "Galileo_1990": -2.2945962831479982,
+          "Cassini": -2.9114258788285206,
+          "Galileo_1992": -3.13360311418508,
+          "Rosetta_2005": -2.1695521634035795,
+          "Rosetta_2007": 1.9760214943182228,
+          "Rosetta_2009": 2.0660441842673394,
+          "Juno": -2.5181015196967147
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": -0.002988988602893227
+        }
+      },
+      "nonnegative": {
+        "coefficients": [
+          22.119655180953032,
+          471.0808398310046
+        ],
+        "log_likelihood": -12.343529089021443,
+        "contributions": {
+          "NEAR": -4.052467676933959,
+          "Galileo_1990": -2.6831267029924497,
+          "Cassini": -2.9189197753371836,
+          "Galileo_1992": -3.6070338717039943,
+          "Rosetta_2005": -1.5044521142507972,
+          "Rosetta_2007": 2.000111069554838,
+          "Rosetta_2009": 2.0633412961564606,
+          "Juno": -1.6409813135143594
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": 1.3594621236548592e-06
+        }
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          22.123182489640293,
+          471.10607672142675,
+          -7.049493921801478e-05
+        ],
+        "log_likelihood": -12.343521925430526,
+        "contributions": {
+          "NEAR": -4.052537580392655,
+          "Galileo_1990": -2.6830374242770345,
+          "Cassini": -2.9187787047885174,
+          "Galileo_1992": -3.6070360542812345,
+          "Rosetta_2005": -1.5044532353162023,
+          "Rosetta_2007": 1.9995870398122637,
+          "Rosetta_2009": 2.0637881064643633,
+          "Juno": -1.6410540726515104
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": -6.913526078751285e-05
+        }
+      },
+      "signed": {
+        "coefficients": [
+          56.01124688446943,
+          -84.32373372446177
+        ],
+        "log_likelihood": -11.757583496404035,
+        "contributions": {
+          "NEAR": -3.5455542394814232,
+          "Galileo_1990": -2.418886059501616,
+          "Cassini": -2.9175433177357686,
+          "Galileo_1992": -2.504239145600832,
+          "Rosetta_2005": -2.0402974721033105,
+          "Rosetta_2007": 2.0019434882438456,
+          "Rosetta_2009": 2.052321217584727,
+          "Juno": -2.3853279678096575
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": 3.4301405495800986e-06
+        }
+      },
+      "signed_offset": {
+        "coefficients": [
+          56.08008600192585,
+          -84.26605369539114,
+          -0.0013957148988373643
+        ],
+        "log_likelihood": -11.754834741076381,
+        "contributions": {
+          "NEAR": -3.5448156375797577,
+          "Galileo_1990": -2.4185747935904933,
+          "Cassini": -2.914734856054737,
+          "Galileo_1992": -2.5036132564887787,
+          "Rosetta_2005": -2.0407529644488895,
+          "Rosetta_2007": 1.9907677990851038,
+          "Rosetta_2009": 2.0628128834015564,
+          "Juno": -2.3859239154003866
+        },
+        "omitted_mm_s": {
+          "MESSENGER_2005": -0.0013922805410146388
+        }
+      }
+    },
+    "NEAR": {
+      "nominal": {
+        "coefficients": [
+          69.92087152873798
+        ],
+        "log_likelihood": -9.624822863089458,
+        "contributions": {
+          "Galileo_1990": -2.71201556487173,
+          "Cassini": -2.9173754693445586,
+          "Galileo_1992": -3.695386789658514,
+          "Rosetta_2005": -2.8594582858011997,
+          "Rosetta_2007": 2.0025601949863434,
+          "Rosetta_2009": 1.9658652874811235,
+          "MESSENGER_2005": 1.6870909275736652,
+          "Juno": -3.096103163454588
+        },
+        "omitted_mm_s": {
+          "NEAR": 10.27091534984649
+        }
+      },
+      "nominal_offset": {
+        "coefficients": [
+          69.9695770888798,
+          0.004159108179153705
+        ],
+        "log_likelihood": -8.756886939037614,
+        "contributions": {
+          "Galileo_1990": -2.7142198030385916,
+          "Cassini": -2.925541652202896,
+          "Galileo_1992": -3.7157218247564785,
+          "Rosetta_2005": -2.8620468934822663,
+          "Rosetta_2007": 1.9892176274670694,
+          "Rosetta_2009": 1.8441267255755052,
+          "MESSENGER_2005": 2.7256337788886853,
+          "Juno": -3.0983348974886433
+        },
+        "omitted_mm_s": {
+          "NEAR": 10.282228983911065
+        }
+      },
+      "gradient": {
+        "coefficients": [
+          41.94727005699136
+        ],
+        "log_likelihood": -7.7599240259519116,
+        "contributions": {
+          "Galileo_1990": -2.488691186900405,
+          "Cassini": -2.917958328347055,
+          "Galileo_1992": -3.1537045357087354,
+          "Rosetta_2005": -2.3472530164302072,
+          "Rosetta_2007": 2.000541378726124,
+          "Rosetta_2009": 2.03681149015098,
+          "MESSENGER_2005": 1.6867464617403571,
+          "Juno": -2.5764162891829696
+        },
+        "omitted_mm_s": {
+          "NEAR": 5.225726116842207
+        }
+      },
+      "gradient_offset": {
+        "coefficients": [
+          41.81983583011012,
+          0.004251194799844473
+        ],
+        "log_likelihood": -6.849372405505715,
+        "contributions": {
+          "Galileo_1990": -2.4885872709200463,
+          "Cassini": -2.9262694316899855,
+          "Galileo_1992": -3.171696916890437,
+          "Rosetta_2005": -2.3473825723004538,
+          "Rosetta_2007": 1.9921916675212592,
+          "Rosetta_2009": 1.9384867924363374,
+          "MESSENGER_2005": 2.7299064111220654,
+          "Juno": -2.576021084784455
+        },
+        "omitted_mm_s": {
+          "NEAR": 5.214101752477222
+        }
+      },
+      "nonnegative": {
+        "coefficients": [
+          12.31520970763597,
+          373.69518934922206
+        ],
+        "log_likelihood": -6.681124634633896,
+        "contributions": {
+          "Galileo_1990": -2.7231852199560977,
+          "Cassini": -2.9190454529822794,
+          "Galileo_1992": -3.4822920108937545,
+          "Rosetta_2005": -1.7161252641842926,
+          "Rosetta_2007": 1.9988593938933248,
+          "Rosetta_2009": 2.061335666803825,
+          "MESSENGER_2005": 1.6863833239748058,
+          "Juno": -1.5870550712894285
+        },
+        "omitted_mm_s": {
+          "NEAR": 9.8732014845226
+        }
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          12.137579029091238,
+          370.4970148439492,
+          0.00436491021984365
+        ],
+        "log_likelihood": -5.725377659930478,
+        "contributions": {
+          "Galileo_1990": -2.7304226709849013,
+          "Cassini": -2.9275036103391487,
+          "Galileo_1992": -3.478317572110834,
+          "Rosetta_2005": -1.7169734751697419,
+          "Rosetta_2007": 1.9935869670232964,
+          "Rosetta_2009": 1.9810752665674807,
+          "MESSENGER_2005": 2.734324240588354,
+          "Juno": -1.5811468055049847
+        },
+        "omitted_mm_s": {
+          "NEAR": 9.784070316030748
+        }
+      },
+      "signed": {
+        "coefficients": [
+          25.437078793398808,
+          -2896.9002443166796
+        ],
+        "log_likelihood": -5.034415967415509,
+        "contributions": {
+          "Galileo_1990": -3.3558673975703193,
+          "Cassini": -2.9152476992196656,
+          "Galileo_1992": -5.309205394920164,
+          "Rosetta_2005": -2.072441751280315,
+          "Rosetta_2007": 1.991369629093788,
+          "Rosetta_2009": 1.9478699464929963,
+          "MESSENGER_2005": 1.686538034723631,
+          "Juno": 2.9925686652645394
+        },
+        "omitted_mm_s": {
+          "NEAR": -61.47528928264128
+        }
+      },
+      "signed_offset": {
+        "coefficients": [
+          25.680900990551745,
+          -2939.6322145140634,
+          0.00502031271424862
+        ],
+        "log_likelihood": -3.870618171978256,
+        "contributions": {
+          "Galileo_1990": -3.3647210144402484,
+          "Cassini": -2.9251433522066708,
+          "Galileo_1992": -5.323787862151673,
+          "Rosetta_2005": -2.041042439395356,
+          "Rosetta_2007": 1.995594179030273,
+          "Rosetta_2009": 2.0522361282143273,
+          "MESSENGER_2005": 2.7435993814070647,
+          "Juno": 2.9926468075640256
+        },
+        "omitted_mm_s": {
+          "NEAR": -62.393456008735896
+        }
+      }
+    },
+    "Rosetta": {
+      "nominal": {
+        "coefficients": [
+          83.92698575278888
+        ],
+        "log_likelihood": -15.013726157588179,
+        "contributions": {
+          "NEAR": -4.402007588294297,
+          "Galileo_1990": -2.710646157265594,
+          "Cassini": -2.917063766498287,
+          "Galileo_1992": -3.5323771072895527,
+          "MESSENGER_2005": 1.6872626269706068,
+          "Juno": -3.1388941652110574
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": 2.694215137115211,
+          "Rosetta_2007": 0.0010938174492696317,
+          "Rosetta_2009": 0.00919081931186235
+        }
+      },
+      "nominal_offset": {
+        "coefficients": [
+          59.55966204508454,
+          -2.304196458443505
+        ],
+        "log_likelihood": -13.641375562985642,
+        "contributions": {
+          "NEAR": -3.8378243172487445,
+          "Galileo_1990": -4.310483264497573,
+          "Cassini": -2.7390686519896623,
+          "Galileo_1992": -2.9495240511061436,
+          "MESSENGER_2005": -2.797250563677582,
+          "Juno": 2.992775285534064
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": -0.39221854568973025,
+          "Rosetta_2007": -2.3034202194658606,
+          "Rosetta_2009": -2.297674097522021
+        }
+      },
+      "gradient": {
+        "coefficients": [
+          50.90116079631128
+        ],
+        "log_likelihood": -13.138826611910286,
+        "contributions": {
+          "NEAR": -3.8270406898445417,
+          "Galileo_1990": -2.440455221664949,
+          "Cassini": -2.9177496189737178,
+          "Galileo_1992": -3.010341179518073,
+          "MESSENGER_2005": 1.6868562065540542,
+          "Juno": -2.630096108463061
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": 1.6252288684293483,
+          "Rosetta_2007": 0.0006472028581164379,
+          "Rosetta_2009": 0.005380528300152908
+        }
+      },
+      "gradient_offset": {
+        "coefficients": [
+          51.115266067990696,
+          0.005546288866684858
+        ],
+        "log_likelihood": -12.07027616251411,
+        "contributions": {
+          "NEAR": -3.830387707030292,
+          "Galileo_1990": -2.440987638046354,
+          "Cassini": -2.9285951602141864,
+          "Galileo_1992": -3.014503296451454,
+          "MESSENGER_2005": 2.781316661815679,
+          "Juno": -2.637119022587504
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": 1.6376113485139259,
+          "Rosetta_2007": 0.006196214050610785,
+          "Rosetta_2009": 0.010949449253325791
+        }
+      },
+      "nonnegative": {
+        "coefficients": [
+          1e-08,
+          604.1486423798286
+        ],
+        "log_likelihood": -12.954599352528309,
+        "contributions": {
+          "NEAR": -4.490824652480511,
+          "Galileo_1990": -3.0725770522075564,
+          "Cassini": -2.919574119417907,
+          "Galileo_1992": -3.7886292857172372,
+          "MESSENGER_2005": 1.6862328146021068,
+          "Juno": -0.36922705730720395
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": 0.10438550304092344,
+          "Rosetta_2007": 0.0001921620989079426,
+          "Rosetta_2009": 0.002298355942094816
+        }
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          1e-08,
+          909.134082380198,
+          -0.30585436321813775
+        ],
+        "log_likelihood": -11.729245556242256,
+        "contributions": {
+          "NEAR": -4.891947328913411,
+          "Galileo_1990": -2.916491326500233,
+          "Cassini": -2.0396315062126646,
+          "Galileo_1992": -4.087445094875011,
+          "MESSENGER_2005": -0.7863789181020246,
+          "Juno": 2.9926486183610854
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": -0.14877312233394124,
+          "Rosetta_2007": -0.30556519412767685,
+          "Rosetta_2009": -0.30239575456870643
+        }
+      },
+      "signed": {
+        "coefficients": [
+          9.179615172502388,
+          -1045.8065471395473
+        ],
+        "log_likelihood": -11.199378120204157,
+        "contributions": {
+          "NEAR": -5.174526798742734,
+          "Galileo_1990": -3.67225750449062,
+          "Cassini": -2.9176184775962013,
+          "Galileo_1992": -4.114367430705929,
+          "MESSENGER_2005": 1.6863421308632094,
+          "Juno": 2.993049960468119
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": 0.11240129431116724,
+          "Rosetta_2007": -0.00021592279056495127,
+          "Rosetta_2009": -0.0030082151548055406
+        }
+      },
+      "signed_offset": {
+        "coefficients": [
+          9.057086978103357,
+          -1048.479312058402,
+          0.005598548696952547
+        ],
+        "log_likelihood": -10.118630830710927,
+        "contributions": {
+          "NEAR": -5.177209695366345,
+          "Galileo_1990": -3.671291132118209,
+          "Cassini": -2.9285754049603456,
+          "Galileo_1992": -4.116098584891447,
+          "MESSENGER_2005": 2.781493919175929,
+          "Juno": 2.9930500674494884
+        },
+        "omitted_mm_s": {
+          "Rosetta_2005": 0.11362582313454082,
+          "Rosetta_2007": 0.00538021784467082,
+          "Rosetta_2009": 0.002567213678804374
+        }
+      }
+    }
+  }
+}

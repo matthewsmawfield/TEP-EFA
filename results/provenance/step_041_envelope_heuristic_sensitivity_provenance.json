@@ -1,14 +1,14 @@
 {
   "step_name": "step_041_envelope_heuristic_sensitivity",
   "step_number": "041",
-  "timestamp": "2026-09-26T17:21:03.853500+00:00",
+  "timestamp": "2026-12-31T08:56:45.359993+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step041_envelope_heuristic_sensitivity.json",
       "description": "Envelope heuristic sensitivity",
-      "size_bytes": 237258,
-      "hash": "e91e7f5a22ddf6cfd1fb953351dab7a75aedbbcb389b2e49f79192163c60ee29"
+      "size_bytes": 237193,
+      "hash": "2592a09262c9a3b6499abbc7fb860942c5c0d3ca7e0ab4bf4802f15532f50b9a"
     }
   ],
   "parameters": {},

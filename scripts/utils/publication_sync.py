@@ -12,6 +12,8 @@ PRIMARY_DETECTIONS: tuple[tuple[str, str], ...] = (
     ("NEAR", "NEAR"),
     ("Galileo_1990", "Galileo 1990"),
     ("Cassini", "Cassini"),
+    ("Galileo_1992", "Galileo 1992"),
+    ("MESSENGER_2005", "MESSENGER 2005"),
     ("Rosetta_2005", "Rosetta 2005"),
 )
 
@@ -411,7 +413,7 @@ def _sync_step039_prediction_row(text: str, row: dict[str, Any]) -> str:
 
 
 def _sync_step039_table(text: str, rows: list[dict[str, Any]]) -> str:
-    pattern = r"(<caption>\s*Table 4:[\s\S]*?<tbody>)([\s\S]*?)(</tbody>)"
+    pattern = r"(<caption>\s*Table \d+[a-z]?:[\s\S]*?<th>Post-OD[\s\S]*?<tbody>)([\s\S]*?)(</tbody>)"
     match = re.search(pattern, text)
     if not match:
         return text
@@ -428,7 +430,7 @@ def _latex_beta() -> str:
 
 def _sync_step019_table3b_integration(text: str, step019: dict[str, Any]) -> str:
     """
-    Synchronize Table 3b integration-vs-perigee with Step 019 payload.
+    Synchronize legacy 3D-integration-vs-perigee table with Step 019 payload if present.
 
     Important: Step 019 is diagnostic on idealized toy geometry; do not present it
     as Horizons/SPICE validation. The table is kept numerically consistent with
@@ -438,7 +440,7 @@ def _sync_step019_table3b_integration(text: str, step019: dict[str, Any]) -> str
     if not isinstance(per_flyby, dict) or not per_flyby:
         return text
 
-    pattern = r"(<caption>\s*Table 3b:[\s\S]*?<thead>[\s\S]*?</thead>\s*<tbody>)([\s\S]*?)(</tbody>)"
+    pattern = r"(<caption>\s*Table \d+[a-z]?:\s*3D Field Integration[\s\S]*?<thead>[\s\S]*?</thead>\s*<tbody>)([\s\S]*?)(</tbody>)"
     match = re.search(pattern, text)
     if not match:
         return text
@@ -659,6 +661,7 @@ def _sync_step039_prose(text: str, step039: dict[str, Any]) -> str:
     )
     true_null = summary["true_null"]
     raw_tension = summary["raw_tension"]
+    raw_surplus = summary.get("raw_surplus", 0)
     true_positive = summary["true_positive"]
     uncertainty_raw_tension = uncertainty_summary.get("raw_tension", raw_tension)
     uncertainty_true_null = uncertainty_summary.get("true_null", true_null)
@@ -668,41 +671,42 @@ def _sync_step039_prose(text: str, step039: dict[str, Any]) -> str:
     def _replace_connection_paragraph(_match: re.Match[str]) -> str:
         return (
             "<p>\n"
-            "    <strong>Connection to observations:</strong> Step 039 classifies\n"
-            f"    fixed-amplitude raw predictions (Step 008 pooled {beta_tex}) with the Step 007 geometry envelope\n"
-            f"    ({true_positive} deterministic true positives, {true_null} deterministic true nulls, {raw_tension} deterministic fixed-amplitude warning case). "
-            f"After propagating Step 008 random-effects amplitude scatter, the uncertainty-aware raw layer has {uncertainty_raw_tension} raw-tension cases and {uncertainty_true_null} null-compatible cases. Post-OD survival\n"
-            "    factors are withheld until mission OD configuration yields defensible\n"
-            "    $F_{\\rm OD}$ estimates.\n"
+            " Connection to observations: Step 039 classifies\n"
+            f" fixed-amplitude raw predictions (Step 008 pooled {beta_tex}) with the Step 007 geometry envelope\n"
+            f" ({true_positive} deterministic true positives, {true_null} deterministic true nulls, "
+            f"{raw_surplus} sign-consistent raw surplus, and {raw_tension} deterministic fixed-amplitude warning case across the 9 published rows). "
+            f"After propagating Step 008 Birge-scaled mean uncertainty, the uncertainty-aware raw layer has {uncertainty_raw_tension} raw-tension case (Juno) and {uncertainty_true_null} null-compatible cases. Post-OD survival\n"
+            " factors are withheld until mission OD configuration yields defensible\n"
+            " $F_{\\rm OD}$ estimates.\n"
             "</p>"
         )
 
     def _replace_summary_paragraph(_match: re.Match[str]) -> str:
         return (
             "<p>\n"
-            "    <strong>Summary:</strong> At the Step 008 inverse-variance pooled $\\beta$, Step 039\n"
-            f"    classifies {true_positive} published anomalies as deterministic fixed-amplitude raw true positives (NEAR, Galileo\n"
-            "    1990, Rosetta 2005). "
-            f"{true_null} published null or bound cases are consistent with fixed-amplitude Step 039 predictions "
-            f"(Step 008 pooled {beta_tex}) under the Step 007 geometry envelope; {raw_tension} deterministic fixed-amplitude warning case remains (Juno). "
-            f"When random-effects amplitude scatter is propagated into the prediction uncertainty, {uncertainty_raw_tension} uncertainty-aware raw-tension cases remain. "
-            "Cassini and Galileo 1992 are classified as raw true nulls at the refit weighted-mean $\\beta$. Rosetta 2009 is a published null/bound case with insufficient explicit geometry for the Step 039 prediction table, while Stardust, OSIRIS-REx,\n"
-            "    and BepiColombo lack public anomaly reports and are not\n"
-            "    used in quantitative likelihood.\n"
+            " Summary: At the Step 008 inverse-variance pooled $\\beta$, Step 039\n"
+            f" classifies {true_positive} published anomalies as deterministic fixed-amplitude raw true positives (NEAR, Galileo\n"
+            " 1990, Rosetta 2005). "
+            f"{true_null} published null or bound cases (Cassini, MESSENGER, Rosetta 2007, Rosetta 2009) are consistent with fixed-amplitude Step 039 predictions "
+            f"(Step 008 pooled {beta_tex}) under the Step 007 geometry envelope; Galileo 1992 is a sign-consistent raw surplus, and {raw_tension} deterministic fixed-amplitude warning case remains (Juno). "
+            f"When Birge-scaled mean uncertainty is propagated into the prediction uncertainty, {uncertainty_raw_tension} uncertainty-aware raw-tension case remains. "
+            "Rosetta 2009 is a published null/bound case included in the Step 039 prediction table ($n = 9$ published rows) via Horizons-reconstructed asymptotic geometry, while Stardust, OSIRIS-REx,\n"
+            " and BepiColombo lack public anomaly reports and are not\n"
+            " used in quantitative likelihood.\n"
             "</p>"
         )
 
     def _replace_key_result_li(_match: re.Match[str]) -> str:
         return (
             "\n        <li>Key result: "
-            f"{true_null} published null or bound cases are consistent with "
+            f"{true_null} published null or bound cases (including Rosetta 2009 via Horizons-reconstructed asymptotic geometry) are consistent with "
             f"fixed-amplitude Step 039 predictions (Step 008 pooled {beta_tex}) under the Step 007 geometry envelope; "
-            f"{raw_tension} deterministic fixed-amplitude warning case remains (Juno), but {uncertainty_raw_tension} raw-tension cases remain after random-effects prediction uncertainty; Rosetta 2009 is a published null/bound case with insufficient "
-            "explicit geometry for the Step 039 table; 3 flybys (Stardust, OSIRIS-REx, BepiColombo) have no public anomaly report</li>"
+            f"{raw_tension} deterministic fixed-amplitude warning case remains (Juno), with {uncertainty_raw_tension} raw-tension case remaining after Birge-scaled mean uncertainty; "
+            "3 flybys (Stardust, OSIRIS-REx, BepiColombo) have no public anomaly report</li>"
         )
 
     text = re.sub(
-        r"\s*<li>Key result: \d+ published null or bound cases are consistent with (?:fixed-amplitude Step 039 predictions \(Step 008 pooled \$\\beta\$\)|fixed-amplitude predictions) under the Step 007 geometry envelope; \d+ (?:deterministic fixed-amplitude warning|fixed-amplitude raw-tension|raw-tension) case remains \(Juno\)(?:, but \d+ raw-tension cases? remain after random-effects prediction uncertainty|, but \d+ remain after random-effects prediction uncertainty)?; Rosetta 2009 is a published null/bound case with insufficient explicit geometry for the Step 039 table; \d+ flybys \(Stardust, OSIRIS-REx, BepiColombo\) have no public anomaly report</li>",
+        r"\s*<li>Key result: \d+ published null or bound cases are consistent with (?:fixed-amplitude Step 039 predictions \(Step 008 pooled \$\\beta\$\)|fixed-amplitude predictions) under the Step 007 geometry envelope; \d+ (?:deterministic fixed-amplitude warning|fixed-amplitude raw-tension|raw-tension) case remains \(Juno\)(?:, but \d+ raw-tension cases? remain after (?:random-effects prediction|Birge-scaled mean) uncertainty|, but \d+ remain after random-effects prediction uncertainty)?; Rosetta 2009 is a published null/bound case with insufficient explicit geometry for the Step 039 table; \d+ flybys \(Stardust, OSIRIS-REx, BepiColombo\) have no public anomaly report</li>",
         _replace_key_result_li,
         text,
     )
@@ -725,7 +729,7 @@ def _sync_step039_prose(text: str, step039: dict[str, Any]) -> str:
     juno_sigma = juno["observed_sigma_mm_s"]
     def _replace_falsifiability_paragraph(_match: re.Match[str]) -> str:
         unc_clause = (
-            f" with random-effects prediction uncertainty $\\pm {juno_prediction_unc:.2f}$ mm/s"
+            f" with Birge-scaled mean uncertainty $\\pm {juno_prediction_unc:.2f}$ mm/s"
             if juno_prediction_unc is not None
             else ""
         )
@@ -733,7 +737,7 @@ def _sync_step039_prose(text: str, step039: dict[str, Any]) -> str:
             "Juno remains the sole deterministic fixed-amplitude warning case at the refit weighted-mean $\\beta$ "
             f"(${juno_prediction}$ mm/s raw prediction vs. "
             f"${juno_observed} " + r"\pm" + f" {juno_sigma:.2f}$ mm/s observed){unc_clause}. "
-            f"After propagating Step 008 random-effects scatter, the uncertainty-aware Step 039 layer has {uncertainty_raw_tension} raw-tension cases. "
+            f"After propagating Step 008 Birge-scaled mean uncertainty, the uncertainty-aware Step 039 layer has {uncertainty_raw_tension} raw-tension cases. "
             "Galileo 1992 and Cassini are classified as deterministic raw true nulls under the geometry envelope"
         )
 
@@ -1030,28 +1034,18 @@ def _sync_text(text: str, expected: dict[str, Any], step039: dict[str, Any]) -> 
     ):
         text = re.sub(pattern, lambda _match, replacement=value: f"$\\Delta$BIC = {replacement}", text)
 
-    for mission_key, label in PRIMARY_DETECTIONS:
-        component = expected["components"][mission_key]
-        # Allow optional $...$ wrappers around numeric cells (LaTeX-style tables).
-        markdown_row = (
-            rf"\| {re.escape(label)} \| (\$?)([+-]?\d+\.\d+)(\$?) \| (\$?)([+-]?\d+\.\d+)(\$?) \| (\$?)([+-]?\d+\.\d+)(\$?) \|"
-        )
-        markdown_replacement = (
-            f"| {label} | {_format_signed_mm(component['grad'])} | "
-            f"{_format_signed_mm(component['disf'])} | {_format_signed_mm(component['total'])} |"
-        )
-        text = re.sub(markdown_row, lambda _m, rep=markdown_replacement: rep, text)
-
-        html_row = (
-            rf"(<td>{re.escape(label)}</td>\s*<td>)(?:\$)?([+-]?\d+\.\d+)(?:\$)?(</td>\s*<td>)(?:\$)?"
-            rf"([+-]?\d+\.\d+)(?:\$)?(</td>\s*<td>)(?:\$)?([+-]?\d+\.\d+)(?:\$)?(</td>)"
-        )
-        html_replacement = (
-            rf"\g<1>{_format_signed_mm(component['grad'])}\g<3>"
-            rf"{_format_signed_mm(component['disf'])}\g<5>"
-            rf"{_format_signed_mm(component['total'])}\g<7>"
-        )
-        text = re.sub(html_row, html_replacement, text, flags=re.IGNORECASE)
+    # Only the component table contains reference shifts. Other tables
+    # have the same mission labels followed by unrelated numeric columns.
+    def update_components(match):
+        table = match.group(0)
+        for key, component in expected["components"].items():
+            cells = "".join(f"<td>{component[name]:+.5g}</td>" for name in ("grad", "disf", "total"))
+            label = re.escape(key.replace("_", " "))
+            table = re.sub(rf"(<td>{label}</td>)(?:\s*<td>[^<]*</td>){{3}}(?=\s*</tr>)",
+                           lambda m: m.group(1) + cells, table)
+        return table
+    text = re.sub(r"<table\b[^>]*>\s*<caption>\s*Table (?:3a|4)[.:]\s*Response at reference amplitude[\s\S]*?</table>",
+                  update_components, text, flags=re.I)
 
     text = _sync_step039_table(text, step039.get("rows", []))
     text = _sync_step039_prose(text, step039)
@@ -1133,13 +1127,13 @@ def _sync_step025_uncertainty(text: str, step025: dict[str, Any]) -> str:
     # Sync the "Total Relative Uncertainty" <ul> block in 5_results.html
     if all(v is not None for v in (stat_rel, sys_rel, het_rel, total_rel)):
         text = re.sub(
-            r"(<p>\s*<strong>Total Relative Uncertainty:</strong>\s*</p>\s*<ul>)([\s\S]*?)(</ul>)",
+            r"(<p>\s*Total Relative Uncertainty:\s*</p>\s*<ul>)([\s\S]*?)(</ul>)",
             lambda _m: (
                 f"{_m.group(1)}\n"
-                f"    <li>Statistical: {stat_rel*100:.2f}%</li>\n"
-                f"    <li>Systematic: {sys_rel*100:.2f}%</li>\n"
-                f"    <li>Heterogeneity: {het_rel*100:.2f}%</li>\n"
-                f"    <li>Total: {total_rel*100:.2f}%</li>\n"
+                f" <li>Formal statistical error: {stat_rel*100:.2f}%</li>\n"
+                f" <li>Systematic: {sys_rel*100:.1f}%</li>\n"
+                f" <li>Heterogeneity: {het_rel*100:.1f}%</li>\n"
+                f" <li>Total: {total_rel*100:.1f}%</li>\n"
                 f"{_m.group(3)}"
             ),
             text,
@@ -1147,13 +1141,14 @@ def _sync_step025_uncertainty(text: str, step025: dict[str, Any]) -> str:
 
     # Sync the "Variance Contributions" <ul> block in 5_results.html
     if all(v is not None for v in (vc_stat, vc_sys, vc_het)):
+        stat_vc_fmt = f"{vc_stat*100:.3f}%" if vc_stat * 100 < 0.05 else f"{vc_stat*100:.1f}%"
         text = re.sub(
-            r"(<p>\s*<strong>Variance Contributions:</strong>\s*</p>\s*<ul>)([\s\S]*?)(</ul>)",
+            r"(<p>\s*Variance Contributions:\s*</p>\s*<ul>)([\s\S]*?)(</ul>)",
             lambda _m: (
                 f"{_m.group(1)}\n"
-                f"    <li>Statistical: {vc_stat*100:.1f}%</li>\n"
-                f"    <li>Systematic: {vc_sys*100:.1f}%</li>\n"
-                f"    <li>Heterogeneity: {vc_het*100:.1f}%</li>\n"
+                f" <li>Statistical: {stat_vc_fmt}</li>\n"
+                f" <li>Systematic: {vc_sys*100:.1f}%</li>\n"
+                f" <li>Heterogeneity: {vc_het*100:.1f}%</li>\n"
                 f"{_m.group(3)}"
             ),
             text,
@@ -1286,7 +1281,7 @@ def _sync_step008_beta_claims(text: str, step008: dict[str, Any]) -> str:
     beta_min = float(stats["min"])
     beta_max = float(stats["max"])
     beta_w = float(stats["weighted_mean"])
-    beta_w_sigma = float(stats["weighted_uncertainty"])
+    beta_w_sigma = float(stats["inflated_uncertainty"])
 
     factor_span = beta_max / beta_min if beta_min != 0.0 else float("inf")
 
@@ -1396,7 +1391,7 @@ def _sync_step008_beta_claims(text: str, step008: dict[str, Any]) -> str:
         f"$\\beta \\approx {boot_median_tex}$ with 95% interval $[{ci95_lo_tex},\\,{ci95_hi_tex}]$, "
         "and leave-one-out recomputations "
         f"${loo_near_tex}$ (without NEAR), ${loo_gal_tex}$ (without Galileo 1990), and ${loo_ros_tex}$ (without Rosetta 2005). "
-        f"The stability coefficient $\\approx {stability_fmt}$ is below the 0.5 robustness guideline, indicating moderate leave-one-out stability on the gated trio.</p>"
+        f"The stability coefficient $\\approx {stability_fmt}$ is below the 0.5 robustness guideline, indicating moderate leave-one-out stability across the six-member gated ensemble.</p>"
     )
     text = re.sub(
         r"<p>Robustness verification:[\s\S]*?</p>",

@@ -206,45 +206,9 @@ def _earth_orbital_velocity_equatorial(dt):
     Compute Earth's heliocentric orbital velocity vector in J2000 equatorial frame.
     Returns (vx, vy, vz) in km/s.
     """
-    JD = _julian_day(dt)
-    T = (JD - 2451545.0) / 36525.0
-
-    L0 = 280.46646 + 36000.76983 * T + 0.0003032 * T * T
-    L0 = L0 % 360.0
-
-    M = math.radians((357.52911 + 35999.05029 * T - 0.0001537 * T * T) % 360.0)
-    e = 0.016708634 - 0.000042037 * T - 0.0000001267 * T * T
-
-    C = (1.914602 - 0.004817 * T - 0.000014 * T * T) * math.sin(M)
-    C += (0.019993 - 0.000101 * T) * math.sin(2 * M)
-    C += 0.000289 * math.sin(3 * M)
-
-    true_lon_sun = (L0 + C) % 360.0
-    true_lon_earth = (true_lon_sun + 180.0) % 360.0
-    true_lon_earth_rad = math.radians(true_lon_earth)
-
-    nu_rad = math.radians((true_lon_earth - EARTH_ORBITAL_LONGITUDE_OF_PERIHELION_DEG) % 360.0)
-    a = EARTH_ORBITAL_SEMI_MAJOR_AU
-    r_au = a * (1 - e * e) / (1 + e * math.cos(nu_rad))
-
-    mu_km3_s2 = 1.32712440018e11
-    r_km = r_au * AU_M / 1000.0
-    p_km = a * AU_M / 1000.0 * (1 - e * e)
-    h = math.sqrt(mu_km3_s2 * p_km)
-
-    v_r = (mu_km3_s2 / h) * e * math.sin(nu_rad)
-    v_t = (mu_km3_s2 / h) * (1 + e * math.cos(nu_rad))
-
-    vx_ecl = v_r * math.cos(true_lon_earth_rad) - v_t * math.sin(true_lon_earth_rad)
-    vy_ecl = v_r * math.sin(true_lon_earth_rad) + v_t * math.cos(true_lon_earth_rad)
-    vz_ecl = 0.0
-
-    eps = math.radians(23.439281)
-    vx_eq = vx_ecl
-    vy_eq = vy_ecl * math.cos(eps) - vz_ecl * math.sin(eps)
-    vz_eq = vy_ecl * math.sin(eps) + vz_ecl * math.cos(eps)
-
-    return vx_eq, vy_eq, vz_eq
+    import erfa
+    heliocentric, _ = erfa.epv00(2451545., _julian_day(dt)-2451545.)
+    return tuple(heliocentric["v"] * (AU_M / 86400000.0))
 
 
 def _cmb_dipole_unit_vector():
@@ -271,71 +235,33 @@ def _sc_velocity_unit_vector_equatorial(dec_in_deg):
     return np.array([math.cos(dec), 0.0, math.sin(dec)])
 
 
+def _velocity_direction(state_vectors, mission_name):
+    """Use the same geocentric equatorial velocity for both CMB calculations."""
+    state = (state_vectors or {}).get(mission_name)
+    if state is None:
+        raise ValueError(f"No Step 038 velocity for {mission_name}")
+    vec = np.array([state[f"v{axis}_km_s"] for axis in "xyz"], dtype=float)
+    norm = np.linalg.norm(vec)
+    if not np.isfinite(norm) or norm <= 0:
+        raise ValueError(f"Invalid velocity for {mission_name}")
+    return vec / norm
+
+
 def compute_sc_cmb_cos_theta(dec_in_deg, state_vectors=None, mission_name=None):
-    """
-    Compute cos(theta) between SC velocity direction and CMB dipole apex.
-
-    Uses 3D state vectors from JPL Horizons (step_038) if available.
-    Falls back to declination-only approximation otherwise.
-    """
-    n_cmb = _cmb_dipole_unit_vector()
-
-    # Try 3D state vectors first
-    if state_vectors and mission_name:
-        vec = state_vectors.get(mission_name)
-        if vec is not None and "ux_ecl" in vec:
-            ux_ecl = vec["ux_ecl"]
-            uy_ecl = vec["uy_ecl"]
-            uz_ecl = vec["uz_ecl"]
-            eps = math.radians(23.439281)
-            ux_eq = ux_ecl
-            uy_eq = uy_ecl * math.cos(eps) - uz_ecl * math.sin(eps)
-            uz_eq = uy_ecl * math.sin(eps) + uz_ecl * math.cos(eps)
-            v_sc_hat = np.array([ux_eq, uy_eq, uz_eq])
-            return float(np.dot(v_sc_hat, n_cmb))
-
-    # Fallback to declination-only (WARNING: see _sc_velocity_unit_vector_equatorial)
-    if dec_in_deg is not None:
-        v_sc_hat = _sc_velocity_unit_vector_equatorial(dec_in_deg)
-        return float(np.dot(v_sc_hat, n_cmb))
-
-    return None
+    return float(_velocity_direction(state_vectors, mission_name) @ _cmb_dipole_unit_vector())
 
 
-def compute_cmb_frame_speed_kms(flyby_date_str, v_sc_kms, dec_in_deg):
-    """
-    Compute the total CMB-frame speed for a flyby.
-
-    In TEP, the disformal coupling depends on velocity relative to the scalar
-    field rest frame. If the CMB frame approximates the scalar rest frame, the
-    effective velocity is the vector sum:
-
-        v_cmb = v_CMB_dipole + v_Earth_orbit + v_SC
-
-    Returns the magnitude |v_cmb| in km/s, or None if flyby_date_str is empty
-    (caller should fall back to geocentric velocity).
-    """
-    if not flyby_date_str:
-        return None
-    try:
-        dt = datetime.datetime.strptime(flyby_date_str, "%Y-%m-%d")
-    except ValueError:
-        try:
-            dt = datetime.datetime.strptime(flyby_date_str[:10], "%Y-%m-%d")
-        except ValueError:
-            return None
-
-    n_cmb = _cmb_dipole_unit_vector()
-    v_cmb_bulk = CMB_DIPOLE_VELOCITY_KM_S * n_cmb
-
-    v_earth = np.array(_earth_orbital_velocity_equatorial(dt))
-
-    # WARNING: uses declination-only approximation (RA=0); see _sc_velocity_unit_vector_equatorial
-    v_sc_hat = _sc_velocity_unit_vector_equatorial(dec_in_deg)
-    v_sc = v_sc_hat * v_sc_kms
-
-    v_total = v_cmb_bulk + v_earth + v_sc
-    return float(np.linalg.norm(v_total))
+def compute_cmb_frame_speed_kms(flyby_date_str, v_sc_kms, dec_in_deg, state_vectors, mission_name):
+    """Catalogue speed along the measured perigee velocity, in equatorial axes."""
+    state = state_vectors[mission_name]
+    if state.get("datetime_utc"):
+        dt = datetime.datetime.fromisoformat(state["datetime_utc"])
+    else:
+        dt = datetime.datetime.fromisoformat(flyby_date_str)
+    v_sc_hat = _velocity_direction(state_vectors, mission_name)
+    v_earth = np.asarray(_earth_orbital_velocity_equatorial(dt))
+    return float(np.linalg.norm(CMB_DIPOLE_VELOCITY_KM_S * _cmb_dipole_unit_vector()
+                                + v_earth + v_sc_hat * v_sc_kms))
 
 
 def _vinf_declinations_from_ephemeris(trajectory_data):
@@ -366,6 +292,10 @@ def _vinf_declinations_from_ephemeris(trajectory_data):
     return dec_in, dec_out
 
 
+from functools import lru_cache
+
+
+@lru_cache(maxsize=16)
 def _declinations_from_horizons_raw(mission_name: str, flyby_date_str: str) -> tuple:
     """
     Reconstruct inbound/outbound declinations from cached JPL Horizons raw response
@@ -653,6 +583,7 @@ class TEPTemporalTopologyModel:
             geometry.get("flyby_date", ""),
             velocity_km_s,
             geometry.get("dec_in_deg", 0.0),
+            geometry["state_vectors"], geometry["mission_name"],
         )
         sc_cmb_cos = compute_sc_cmb_cos_theta(
             geometry.get("dec_in_deg"),
@@ -672,18 +603,23 @@ class TEPTemporalTopologyModel:
             "j2_bracket": j2_only_bracket(perigee_lat_deg, r_p),
             "envelope": envelope,
             "s_disf": s_disf,
+            "cmb_speed_km_s": v_cmb,
+            "cmb_direction_cosine": sc_cmb_cos,
         }
 
     def tep_velocity_shift(
-        self, geometry, plasma_effects=None
+        self, geometry, plasma_effects=None, *, integrate=False, gradient_only=False
     ):
-        ephemeris = geometry.get("ephemeris", [])
+        # Geometry provenance must never implicitly choose the response model.
+        ephemeris = geometry.get("ephemeris", []) if integrate else []
+        if integrate and len(ephemeris) < 2:
+            raise ValueError("Trajectory integration needs an ephemeris")
         ctx = self._geometry_context(geometry, plasma_effects)
         r_p = ctx["r_p"]
         v_p = ctx["v_p"]
         cos_asymmetry = ctx["cos_asymmetry"]
         envelope_factor = ctx["envelope"]["geometry_envelope"]
-        s_disf = ctx["s_disf"]
+        s_disf = 1.0 if gradient_only else ctx["s_disf"]
 
         if not ephemeris:
             beta_eff = self.effective_coupling(r_p)
@@ -834,7 +770,8 @@ def compute_tep_predictions_for_catalog(
             )
 
             ctx = model._geometry_context(geometry, plasma_effects)
-            dv_tep = model.tep_velocity_shift(geometry, plasma_effects)
+            dv_grad = model.tep_velocity_shift(geometry, plasma_effects, gradient_only=True)
+            dv_tep = dv_grad * ctx["s_disf"]
         except (ValueError, FileNotFoundError, RuntimeError) as e:
             if logger:
                 logger.warning(f"  Skipping {name}: {e!s}")
@@ -844,7 +781,6 @@ def compute_tep_predictions_for_catalog(
                 logger.error(f"  Unexpected error modeling {name}: {e!s}")
             raise
 
-        dv_grad = dv_tep / ctx["s_disf"] if ctx["s_disf"] else dv_tep
         dv_total = dv_tep
         dv_disf = dv_total - dv_grad
 
@@ -884,7 +820,11 @@ def compute_tep_predictions_for_catalog(
                 "dv_tep_mm_s": dv_tep,
                 "dv_grad_mm_s": dv_grad,
                 "dv_disf_mm_s": dv_disf,
-                "model_version": "v5.4-Yogyakarta-geometry-envelope",
+                "model_version": "v5.5-Yogyakarta-geometry-envelope",
+                "response_method": "common_perigee",
+                "cmb_speed_km_s": ctx["cmb_speed_km_s"],
+                "cmb_direction_cosine": ctx["cmb_direction_cosine"],
+                "disformal_factor": ctx["s_disf"],
                 "topology_n": N_TOPOLOGY,
                 "beta_reference": beta_ref,
                 "geometry_envelope": ctx["envelope"],

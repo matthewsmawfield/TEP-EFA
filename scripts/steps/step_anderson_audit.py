@@ -143,20 +143,16 @@ def compute_declination_cos_asymmetry(flybys):
 
 
 def load_horizons_geometry():
-    """Load Horizons-derived geometry where available."""
-    # Try to load from step007 which has geometry sections
-    tep = load_tep_predictions()
-    results = {}
-    for name, data in tep.get("predictions", {}).items():
-        geom = data.get("geometry", {})
-        if geom:
-            results[name] = {
-                "dec_in_deg": geom.get("dec_in_deg"),
-                "dec_out_deg": geom.get("dec_out_deg"),
-                "cos_dec_asymmetry": geom.get("cos_dec_asymmetry"),
-                "declination_source": geom.get("declination_source"),
-            }
-    return results
+    """Use separately propagated arcs, independent of the catalogue angle fields."""
+    with open(RESULTS / "step026b_geometry_validation.json") as fh:
+        geometry = json.load(fh)["geometry"]
+    result = {}
+    for name, row in geometry.items():
+        arc = next(a for a in row["arcs"] if a["hours"] == 2)
+        result[name] = dict(dec_in_deg=arc["incoming"], dec_out_deg=arc["outgoing"],
+                            cos_dec_asymmetry=arc["asymmetry"],
+                            declination_source="horizons_independent_arcs")
+    return result
 
 
 def build_geometry_audit_table(flybys, horizons_geom):
@@ -197,7 +193,7 @@ def load_step008_fits():
     """Load per-flyby fitted β values from Step 008."""
     path = RESULTS / "step008_fitting_results.json"
     if not path.exists():
-        return {}
+        raise FileNotFoundError(path)
     with open(path) as f:
         data = json.load(f)
     fits = {}
@@ -212,8 +208,8 @@ def load_step008_fits():
             "dv_ref": dv_ref,
         }
     # Pooled inverse-variance weighted mean for null flybys
-    pooled = data.get("pooled_fit", {})
-    fits["_pooled_beta"] = pooled.get("weighted_mean", 5.65e-4)
+    pooled = data["overall_analysis"]["beta_statistics"]
+    fits["_pooled_beta"] = pooled["weighted_mean"]
     return fits
 
 
@@ -236,7 +232,7 @@ def compute_fitted_beta_tep_prediction(name, tep_data, step008_fits):
         return dv_ref * (beta_fitted / beta_ref)
 
     # Fallback: pooled beta for null flybys
-    pooled_beta = step008_fits.get("_pooled_beta", 5.65e-4)
+    pooled_beta = step008_fits["_pooled_beta"]
     if beta_ref is not None and beta_ref > 0:
         return dv_ref * (pooled_beta / beta_ref)
     return None
@@ -271,19 +267,20 @@ def main():
     flybys = catalog["flybys"]
     tep_data = load_tep_predictions()
 
-    # Task B: Anderson fit and predictions (n=6, all with published anomalies + geometry)
-    fit_result = fit_anderson(flybys)
+    # Task B: Anderson fit and predictions (n=9, all with published anomalies + geometry)
+    comparison_rows = [dict(fb, cos_asymmetry=tep_data["predictions"][fb["mission_name"]]["geometry"]["cos_dec_asymmetry"]) for fb in flybys if fb["mission_name"] in tep_data["predictions"]]
+    fit_result = fit_anderson(comparison_rows)
     A = fit_result["A_fit_mm_s"]
     B = fit_result["B_fit_mm_s"]
 
     # Task C: Anderson n=4 sensitivity check (primary detections only)
-    primary_names = {"NEAR", "Galileo_1990", "Cassini", "Rosetta_2005"}
-    fit_result_n4 = fit_anderson(flybys, include_names=primary_names)
+    primary_names = {"NEAR", "Galileo_1990", "Galileo_1992", "Rosetta_2005"}
+    fit_result_n4 = fit_anderson(comparison_rows, include_names=primary_names)
     A_n4 = fit_result_n4["A_fit_mm_s"]
     B_n4 = fit_result_n4["B_fit_mm_s"]
 
-    anderson_preds = compute_anderson_predictions(flybys, A, B)
-    anderson_preds_n4 = compute_anderson_predictions(flybys, A_n4, B_n4)
+    anderson_preds = compute_anderson_predictions(comparison_rows, A, B)
+    anderson_preds_n4 = compute_anderson_predictions(comparison_rows, A_n4, B_n4)
 
     # Task D: Load Step 008 fitted β values for TEP fitted-β predictions
     step008_fits = load_step008_fits()
@@ -301,7 +298,7 @@ def main():
         "metadata": {
             "step": "anderson_audit",
             "description": "Anderson empirical formula best-fit and geometry audit",
-            "timestamp": "2026-05-16T16:00:00Z",
+            "scope": "Auxiliary asymmetry plus intercept regression. Step 026 uses speed times asymmetry without intercept.",
         },
         "anderson_fit": fit_result,
         "anderson_fit_n4_primary_detections_only": fit_result_n4,
@@ -327,11 +324,11 @@ def main():
         json.dump(output, f, indent=2)
 
     print(f"Anderson audit written to {out_path}")
-    print(f"  n=6 fit: A = {A:.4f} ± {fit_result['A_uncertainty_mm_s']:.4f} mm/s")
-    print(f"  n=6 fit: B = {B:.4f} ± {fit_result['B_uncertainty_mm_s']:.4f} mm/s")
-    print(f"  n=6 fit: R² (weighted) = {fit_result['r2_weighted']:.4f}")
-    print(f"  n=6 fit: RMS residual = {fit_result['rms_residual_mm_s']:.4f} mm/s")
-    print(f"  n=6 fit: Reduced χ² = {fit_result['reduced_chi2']:.4f}" if fit_result['reduced_chi2'] else "  n=6 fit: Reduced χ² = N/A")
+    print(f"  n=9 fit: A = {A:.4f} ± {fit_result['A_uncertainty_mm_s']:.4f} mm/s")
+    print(f"  n=9 fit: B = {B:.4f} ± {fit_result['B_uncertainty_mm_s']:.4f} mm/s")
+    print(f"  n=9 fit: R² (weighted) = {fit_result['r2_weighted']:.4f}")
+    print(f"  n=9 fit: RMS residual = {fit_result['rms_residual_mm_s']:.4f} mm/s")
+    print(f"  n=9 fit: Reduced χ² = {fit_result['reduced_chi2']:.4f}" if fit_result['reduced_chi2'] else "  n=9 fit: Reduced χ² = N/A")
     print()
     print(f"  n=4 fit (primary only): A = {A_n4:.4f} ± {fit_result_n4['A_uncertainty_mm_s']:.4f} mm/s")
     print(f"  n=4 fit (primary only): B = {B_n4:.4f} ± {fit_result_n4['B_uncertainty_mm_s']:.4f} mm/s")

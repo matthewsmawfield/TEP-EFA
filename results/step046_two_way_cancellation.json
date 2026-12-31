@@ -18,20 +18,20 @@
       ],
       "epoch_utc": "1998-01-22T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 8.136193585283393e-17,
-        "rms_residual_frac": 4.1039127555626644e-17,
-        "max_abs_residual_mms": 2.439169473695941e-05,
+        "max_abs_residual_frac": 8.136195570516883e-17,
+        "rms_residual_frac": 4.1039126219000836e-17,
+        "max_abs_residual_mms": 2.439170068853969e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 0.999998640648487,
-        "estimator_pearson_r": 0.9999999999999041,
+        "estimator_fit_slope": 0.9999986409199764,
+        "estimator_pearson_r": 0.9999999999999036,
         "max_eta_dot_gnd_per_s": 1.1799848682483261e-17,
-        "max_tau_rt_s": 6.895180345163681
+        "max_tau_rt_s": 6.895182008855045
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 1.1597558469134128e-09,
         "max_abs_residual_ms": 0.34768605602604374,
-        "peak_eta_sc": 1.2247151705182531e-09,
-        "peak_c_eta_ms": 0.36716037131955626
+        "peak_eta_sc": 1.2247151705182535e-09,
+        "peak_c_eta_ms": 0.36716037131955637
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
@@ -39,8 +39,8 @@
         "max_abs_residual_ms": 3.445340339775476e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 7.924229213500184e-12,
-        "c_eta_sc_scale_ms": 0.36716037131955626
+        "eta_dot_sc_tau_light_scale": 7.924231112381622e-12,
+        "c_eta_sc_scale_ms": 0.36716037131955637
       }
     },
     "Galileo_1990": {
@@ -51,18 +51,18 @@
       ],
       "epoch_utc": "1990-12-07T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 1.583282752438954e-16,
-        "rms_residual_frac": 7.809190725067852e-17,
-        "max_abs_residual_mms": 4.746562280626795e-05,
+        "max_abs_residual_frac": 1.5832877816971286e-16,
+        "rms_residual_frac": 7.809195134029565e-17,
+        "max_abs_residual_mms": 4.7465773579634954e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 1.0000012843337278,
-        "estimator_pearson_r": 0.9999999999999118,
+        "estimator_fit_slope": 1.000001283459192,
+        "estimator_pearson_r": 0.9999999999999122,
         "max_eta_dot_gnd_per_s": 1.6230138553754987e-17,
-        "max_tau_rt_s": 9.755184414971154
+        "max_tau_rt_s": 9.755215399491135
       },
       "oneway_clock_carrying": {
-        "max_abs_residual_frac": 9.468523742839352e-10,
-        "max_abs_residual_ms": 0.2838592006497169,
+        "max_abs_residual_frac": 9.46852818373145e-10,
+        "max_abs_residual_ms": 0.2838593337843127,
         "peak_eta_sc": 1.1055076393313304e-09,
         "peak_c_eta_ms": 0.33142285253291703
       },
@@ -72,7 +72,7 @@
         "max_abs_residual_ms": 3.3264801533421905e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 1.0824297398169978e-11,
+        "eta_dot_sc_tau_light_scale": 1.0824331482298938e-11,
         "c_eta_sc_scale_ms": 0.33142285253291703
       }
     },
@@ -84,14 +84,14 @@
       ],
       "epoch_utc": "1992-12-07T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 1.3303565115569778e-16,
-        "rms_residual_frac": 6.881200844893245e-17,
-        "max_abs_residual_mms": 3.988308486159718e-05,
+        "max_abs_residual_frac": 1.3303643697728756e-16,
+        "rms_residual_frac": 6.881198694766857e-17,
+        "max_abs_residual_mms": 3.988332044498313e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 1.0000012137447785,
-        "estimator_pearson_r": 0.9999999999999208,
+        "estimator_fit_slope": 1.0000012134942196,
+        "estimator_pearson_r": 0.9999999999999212,
         "max_eta_dot_gnd_per_s": 1.5606294136759364e-17,
-        "max_tau_rt_s": 8.52447304551606
+        "max_tau_rt_s": 8.524523431493435
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 1.2914986857737176e-09,
@@ -105,7 +105,7 @@
         "max_abs_residual_ms": 3.879754549233711e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 1.103191948421846e-11,
+        "eta_dot_sc_tau_light_scale": 1.1031984910556284e-11,
         "c_eta_sc_scale_ms": 0.3877510238433396
       }
     },
@@ -117,14 +117,14 @@
       ],
       "epoch_utc": "1999-08-17T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 3.8579449705043047e-16,
-        "rms_residual_frac": 1.9187462790389516e-16,
-        "max_abs_residual_mms": 0.0001156582805536223,
+        "max_abs_residual_frac": 3.857945069765979e-16,
+        "rms_residual_frac": 1.9187461946667432e-16,
+        "max_abs_residual_mms": 0.00011565828352941244,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 0.9999987399626782,
-        "estimator_pearson_r": 0.9999999999999029,
+        "estimator_fit_slope": 0.9999987398838712,
+        "estimator_pearson_r": 0.9999999999999032,
         "max_eta_dot_gnd_per_s": 2.2493420646012937e-17,
-        "max_tau_rt_s": 17.15146766588441
+        "max_tau_rt_s": 17.15146797086345
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 1.0076202094921882e-09,
@@ -138,7 +138,7 @@
         "max_abs_residual_ms": 3.7407163360173893e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 2.1401064356792003e-11,
+        "eta_dot_sc_tau_light_scale": 2.1401064671359804e-11,
         "c_eta_sc_scale_ms": 0.31428046732960463
       }
     },
@@ -150,29 +150,29 @@
       ],
       "epoch_utc": "2005-03-03T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 1.3349162619365335e-16,
-        "rms_residual_frac": 6.991726552771196e-17,
-        "max_abs_residual_mms": 4.0019782739012526e-05,
+        "max_abs_residual_frac": 1.334906617010495e-16,
+        "rms_residual_frac": 6.991716746257753e-17,
+        "max_abs_residual_mms": 4.0019493591404095e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 0.9999998012850466,
-        "estimator_pearson_r": 0.9999999999999951,
+        "estimator_fit_slope": 0.9999998012420498,
+        "estimator_pearson_r": 0.9999999999999949,
         "max_eta_dot_gnd_per_s": 2.86804697581939e-17,
-        "max_tau_rt_s": 4.801247696828796
+        "max_tau_rt_s": 4.801213071565144
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 8.712617294293068e-10,
         "max_abs_residual_ms": 0.2611976954269428,
-        "peak_eta_sc": 8.727258721499276e-10,
-        "peak_c_eta_ms": 0.2616366343720205
+        "peak_eta_sc": 8.727258721499274e-10,
+        "peak_c_eta_ms": 0.26163663437202045
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
-        "max_abs_residual_frac": 5.913243297490984e-19,
-        "max_abs_residual_ms": 1.7727457429068472e-10
+        "max_abs_residual_frac": 5.913245365442515e-19,
+        "max_abs_residual_ms": 1.7727463628631199e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 2.8390949477229905e-12,
-        "c_eta_sc_scale_ms": 0.2616366343720205
+        "eta_dot_sc_tau_light_scale": 2.8390744697129803e-12,
+        "c_eta_sc_scale_ms": 0.26163663437202045
       }
     },
     "Rosetta_2007": {
@@ -183,14 +183,14 @@
       ],
       "epoch_utc": "2007-11-12T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 2.7608121516835753e-16,
-        "rms_residual_frac": 1.3789918255723204e-16,
-        "max_abs_residual_mms": 8.276706610294879e-05,
+        "max_abs_residual_frac": 2.7608185871488056e-16,
+        "rms_residual_frac": 1.378992025059955e-16,
+        "max_abs_residual_mms": 8.276725903334276e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 1.0000005353534727,
-        "estimator_pearson_r": 0.9999999999999831,
+        "estimator_fit_slope": 1.0000005351538903,
+        "estimator_pearson_r": 0.9999999999999835,
         "max_eta_dot_gnd_per_s": 2.6863865667238624e-17,
-        "max_tau_rt_s": 10.277039485430578
+        "max_tau_rt_s": 10.277063497254858
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 3.818141358635785e-10,
@@ -204,7 +204,7 @@
         "max_abs_residual_ms": 9.417723189636402e-11
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 3.22844364588589e-12,
+        "eta_dot_sc_tau_light_scale": 3.2284511556145283e-12,
         "c_eta_sc_scale_ms": 0.1179164381383265
       }
     },
@@ -216,28 +216,28 @@
       ],
       "epoch_utc": "2009-11-12T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 2.3552062849628233e-16,
-        "rms_residual_frac": 1.2691999997830504e-16,
-        "max_abs_residual_mms": 7.060730812660532e-05,
+        "max_abs_residual_frac": 2.3551966896676215e-16,
+        "rms_residual_frac": 1.269199324917404e-16,
+        "max_abs_residual_mms": 7.060702046689194e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 1.0000005104614906,
-        "estimator_pearson_r": 0.9999999999999767,
+        "estimator_fit_slope": 1.0000005101210168,
+        "estimator_pearson_r": 0.9999999999999771,
         "max_eta_dot_gnd_per_s": 2.668060647435195e-17,
-        "max_tau_rt_s": 9.186341812892351
+        "max_tau_rt_s": 9.186304369010031
       },
       "oneway_clock_carrying": {
-        "max_abs_residual_frac": 6.851506029192933e-10,
-        "max_abs_residual_ms": 0.20540298334935692,
+        "max_abs_residual_frac": 6.851503808746884e-10,
+        "max_abs_residual_ms": 0.20540291678205902,
         "peak_eta_sc": 7.695592232046343e-10,
         "peak_c_eta_ms": 0.23070805110108794
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
-        "max_abs_residual_frac": 6.964380992941212e-19,
-        "max_abs_residual_ms": 2.0878688963223267e-10
+        "max_abs_residual_frac": 6.964382026916978e-19,
+        "max_abs_residual_ms": 2.087869206300463e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 6.3977187852325845e-12,
+        "eta_dot_sc_tau_light_scale": 6.397692563964556e-12,
         "c_eta_sc_scale_ms": 0.23070805110108794
       }
     },
@@ -249,29 +249,29 @@
       ],
       "epoch_utc": "2005-08-01T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 6.382450229648338e-17,
-        "rms_residual_frac": 3.472741498958865e-17,
-        "max_abs_residual_mms": 1.9134104424089398e-05,
+        "max_abs_residual_frac": 6.382436498450035e-17,
+        "rms_residual_frac": 3.4727382114134034e-17,
+        "max_abs_residual_mms": 1.913406325899249e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 0.9999993507286942,
-        "estimator_pearson_r": 0.9999999999999463,
+        "estimator_fit_slope": 0.9999993502930734,
+        "estimator_pearson_r": 0.9999999999999447,
         "max_eta_dot_gnd_per_s": 1.503898900264148e-17,
-        "max_tau_rt_s": 4.705975131742889
+        "max_tau_rt_s": 4.705964792519808
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 7.738103491305992e-10,
         "max_abs_residual_ms": 0.2319825065917005,
-        "peak_eta_sc": 7.972050535074677e-10,
-        "peak_c_eta_ms": 0.2389960625210253
+        "peak_eta_sc": 7.972050535074673e-10,
+        "peak_c_eta_ms": 0.23899606252102515
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
-        "max_abs_residual_frac": 5.223199924717357e-19,
-        "max_abs_residual_ms": 1.5658759440564314e-10
+        "max_abs_residual_frac": 5.223198890741591e-19,
+        "max_abs_residual_ms": 1.565875634078295e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 2.458025039517084e-12,
-        "c_eta_sc_scale_ms": 0.2389960625210253
+        "eta_dot_sc_tau_light_scale": 2.458019652746871e-12,
+        "c_eta_sc_scale_ms": 0.23899606252102515
       }
     },
     "Juno": {
@@ -282,14 +282,14 @@
       ],
       "epoch_utc": "2013-10-08T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 3.602375805326669e-16,
-        "rms_residual_frac": 1.836981539646706e-16,
-        "max_abs_residual_mms": 0.00010799650973186116,
+        "max_abs_residual_frac": 3.6023528758798626e-16,
+        "rms_residual_frac": 1.8369804286755827e-16,
+        "max_abs_residual_mms": 0.00010799582232433929,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 1.0000000236223996,
-        "estimator_pearson_r": 0.9999999999999993,
+        "estimator_fit_slope": 1.0000000236850868,
+        "estimator_pearson_r": 0.9999999999999997,
         "max_eta_dot_gnd_per_s": 3.283716517196161e-17,
-        "max_tau_rt_s": 10.970422495011007
+        "max_tau_rt_s": 10.970352615142474
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 1.1937140165230176e-09,
@@ -299,11 +299,11 @@
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
-        "max_abs_residual_frac": 1.3389644953699457e-18,
-        "max_abs_residual_ms": 4.0141145724168565e-10
+        "max_abs_residual_frac": 1.3389645987675223e-18,
+        "max_abs_residual_ms": 4.014114882394993e-10
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 1.4689006270259226e-11,
+        "eta_dot_sc_tau_light_scale": 1.4688912464719427e-11,
         "c_eta_sc_scale_ms": 0.3645726086348204
       }
     },
@@ -315,14 +315,14 @@
       ],
       "epoch_utc": "2001-01-14T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 4.305699297489308e-17,
-        "rms_residual_frac": 2.1958223121502748e-17,
-        "max_abs_residual_mms": 1.2908161758031929e-05,
+        "max_abs_residual_frac": 4.3057029370840394e-17,
+        "rms_residual_frac": 2.195822272219969e-17,
+        "max_abs_residual_mms": 1.2908172669262436e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 0.999997777809578,
-        "estimator_pearson_r": 0.9999999999995655,
+        "estimator_fit_slope": 0.9999977759333317,
+        "estimator_pearson_r": 0.9999999999995637,
         "max_eta_dot_gnd_per_s": 7.251219213881758e-18,
-        "max_tau_rt_s": 5.937913048313931
+        "max_tau_rt_s": 5.937918163719587
       },
       "oneway_clock_carrying": {
         "max_abs_residual_frac": 3.1670044364773275e-10,
@@ -332,11 +332,11 @@
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
-        "max_abs_residual_frac": 2.1183286401446385e-19,
-        "max_abs_residual_ms": 6.350589498807587e-11
+        "max_abs_residual_frac": 2.11832889863858e-19,
+        "max_abs_residual_ms": 6.350590273752927e-11
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 1.2578452640509271e-12,
+        "eta_dot_sc_tau_light_scale": 1.2578463473727866e-12,
         "c_eta_sc_scale_ms": 0.09985221034938199
       }
     },
@@ -348,28 +348,28 @@
       ],
       "epoch_utc": "2017-09-21T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 1.9989041879542922e-16,
-        "rms_residual_frac": 1.0607598620729453e-16,
-        "max_abs_residual_mms": 5.9925639981331127e-05,
+        "max_abs_residual_frac": 1.99885146346153e-16,
+        "rms_residual_frac": 1.0607623652413436e-16,
+        "max_abs_residual_mms": 5.9924059340802926e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 0.9999998912629953,
-        "estimator_pearson_r": 0.9999999999999983,
+        "estimator_fit_slope": 0.9999998906950388,
+        "estimator_pearson_r": 0.9999999999999978,
         "max_eta_dot_gnd_per_s": 3.1949441970189617e-17,
-        "max_tau_rt_s": 6.341625447763363
+        "max_tau_rt_s": 6.3414582109835465
       },
       "oneway_clock_carrying": {
-        "max_abs_residual_frac": 2.2997825865900268e-11,
-        "max_abs_residual_ms": 0.00689457474499422,
+        "max_abs_residual_frac": 2.2998047910505193e-11,
+        "max_abs_residual_ms": 0.006894641312292116,
         "peak_eta_sc": 2.306999068786419e-11,
         "peak_c_eta_ms": 0.006916209214351916
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
-        "max_abs_residual_frac": 9.818313984751928e-21,
-        "max_abs_residual_ms": 2.943456482904555e-12
+        "max_abs_residual_frac": 9.818317215926196e-21,
+        "max_abs_residual_ms": 2.943457451586231e-12
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 6.226406154132836e-14,
+        "eta_dot_sc_tau_light_scale": 6.226241958804947e-14,
         "c_eta_sc_scale_ms": 0.006916209214351916
       }
     },
@@ -381,28 +381,28 @@
       ],
       "epoch_utc": "2020-04-09T00:00:00Z",
       "coherent_2way": {
-        "max_abs_residual_frac": 1.4916419754656663e-16,
-        "rms_residual_frac": 7.810318042135819e-17,
-        "max_abs_residual_mms": 4.471830142808278e-05,
+        "max_abs_residual_frac": 1.4916502141846485e-16,
+        "rms_residual_frac": 7.810293954528042e-17,
+        "max_abs_residual_mms": 4.471854841866423e-05,
         "estimator": "-eta_dot_gnd * tau_rt",
-        "estimator_fit_slope": 1.0000000560102509,
-        "estimator_pearson_r": 0.999999999999999,
+        "estimator_fit_slope": 1.0000000565867446,
+        "estimator_pearson_r": 0.9999999999999989,
         "max_eta_dot_gnd_per_s": 3.263657328992413e-17,
-        "max_tau_rt_s": 4.602751549362438
+        "max_tau_rt_s": 4.6027770127984695
       },
       "oneway_clock_carrying": {
-        "max_abs_residual_frac": 6.648326333902332e-11,
-        "max_abs_residual_ms": 0.01993118093226709,
+        "max_abs_residual_frac": 6.648348538362825e-11,
+        "max_abs_residual_ms": 0.019931247499564986,
         "peak_eta_sc": 6.784121996051579e-11,
         "peak_c_eta_ms": 0.02033828608568169
       },
       "transponder_delay": {
         "tau_tr_s": 1e-06,
-        "max_abs_residual_frac": 2.5481524951894762e-20,
-        "max_abs_residual_ms": 7.639168998916863e-12
+        "max_abs_residual_frac": 2.5481518489546227e-20,
+        "max_abs_residual_ms": 7.63916706155351e-12
       },
       "counterfactual_no_cancellation": {
-        "eta_dot_sc_tau_light_scale": 1.1728507307865122e-13,
+        "eta_dot_sc_tau_light_scale": 1.1728572253870334e-13,
         "c_eta_sc_scale_ms": 0.02033828608568169
       }
     }
@@ -410,15 +410,15 @@
   "verdict": {
     "manuscript_claim_residual": "~1e-18 fractional",
     "manuscript_claim_clock_carrying": "~0.4 m/s peak (c*eta once)",
-    "observed_max_coherent_residual_frac": 3.8579449705043047e-16,
-    "observed_max_coherent_residual_mms": 0.0001156582805536223,
+    "observed_max_coherent_residual_frac": 3.857945069765979e-16,
+    "observed_max_coherent_residual_mms": 0.00011565828352941244,
     "observed_max_oneway_sc_term_ms": 0.38718156551187244,
-    "log10_max_coherent_residual": -15.413643971398399,
+    "log10_max_coherent_residual": -15.413643960224368,
     "residual_vs_claim_note": "Measured coherent residual is O(1e-17-1e-16) fractional under the unscreened solar-drift envelope, within ~2 orders of the quoted 1e-18 scale and ~7 orders below the mm/s anomaly band; screening of the solar well would lower it further.  The load-bearing part of the claim -- exact endpoint cancellation at the transponder, residual invisible to the published catalogue -- is confirmed.",
     "cancellation_verified": true
   },
   "catalogue_link_classification": {
-    "audit": "Literature-based per-mission link-class ledger for the published flyby anomaly catalogue (Section 5.2, Table 11); encounter-specific tracking modes are not verified from raw telemetry for every row.",
+    "audit": "Literature-based per-mission link-class ledger for the published flyby anomaly catalogue (Section 5.2, Table 13); encounter-specific tracking modes are not verified from raw telemetry for every row.",
     "basis": "The listed source papers and standard coherent transponder tracking practice motivate the assigned classes. A coherent two-/three-way link carries no independent spacecraft oscillator; original encounter-specific tracking records remain to be checked.",
     "verification_status": "literature_classification_not_raw_link_audit",
     "per_flyby": {
@@ -474,7 +474,7 @@
         "measured_value_mm_s": 0.0,
         "link_class": "coherent two-way DSN Doppler (X/Ka band)",
         "carries_clock_term": false,
-        "source": "Aksenov & Tuchin (2020)"
+        "source": "Thompson et al. (2014)"
       },
       "Stardust": {
         "measured_value_mm_s": null,

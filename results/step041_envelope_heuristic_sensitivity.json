@@ -19,25 +19,25 @@
   "baseline": {
     "analyze_fit_quality_status": null,
     "n_fits": 6,
-    "beta_weighted": 0.004740427344114228,
+    "beta_weighted": 0.007800622187029295,
     "model_comparison": {
       "n_data_points": 6,
       "skip_empirical_comparison": false,
       "models": {
         "TEP": {
           "k_parameters": 1,
-          "chi2": 1178.3905540492276,
-          "BIC": 1165.854220804626,
-          "AIC": 1166.062461335398,
-          "akaike_weight": 1.9373800988652583e-254,
+          "chi2": 1378.2232889060404,
+          "BIC": 1365.6869556614388,
+          "AIC": 1365.8951961922107,
+          "akaike_weight": 7.835880573399037e-298,
           "comparison_basis": "observational_uncertainty_only"
         },
         "TEP_heuristic_pessimistic": {
           "k_parameters": 8,
-          "chi2": 1178.3905540492276,
-          "BIC": 1178.3965370892224,
-          "AIC": 1180.062461335398,
-          "akaike_weight_three_model": 1.7666619725794546e-257,
+          "chi2": 1378.2232889060404,
+          "BIC": 1378.2292719460352,
+          "AIC": 1379.8951961922107,
+          "akaike_weight_three_model": 7.145398179121563e-301,
           "comparison_basis": "observational_uncertainty_only_with_heuristic_envelope_count_penalty",
           "note": "Conservative upper bound: adds k_heuristic_envelope_coefficients to k as if each nominal envelope coefficient were an extra free parameter."
         },
@@ -58,9 +58,9 @@
         }
       },
       "tep_structured_uncertainty_sensitivity": {
-        "chi2": 42.05534301836137,
-        "BIC": 48.40703921609119,
-        "AIC": 48.61527974686314,
+        "chi2": 26.484435656991092,
+        "BIC": 34.1476448900852,
+        "AIC": 34.35588542085715,
         "comparison_basis": "observational_plus_structured_theoretical_uncertainty"
       },
       "model_comparison": {
@@ -68,59 +68,59 @@
         "best_model_aic": "Empirical",
         "tep_evidence_weight": 1.0,
         "tep_vs_null_bayes_factor_approx": 1.0142320547350045e+304,
-        "log_evidence_delta": 7785.095352116513,
+        "log_evidence_delta": 7685.1789846881065,
         "headline_basis": "TEP vs Null on shared observational uncertainties",
         "bic_bf_literal_posterior_valid": false,
         "tep_vs_null_bayes_factor_approx_note": "BIC-based BF ~ exp(0.5*(BIC_null-BIC_tep)) is a large-sample surrogate; with published formal sigma only, chi^2_null is enormous and log_evidence_delta reaches ~1e6 while the reported BF is capped at exp(700). Do not interpret as posterior odds. Prefer Step 026 headline likelihood with sigma_geom added in quadrature.",
         "best_model_bic_pessimistic_tep_vs_null": "TEP",
-        "log_evidence_delta_tep_pessimistic_vs_null": 7778.824193974215,
-        "tep_pessimistic_akaike_weight_three_model": 1.7666619725794546e-257
+        "log_evidence_delta_tep_pessimistic_vs_null": 7678.907826545808,
+        "tep_pessimistic_akaike_weight_three_model": 7.145398179121563e-301
       }
     }
   },
   "monte_carlo_summary": {
     "fraction_best_bic_tep": 0.0,
     "fraction_best_bic_tep_pessimistic_vs_null": 1.0,
-    "beta_weighted_std_monte_carlo": 0.0010023550626286363,
-    "beta_weighted_min": 0.0033658035037146877,
-    "beta_weighted_max": 0.00849625483599379
+    "beta_weighted_std_monte_carlo": 0.0025157321011512732,
+    "beta_weighted_min": 0.005088722452408658,
+    "beta_weighted_max": 0.01726815267492755
   },
   "one_at_a_time_leverage": {
     "per_key": {
       "inclination_scale": {
-        "beta_weighted_at_low": 0.004913741248021402,
-        "beta_weighted_at_high": 0.004578710501862405,
-        "beta_range": 0.0003350307461589975
+        "beta_weighted_at_low": 0.008043660928906059,
+        "beta_weighted_at_high": 0.007571295473350974,
+        "beta_range": 0.00047236545555508474
       },
       "j2_cos2_amp": {
-        "beta_weighted_at_low": 0.004739482468927005,
-        "beta_weighted_at_high": 0.004741372593065386,
-        "beta_range": 1.8901241383810496e-06
+        "beta_weighted_at_low": 0.007798923316327034,
+        "beta_weighted_at_high": 0.007802321790309489,
+        "beta_range": 3.39847398245479e-06
       },
       "j2_alt_decay_km": {
-        "beta_weighted_at_low": 0.00647465184041208,
-        "beta_weighted_at_high": 0.0040997363411200615,
-        "beta_range": 0.0023749154992920183
+        "beta_weighted_at_low": 0.013025560758426133,
+        "beta_weighted_at_high": 0.006088002024832667,
+        "beta_range": 0.006937558733593466
       },
       "plasma_density_scale_cm3": {
-        "beta_weighted_at_low": 0.0055314054874263194,
-        "beta_weighted_at_high": 0.00436630109249144,
-        "beta_range": 0.0011651043949348792
+        "beta_weighted_at_low": 0.00900943441619593,
+        "beta_weighted_at_high": 0.00722534431470383,
+        "beta_range": 0.0017840901014921006
       },
       "plasma_density_exponent": {
-        "beta_weighted_at_low": 0.0038276054738481235,
-        "beta_weighted_at_high": 0.0057629893305027055,
-        "beta_range": 0.001935383856654582
+        "beta_weighted_at_low": 0.005971816904275869,
+        "beta_weighted_at_high": 0.009390904589063704,
+        "beta_range": 0.0034190876847878353
       },
       "velocity_screening_exponent": {
-        "beta_weighted_at_low": 0.00474042743018275,
-        "beta_weighted_at_high": 0.0047404272769564085,
-        "beta_range": 1.5322634133729807e-10
+        "beta_weighted_at_low": 0.007800622434766335,
+        "beta_weighted_at_high": 0.00780062199370652,
+        "beta_range": 4.4105981540643047e-10
       },
       "asymmetry_coherence_threshold": {
-        "beta_weighted_at_low": 0.004740430667345144,
-        "beta_weighted_at_high": 0.004775329305944126,
-        "beta_range": 3.4898638598982075e-05
+        "beta_weighted_at_low": 0.00780063171194626,
+        "beta_weighted_at_high": 0.008269719116770689,
+        "beta_range": 0.0004690874048244283
       }
     },
     "leverage_rank_by_beta_range": [
@@ -147,7 +147,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003467938024056613
+      "beta_weighted": 0.005203658675563282
     },
     {
       "sample_index": 1,
@@ -162,7 +162,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005319936264848659
+      "beta_weighted": 0.009171829052633196
     },
     {
       "sample_index": 2,
@@ -177,7 +177,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005908978334991412
+      "beta_weighted": 0.011066479788122235
     },
     {
       "sample_index": 3,
@@ -192,7 +192,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004768916989420025
+      "beta_weighted": 0.0071202454829920655
     },
     {
       "sample_index": 4,
@@ -207,7 +207,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0036546234820087294
+      "beta_weighted": 0.005356951533367163
     },
     {
       "sample_index": 5,
@@ -222,7 +222,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007904779407807271
+      "beta_weighted": 0.016159956916765035
     },
     {
       "sample_index": 6,
@@ -237,7 +237,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038017763032555225
+      "beta_weighted": 0.005832669042690593
     },
     {
       "sample_index": 7,
@@ -252,7 +252,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005016237511324489
+      "beta_weighted": 0.00833031859948897
     },
     {
       "sample_index": 8,
@@ -267,7 +267,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0051766347264633845
+      "beta_weighted": 0.008799841607517815
     },
     {
       "sample_index": 9,
@@ -282,7 +282,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005219261182036256
+      "beta_weighted": 0.00809797905595091
     },
     {
       "sample_index": 10,
@@ -297,7 +297,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00427922616932562
+      "beta_weighted": 0.006394333311465801
     },
     {
       "sample_index": 11,
@@ -312,7 +312,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004543435036863629
+      "beta_weighted": 0.007390163602731655
     },
     {
       "sample_index": 12,
@@ -327,7 +327,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0045309500220041075
+      "beta_weighted": 0.007444226670769929
     },
     {
       "sample_index": 13,
@@ -342,7 +342,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007468614067452309
+      "beta_weighted": 0.016064598756471732
     },
     {
       "sample_index": 14,
@@ -357,7 +357,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0047384005738366625
+      "beta_weighted": 0.007038437427021565
     },
     {
       "sample_index": 15,
@@ -372,7 +372,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007040376436567389
+      "beta_weighted": 0.014914453594525992
     },
     {
       "sample_index": 16,
@@ -387,7 +387,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006253918105580688
+      "beta_weighted": 0.011850733702071198
     },
     {
       "sample_index": 17,
@@ -402,7 +402,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0043237825358534605
+      "beta_weighted": 0.0067434111840729925
     },
     {
       "sample_index": 18,
@@ -417,7 +417,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005448908730930538
+      "beta_weighted": 0.008461956269123957
     },
     {
       "sample_index": 19,
@@ -432,7 +432,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004357068322225639
+      "beta_weighted": 0.006749716711892366
     },
     {
       "sample_index": 20,
@@ -447,7 +447,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0034377383282534475
+      "beta_weighted": 0.00512703225291361
     },
     {
       "sample_index": 21,
@@ -462,7 +462,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004161352875433892
+      "beta_weighted": 0.006628543539769163
     },
     {
       "sample_index": 22,
@@ -477,7 +477,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004832743831579183
+      "beta_weighted": 0.007749963557392523
     },
     {
       "sample_index": 23,
@@ -492,7 +492,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006543634387531266
+      "beta_weighted": 0.012705346854228635
     },
     {
       "sample_index": 24,
@@ -507,7 +507,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004525141489691547
+      "beta_weighted": 0.006638214850112799
     },
     {
       "sample_index": 25,
@@ -522,7 +522,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006462746399151262
+      "beta_weighted": 0.013001259258730477
     },
     {
       "sample_index": 26,
@@ -537,7 +537,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004079559757013762
+      "beta_weighted": 0.006430923666561664
     },
     {
       "sample_index": 27,
@@ -552,7 +552,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006680256489051578
+      "beta_weighted": 0.011845895639097305
     },
     {
       "sample_index": 28,
@@ -567,7 +567,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005304324379313631
+      "beta_weighted": 0.009254267722497106
     },
     {
       "sample_index": 29,
@@ -582,7 +582,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004103096931449179
+      "beta_weighted": 0.006412310733402759
     },
     {
       "sample_index": 30,
@@ -597,7 +597,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004826509454334456
+      "beta_weighted": 0.008356849687632064
     },
     {
       "sample_index": 31,
@@ -612,7 +612,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0042044276403023365
+      "beta_weighted": 0.006950434993997371
     },
     {
       "sample_index": 32,
@@ -627,7 +627,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006205673039562964
+      "beta_weighted": 0.009836597515479635
     },
     {
       "sample_index": 33,
@@ -642,7 +642,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004584773386732496
+      "beta_weighted": 0.00698928103219398
     },
     {
       "sample_index": 34,
@@ -657,7 +657,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006192985866677021
+      "beta_weighted": 0.011170854126662478
     },
     {
       "sample_index": 35,
@@ -672,7 +672,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004460909309404111
+      "beta_weighted": 0.0068115701661818715
     },
     {
       "sample_index": 36,
@@ -687,7 +687,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004720650397384396
+      "beta_weighted": 0.007383857349791463
     },
     {
       "sample_index": 37,
@@ -702,7 +702,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00647811857310373
+      "beta_weighted": 0.011123366508982746
     },
     {
       "sample_index": 38,
@@ -717,7 +717,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004193222571185663
+      "beta_weighted": 0.0065824884546571575
     },
     {
       "sample_index": 39,
@@ -732,7 +732,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006732997053650445
+      "beta_weighted": 0.013350736418517868
     },
     {
       "sample_index": 40,
@@ -747,7 +747,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005514481703859997
+      "beta_weighted": 0.01036190173173073
     },
     {
       "sample_index": 41,
@@ -762,7 +762,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004777688075997167
+      "beta_weighted": 0.00797828941035241
     },
     {
       "sample_index": 42,
@@ -777,7 +777,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004037154182861333
+      "beta_weighted": 0.006466210703634406
     },
     {
       "sample_index": 43,
@@ -792,7 +792,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003608090698332409
+      "beta_weighted": 0.005356516369824145
     },
     {
       "sample_index": 44,
@@ -807,7 +807,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004351304087493016
+      "beta_weighted": 0.007370153765653445
     },
     {
       "sample_index": 45,
@@ -822,7 +822,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005444639593720564
+      "beta_weighted": 0.009589012488603514
     },
     {
       "sample_index": 46,
@@ -837,7 +837,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004574055131079102
+      "beta_weighted": 0.006911545072070082
     },
     {
       "sample_index": 47,
@@ -852,7 +852,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007771331506960581
+      "beta_weighted": 0.014884440834339584
     },
     {
       "sample_index": 48,
@@ -867,7 +867,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004343431595661541
+      "beta_weighted": 0.006969020864501528
     },
     {
       "sample_index": 49,
@@ -882,7 +882,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0042146755272672925
+      "beta_weighted": 0.006652660637059515
     },
     {
       "sample_index": 50,
@@ -897,7 +897,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00613081763272708
+      "beta_weighted": 0.011252604179715003
     },
     {
       "sample_index": 51,
@@ -912,7 +912,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005431740588124189
+      "beta_weighted": 0.007779924551068844
     },
     {
       "sample_index": 52,
@@ -927,7 +927,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004933600952287574
+      "beta_weighted": 0.008796051500514114
     },
     {
       "sample_index": 53,
@@ -942,7 +942,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004093484424178593
+      "beta_weighted": 0.006304187881181432
     },
     {
       "sample_index": 54,
@@ -957,7 +957,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038553212737502812
+      "beta_weighted": 0.006023316356315417
     },
     {
       "sample_index": 55,
@@ -972,7 +972,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0054611034122703205
+      "beta_weighted": 0.009352818860345441
     },
     {
       "sample_index": 56,
@@ -987,7 +987,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0075845270241110116
+      "beta_weighted": 0.01653740849667242
     },
     {
       "sample_index": 57,
@@ -1002,7 +1002,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004141463675968115
+      "beta_weighted": 0.006523844156277215
     },
     {
       "sample_index": 58,
@@ -1017,7 +1017,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004003793967293123
+      "beta_weighted": 0.00612156261526336
     },
     {
       "sample_index": 59,
@@ -1032,7 +1032,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003530856394076075
+      "beta_weighted": 0.005323127302758696
     },
     {
       "sample_index": 60,
@@ -1047,7 +1047,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006922117189018398
+      "beta_weighted": 0.01213323334845136
     },
     {
       "sample_index": 61,
@@ -1062,7 +1062,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005792863259308848
+      "beta_weighted": 0.009000109738100278
     },
     {
       "sample_index": 62,
@@ -1077,7 +1077,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0039175958169260705
+      "beta_weighted": 0.0060791819034175095
     },
     {
       "sample_index": 63,
@@ -1092,7 +1092,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006938183922463513
+      "beta_weighted": 0.012052959904716932
     },
     {
       "sample_index": 64,
@@ -1107,7 +1107,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004131228024518264
+      "beta_weighted": 0.006794362710776746
     },
     {
       "sample_index": 65,
@@ -1122,7 +1122,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00397932559985124
+      "beta_weighted": 0.005899082428929203
     },
     {
       "sample_index": 66,
@@ -1137,7 +1137,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005457231625132657
+      "beta_weighted": 0.008856466332541061
     },
     {
       "sample_index": 67,
@@ -1152,7 +1152,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038451314210108806
+      "beta_weighted": 0.005741584126197577
     },
     {
       "sample_index": 68,
@@ -1167,7 +1167,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005845422907112107
+      "beta_weighted": 0.011274793277980578
     },
     {
       "sample_index": 69,
@@ -1182,7 +1182,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038202042253097047
+      "beta_weighted": 0.005916412365778084
     },
     {
       "sample_index": 70,
@@ -1197,7 +1197,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005107234962571311
+      "beta_weighted": 0.009370061184583849
     },
     {
       "sample_index": 71,
@@ -1212,7 +1212,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005843396353080104
+      "beta_weighted": 0.011336038665380695
     },
     {
       "sample_index": 72,
@@ -1227,7 +1227,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004334338536395995
+      "beta_weighted": 0.006622868116417753
     },
     {
       "sample_index": 73,
@@ -1242,7 +1242,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005367378260935853
+      "beta_weighted": 0.008099759852513735
     },
     {
       "sample_index": 74,
@@ -1257,7 +1257,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004980226531773954
+      "beta_weighted": 0.007741554345561142
     },
     {
       "sample_index": 75,
@@ -1272,7 +1272,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004385657833541512
+      "beta_weighted": 0.006961900371948542
     },
     {
       "sample_index": 76,
@@ -1287,7 +1287,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00348831877177328
+      "beta_weighted": 0.005180438886513584
     },
     {
       "sample_index": 77,
@@ -1302,7 +1302,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005084085913879844
+      "beta_weighted": 0.009101681770841667
     },
     {
       "sample_index": 78,
@@ -1317,7 +1317,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007343854214005718
+      "beta_weighted": 0.01554188576950609
     },
     {
       "sample_index": 79,
@@ -1332,7 +1332,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004151772683228182
+      "beta_weighted": 0.006785740989657828
     },
     {
       "sample_index": 80,
@@ -1347,7 +1347,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005678678403840508
+      "beta_weighted": 0.009896380402430568
     },
     {
       "sample_index": 81,
@@ -1362,7 +1362,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005399310335285343
+      "beta_weighted": 0.009811408211442873
     },
     {
       "sample_index": 82,
@@ -1377,7 +1377,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0049932206363106175
+      "beta_weighted": 0.007474306613208129
     },
     {
       "sample_index": 83,
@@ -1392,7 +1392,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0047743516958579525
+      "beta_weighted": 0.007961774299419267
     },
     {
       "sample_index": 84,
@@ -1407,7 +1407,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004505285030286106
+      "beta_weighted": 0.007118009846416508
     },
     {
       "sample_index": 85,
@@ -1422,7 +1422,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004603813963413413
+      "beta_weighted": 0.007847976962186993
     },
     {
       "sample_index": 86,
@@ -1437,7 +1437,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0036567338825208504
+      "beta_weighted": 0.005543752755606585
     },
     {
       "sample_index": 87,
@@ -1452,7 +1452,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005572701202242431
+      "beta_weighted": 0.009875981243159429
     },
     {
       "sample_index": 88,
@@ -1467,7 +1467,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0057527481061456125
+      "beta_weighted": 0.011204919479733587
     },
     {
       "sample_index": 89,
@@ -1482,7 +1482,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005034948117730725
+      "beta_weighted": 0.008144109445499448
     },
     {
       "sample_index": 90,
@@ -1497,7 +1497,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005728177217848261
+      "beta_weighted": 0.011211583897459864
     },
     {
       "sample_index": 91,
@@ -1512,7 +1512,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005141020423451917
+      "beta_weighted": 0.009131450443317797
     },
     {
       "sample_index": 92,
@@ -1527,7 +1527,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005401821488260289
+      "beta_weighted": 0.01009022521506103
     },
     {
       "sample_index": 93,
@@ -1542,7 +1542,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003816620721652005
+      "beta_weighted": 0.005941754608374122
     },
     {
       "sample_index": 94,
@@ -1557,7 +1557,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006245833263350344
+      "beta_weighted": 0.011115014939412965
     },
     {
       "sample_index": 95,
@@ -1572,7 +1572,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005120964962662185
+      "beta_weighted": 0.007595230940042371
     },
     {
       "sample_index": 96,
@@ -1587,7 +1587,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006009851166324388
+      "beta_weighted": 0.011253046361190639
     },
     {
       "sample_index": 97,
@@ -1602,7 +1602,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003759241157971973
+      "beta_weighted": 0.005885990294976531
     },
     {
       "sample_index": 98,
@@ -1617,7 +1617,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003903583921398107
+      "beta_weighted": 0.006129290401627546
     },
     {
       "sample_index": 99,
@@ -1632,7 +1632,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004530478895734999
+      "beta_weighted": 0.007814685566830891
     },
     {
       "sample_index": 100,
@@ -1647,7 +1647,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006455721332049017
+      "beta_weighted": 0.013022774555216261
     },
     {
       "sample_index": 101,
@@ -1662,7 +1662,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004101480707121575
+      "beta_weighted": 0.006809225441000847
     },
     {
       "sample_index": 102,
@@ -1677,7 +1677,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006251289309059355
+      "beta_weighted": 0.012630525928443782
     },
     {
       "sample_index": 103,
@@ -1692,7 +1692,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005058298077576645
+      "beta_weighted": 0.00800322400496419
     },
     {
       "sample_index": 104,
@@ -1707,7 +1707,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0056927999068298405
+      "beta_weighted": 0.010425538918655448
     },
     {
       "sample_index": 105,
@@ -1722,7 +1722,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003492080963129787
+      "beta_weighted": 0.005160426594330136
     },
     {
       "sample_index": 106,
@@ -1737,7 +1737,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006145790693036995
+      "beta_weighted": 0.012586380706389884
     },
     {
       "sample_index": 107,
@@ -1752,7 +1752,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004292849037178353
+      "beta_weighted": 0.006662860360432477
     },
     {
       "sample_index": 108,
@@ -1767,7 +1767,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005258399052273609
+      "beta_weighted": 0.009205880841015836
     },
     {
       "sample_index": 109,
@@ -1782,7 +1782,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00528778255677357
+      "beta_weighted": 0.00854355017276045
     },
     {
       "sample_index": 110,
@@ -1797,7 +1797,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004783873402668754
+      "beta_weighted": 0.008239894448370175
     },
     {
       "sample_index": 111,
@@ -1812,7 +1812,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005171642927968073
+      "beta_weighted": 0.00853558381508303
     },
     {
       "sample_index": 112,
@@ -1827,7 +1827,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004275523906557562
+      "beta_weighted": 0.00688707985540544
     },
     {
       "sample_index": 113,
@@ -1842,7 +1842,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0053524188619561595
+      "beta_weighted": 0.009784605067444602
     },
     {
       "sample_index": 114,
@@ -1857,7 +1857,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0041914389452077485
+      "beta_weighted": 0.006690559730690288
     },
     {
       "sample_index": 115,
@@ -1872,7 +1872,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0036225292282310944
+      "beta_weighted": 0.005493396153378561
     },
     {
       "sample_index": 116,
@@ -1887,7 +1887,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004532663014164647
+      "beta_weighted": 0.0072080643293787805
     },
     {
       "sample_index": 117,
@@ -1902,7 +1902,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004574980258117794
+      "beta_weighted": 0.007761635725986394
     },
     {
       "sample_index": 118,
@@ -1917,7 +1917,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005496585255229148
+      "beta_weighted": 0.007924574585660031
     },
     {
       "sample_index": 119,
@@ -1932,7 +1932,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003722265484327361
+      "beta_weighted": 0.005697917468310994
     },
     {
       "sample_index": 120,
@@ -1947,7 +1947,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005035406845957196
+      "beta_weighted": 0.008825575684767138
     },
     {
       "sample_index": 121,
@@ -1962,7 +1962,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0050268210358999765
+      "beta_weighted": 0.009269057993364605
     },
     {
       "sample_index": 122,
@@ -1977,7 +1977,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004626807493508502
+      "beta_weighted": 0.007075475929170129
     },
     {
       "sample_index": 123,
@@ -1992,7 +1992,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004275178414607223
+      "beta_weighted": 0.007091817972753606
     },
     {
       "sample_index": 124,
@@ -2007,7 +2007,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00699322047660499
+      "beta_weighted": 0.014057115559491204
     },
     {
       "sample_index": 125,
@@ -2022,7 +2022,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004261835147571793
+      "beta_weighted": 0.006463879565957772
     },
     {
       "sample_index": 126,
@@ -2037,7 +2037,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00513602646920656
+      "beta_weighted": 0.00896540155457227
     },
     {
       "sample_index": 127,
@@ -2052,7 +2052,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005018811450608539
+      "beta_weighted": 0.007582181054426271
     },
     {
       "sample_index": 128,
@@ -2067,7 +2067,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004360921678512066
+      "beta_weighted": 0.0070874296646626376
     },
     {
       "sample_index": 129,
@@ -2082,7 +2082,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004268961933485666
+      "beta_weighted": 0.006560048085603559
     },
     {
       "sample_index": 130,
@@ -2097,7 +2097,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005200332324388937
+      "beta_weighted": 0.007928960487398051
     },
     {
       "sample_index": 131,
@@ -2112,7 +2112,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004573867018516048
+      "beta_weighted": 0.00734859667698644
     },
     {
       "sample_index": 132,
@@ -2127,7 +2127,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004183821291961802
+      "beta_weighted": 0.00652635267730156
     },
     {
       "sample_index": 133,
@@ -2142,7 +2142,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005141686910791402
+      "beta_weighted": 0.007683956944924282
     },
     {
       "sample_index": 134,
@@ -2157,7 +2157,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004838206111063451
+      "beta_weighted": 0.0077852436292995845
     },
     {
       "sample_index": 135,
@@ -2172,7 +2172,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006355248504506258
+      "beta_weighted": 0.010719469838817108
     },
     {
       "sample_index": 136,
@@ -2187,7 +2187,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006066282206197583
+      "beta_weighted": 0.010112691166816058
     },
     {
       "sample_index": 137,
@@ -2202,7 +2202,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00387749183624789
+      "beta_weighted": 0.0060630773157116895
     },
     {
       "sample_index": 138,
@@ -2217,7 +2217,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005165893727809341
+      "beta_weighted": 0.007996470389644636
     },
     {
       "sample_index": 139,
@@ -2232,7 +2232,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004662843530271833
+      "beta_weighted": 0.007654437155641966
     },
     {
       "sample_index": 140,
@@ -2247,7 +2247,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005136864983421531
+      "beta_weighted": 0.008917955180911489
     },
     {
       "sample_index": 141,
@@ -2262,7 +2262,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004882822330186246
+      "beta_weighted": 0.008190670206517979
     },
     {
       "sample_index": 142,
@@ -2277,7 +2277,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004731259035197824
+      "beta_weighted": 0.007884778938576016
     },
     {
       "sample_index": 143,
@@ -2292,7 +2292,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005113232663693936
+      "beta_weighted": 0.009495944746924587
     },
     {
       "sample_index": 144,
@@ -2307,7 +2307,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006398677271736746
+      "beta_weighted": 0.010809949638833572
     },
     {
       "sample_index": 145,
@@ -2322,7 +2322,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0047701557429351065
+      "beta_weighted": 0.007701931158240208
     },
     {
       "sample_index": 146,
@@ -2337,7 +2337,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004696861355649077
+      "beta_weighted": 0.007800582126205256
     },
     {
       "sample_index": 147,
@@ -2352,7 +2352,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005228667848441324
+      "beta_weighted": 0.009521298125166102
     },
     {
       "sample_index": 148,
@@ -2367,7 +2367,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0044867214609541324
+      "beta_weighted": 0.006677246439687386
     },
     {
       "sample_index": 149,
@@ -2382,7 +2382,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003748380668956941
+      "beta_weighted": 0.005675866830560588
     },
     {
       "sample_index": 150,
@@ -2397,7 +2397,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007277851459195784
+      "beta_weighted": 0.014435883394265502
     },
     {
       "sample_index": 151,
@@ -2412,7 +2412,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00566659899609383
+      "beta_weighted": 0.010055912503919573
     },
     {
       "sample_index": 152,
@@ -2427,7 +2427,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006794134609078099
+      "beta_weighted": 0.013301738717122076
     },
     {
       "sample_index": 153,
@@ -2442,7 +2442,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007733549120935962
+      "beta_weighted": 0.01671238610149259
     },
     {
       "sample_index": 154,
@@ -2457,7 +2457,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005666322263898557
+      "beta_weighted": 0.01069876733873917
     },
     {
       "sample_index": 155,
@@ -2472,7 +2472,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004135714950182787
+      "beta_weighted": 0.006836262214824351
     },
     {
       "sample_index": 156,
@@ -2487,7 +2487,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005334527926134159
+      "beta_weighted": 0.009251289114008264
     },
     {
       "sample_index": 157,
@@ -2502,7 +2502,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0034766412174442526
+      "beta_weighted": 0.005202908424326434
     },
     {
       "sample_index": 158,
@@ -2517,7 +2517,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007071975418129084
+      "beta_weighted": 0.013754701682742416
     },
     {
       "sample_index": 159,
@@ -2532,7 +2532,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038588146665727604
+      "beta_weighted": 0.005776235043138433
     },
     {
       "sample_index": 160,
@@ -2547,7 +2547,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007499693398563964
+      "beta_weighted": 0.013397811301331618
     },
     {
       "sample_index": 161,
@@ -2562,7 +2562,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0044098243517729846
+      "beta_weighted": 0.006860076592327159
     },
     {
       "sample_index": 162,
@@ -2577,7 +2577,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0036513482481490777
+      "beta_weighted": 0.00563840885726738
     },
     {
       "sample_index": 163,
@@ -2592,7 +2592,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004830115966404716
+      "beta_weighted": 0.008358556979621401
     },
     {
       "sample_index": 164,
@@ -2607,7 +2607,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0039891056663054775
+      "beta_weighted": 0.0061362394922192115
     },
     {
       "sample_index": 165,
@@ -2622,7 +2622,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006487263182400204
+      "beta_weighted": 0.011388295155592545
     },
     {
       "sample_index": 166,
@@ -2637,7 +2637,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004286820095959631
+      "beta_weighted": 0.0069114178733227305
     },
     {
       "sample_index": 167,
@@ -2652,7 +2652,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006319123557058844
+      "beta_weighted": 0.012013169786766658
     },
     {
       "sample_index": 168,
@@ -2667,7 +2667,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004444810211489745
+      "beta_weighted": 0.007633390474852699
     },
     {
       "sample_index": 169,
@@ -2682,7 +2682,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004585103785160193
+      "beta_weighted": 0.00697255946884513
     },
     {
       "sample_index": 170,
@@ -2697,7 +2697,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004951176568808623
+      "beta_weighted": 0.008089045980875634
     },
     {
       "sample_index": 171,
@@ -2712,7 +2712,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005156350102580255
+      "beta_weighted": 0.008460177600072538
     },
     {
       "sample_index": 172,
@@ -2727,7 +2727,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004409504193677868
+      "beta_weighted": 0.007368789003089708
     },
     {
       "sample_index": 173,
@@ -2742,7 +2742,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004217435371197738
+      "beta_weighted": 0.006967438234726335
     },
     {
       "sample_index": 174,
@@ -2757,7 +2757,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038328109160355004
+      "beta_weighted": 0.0059279793948638325
     },
     {
       "sample_index": 175,
@@ -2772,7 +2772,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004647300253794704
+      "beta_weighted": 0.0083830532395349
     },
     {
       "sample_index": 176,
@@ -2787,7 +2787,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00439050732952613
+      "beta_weighted": 0.006589433206639622
     },
     {
       "sample_index": 177,
@@ -2802,7 +2802,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0065047858809406485
+      "beta_weighted": 0.012066475201803928
     },
     {
       "sample_index": 178,
@@ -2817,7 +2817,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004413460416128927
+      "beta_weighted": 0.006559759121745771
     },
     {
       "sample_index": 179,
@@ -2832,7 +2832,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003886443553
+      "beta_weighted": 0.006155985520229944
     },
     {
       "sample_index": 180,
@@ -2847,7 +2847,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006446837570207195
+      "beta_weighted": 0.013542675025153805
     },
     {
       "sample_index": 181,
@@ -2862,7 +2862,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00477178039712888
+      "beta_weighted": 0.008018460767744998
     },
     {
       "sample_index": 182,
@@ -2877,7 +2877,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00455822190007084
+      "beta_weighted": 0.007672646132212758
     },
     {
       "sample_index": 183,
@@ -2892,7 +2892,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003970800040499794
+      "beta_weighted": 0.005935777344774856
     },
     {
       "sample_index": 184,
@@ -2907,7 +2907,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005278639679113929
+      "beta_weighted": 0.008235450776037573
     },
     {
       "sample_index": 185,
@@ -2922,7 +2922,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004888736398038936
+      "beta_weighted": 0.007780399894222169
     },
     {
       "sample_index": 186,
@@ -2937,7 +2937,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005298837750958437
+      "beta_weighted": 0.008271838614331969
     },
     {
       "sample_index": 187,
@@ -2952,7 +2952,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004472635807393936
+      "beta_weighted": 0.0076931450993091375
     },
     {
       "sample_index": 188,
@@ -2967,7 +2967,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005738368906901678
+      "beta_weighted": 0.010414124299867284
     },
     {
       "sample_index": 189,
@@ -2982,7 +2982,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0039332291685535955
+      "beta_weighted": 0.006226553199584707
     },
     {
       "sample_index": 190,
@@ -2997,7 +2997,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004906311867483746
+      "beta_weighted": 0.008563023338760987
     },
     {
       "sample_index": 191,
@@ -3012,7 +3012,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005476224641956762
+      "beta_weighted": 0.009997146289604825
     },
     {
       "sample_index": 192,
@@ -3027,7 +3027,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003622232949204774
+      "beta_weighted": 0.005527357270537426
     },
     {
       "sample_index": 193,
@@ -3042,7 +3042,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004395933853563713
+      "beta_weighted": 0.006567933323040085
     },
     {
       "sample_index": 194,
@@ -3057,7 +3057,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00459463287998225
+      "beta_weighted": 0.007537123472987792
     },
     {
       "sample_index": 195,
@@ -3072,7 +3072,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004666049927021246
+      "beta_weighted": 0.008054363773292893
     },
     {
       "sample_index": 196,
@@ -3087,7 +3087,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004897927968218781
+      "beta_weighted": 0.007772538340399713
     },
     {
       "sample_index": 197,
@@ -3102,7 +3102,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0057598517420579904
+      "beta_weighted": 0.010272731777080372
     },
     {
       "sample_index": 198,
@@ -3117,7 +3117,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003984671215654217
+      "beta_weighted": 0.006303540538314034
     },
     {
       "sample_index": 199,
@@ -3132,7 +3132,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003940106567797266
+      "beta_weighted": 0.006009223627093429
     },
     {
       "sample_index": 200,
@@ -3147,7 +3147,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00453988668854529
+      "beta_weighted": 0.007075969368052889
     },
     {
       "sample_index": 201,
@@ -3162,7 +3162,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005319794772216271
+      "beta_weighted": 0.00955713038996285
     },
     {
       "sample_index": 202,
@@ -3177,7 +3177,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0049311257780320986
+      "beta_weighted": 0.008109729072847958
     },
     {
       "sample_index": 203,
@@ -3192,7 +3192,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004384203659573692
+      "beta_weighted": 0.006522629134645146
     },
     {
       "sample_index": 204,
@@ -3207,7 +3207,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005077497785833765
+      "beta_weighted": 0.008225715057612068
     },
     {
       "sample_index": 205,
@@ -3222,7 +3222,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0053683401569777365
+      "beta_weighted": 0.00899897280759118
     },
     {
       "sample_index": 206,
@@ -3237,7 +3237,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004038527253152281
+      "beta_weighted": 0.006229687410835001
     },
     {
       "sample_index": 207,
@@ -3252,7 +3252,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0056853897376832625
+      "beta_weighted": 0.010288001111562242
     },
     {
       "sample_index": 208,
@@ -3267,7 +3267,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004225523294407414
+      "beta_weighted": 0.006460413771102161
     },
     {
       "sample_index": 209,
@@ -3282,7 +3282,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004038469379313374
+      "beta_weighted": 0.006623771149000179
     },
     {
       "sample_index": 210,
@@ -3297,7 +3297,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0045917567609215955
+      "beta_weighted": 0.007428493659199956
     },
     {
       "sample_index": 211,
@@ -3312,7 +3312,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003877808190027267
+      "beta_weighted": 0.005974469000098919
     },
     {
       "sample_index": 212,
@@ -3327,7 +3327,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00457875663649544
+      "beta_weighted": 0.006860037826810979
     },
     {
       "sample_index": 213,
@@ -3342,7 +3342,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0036780065199224503
+      "beta_weighted": 0.00574074557975489
     },
     {
       "sample_index": 214,
@@ -3357,7 +3357,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006839487999859184
+      "beta_weighted": 0.01313674905411799
     },
     {
       "sample_index": 215,
@@ -3372,7 +3372,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00443617712379612
+      "beta_weighted": 0.0071289589571407195
     },
     {
       "sample_index": 216,
@@ -3387,7 +3387,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004667811249597942
+      "beta_weighted": 0.007327918719543477
     },
     {
       "sample_index": 217,
@@ -3402,7 +3402,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006623160080152749
+      "beta_weighted": 0.010330547093623195
     },
     {
       "sample_index": 218,
@@ -3417,7 +3417,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004175628317193192
+      "beta_weighted": 0.006287501649373183
     },
     {
       "sample_index": 219,
@@ -3432,7 +3432,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004514158910242806
+      "beta_weighted": 0.007134955576764353
     },
     {
       "sample_index": 220,
@@ -3447,7 +3447,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0039294224876374175
+      "beta_weighted": 0.006073116116225571
     },
     {
       "sample_index": 221,
@@ -3462,7 +3462,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005178718542526526
+      "beta_weighted": 0.008097900732672114
     },
     {
       "sample_index": 222,
@@ -3477,7 +3477,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0063200773582190355
+      "beta_weighted": 0.010883433682895073
     },
     {
       "sample_index": 223,
@@ -3492,7 +3492,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0043467241978285415
+      "beta_weighted": 0.006948082096257677
     },
     {
       "sample_index": 224,
@@ -3507,7 +3507,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0051803101994818395
+      "beta_weighted": 0.008622685297125642
     },
     {
       "sample_index": 225,
@@ -3522,7 +3522,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004469369053427867
+      "beta_weighted": 0.007517967085954764
     },
     {
       "sample_index": 226,
@@ -3537,7 +3537,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005494125104617243
+      "beta_weighted": 0.010125792024530353
     },
     {
       "sample_index": 227,
@@ -3552,7 +3552,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005563095298078091
+      "beta_weighted": 0.01007167436822816
     },
     {
       "sample_index": 228,
@@ -3567,7 +3567,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003447081351119073
+      "beta_weighted": 0.005136539265085144
     },
     {
       "sample_index": 229,
@@ -3582,7 +3582,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0048905456768913
+      "beta_weighted": 0.008040349041358717
     },
     {
       "sample_index": 230,
@@ -3597,7 +3597,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0045340662155372545
+      "beta_weighted": 0.00686661405650821
     },
     {
       "sample_index": 231,
@@ -3612,7 +3612,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004412385018277688
+      "beta_weighted": 0.007129164756558288
     },
     {
       "sample_index": 232,
@@ -3627,7 +3627,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004886982558366958
+      "beta_weighted": 0.00857710939600693
     },
     {
       "sample_index": 233,
@@ -3642,7 +3642,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00459336220670472
+      "beta_weighted": 0.007561907301037207
     },
     {
       "sample_index": 234,
@@ -3657,7 +3657,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00464413175480521
+      "beta_weighted": 0.0068918226500966325
     },
     {
       "sample_index": 235,
@@ -3672,7 +3672,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004044751962542619
+      "beta_weighted": 0.006639917834226452
     },
     {
       "sample_index": 236,
@@ -3687,7 +3687,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004885756188573071
+      "beta_weighted": 0.00809112386427067
     },
     {
       "sample_index": 237,
@@ -3702,7 +3702,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006403863175370267
+      "beta_weighted": 0.011922296479865672
     },
     {
       "sample_index": 238,
@@ -3717,7 +3717,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005090342928704251
+      "beta_weighted": 0.008252300850757299
     },
     {
       "sample_index": 239,
@@ -3732,7 +3732,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004655009008448309
+      "beta_weighted": 0.007339570354515288
     },
     {
       "sample_index": 240,
@@ -3747,7 +3747,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006412858710249398
+      "beta_weighted": 0.012983199681036627
     },
     {
       "sample_index": 241,
@@ -3762,7 +3762,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0049326582468806075
+      "beta_weighted": 0.007475988543840336
     },
     {
       "sample_index": 242,
@@ -3777,7 +3777,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005139775914076759
+      "beta_weighted": 0.00929212677687463
     },
     {
       "sample_index": 243,
@@ -3792,7 +3792,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0059829689202504826
+      "beta_weighted": 0.011645068377890602
     },
     {
       "sample_index": 244,
@@ -3807,7 +3807,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005132595663693619
+      "beta_weighted": 0.0075008070852261
     },
     {
       "sample_index": 245,
@@ -3822,7 +3822,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005443885735258729
+      "beta_weighted": 0.008609617613240418
     },
     {
       "sample_index": 246,
@@ -3837,7 +3837,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007276595557070459
+      "beta_weighted": 0.015270366131843379
     },
     {
       "sample_index": 247,
@@ -3852,7 +3852,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004629032838177188
+      "beta_weighted": 0.007059427470444139
     },
     {
       "sample_index": 248,
@@ -3867,7 +3867,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0037702103313106573
+      "beta_weighted": 0.005756499849165995
     },
     {
       "sample_index": 249,
@@ -3882,7 +3882,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0054452071535861886
+      "beta_weighted": 0.009557195379608988
     },
     {
       "sample_index": 250,
@@ -3897,7 +3897,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004671693966151051
+      "beta_weighted": 0.008310905085571746
     },
     {
       "sample_index": 251,
@@ -3912,7 +3912,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005027977556607731
+      "beta_weighted": 0.008822280870595826
     },
     {
       "sample_index": 252,
@@ -3927,7 +3927,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006457936790814262
+      "beta_weighted": 0.013038445581420331
     },
     {
       "sample_index": 253,
@@ -3942,7 +3942,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004293363029264592
+      "beta_weighted": 0.006446772440040972
     },
     {
       "sample_index": 254,
@@ -3957,7 +3957,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006951608112832722
+      "beta_weighted": 0.013892031338453277
     },
     {
       "sample_index": 255,
@@ -3972,7 +3972,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007011733687901265
+      "beta_weighted": 0.014107583340357475
     },
     {
       "sample_index": 256,
@@ -3987,7 +3987,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006565103489395493
+      "beta_weighted": 0.013283150181115776
     },
     {
       "sample_index": 257,
@@ -4002,7 +4002,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003704055634162463
+      "beta_weighted": 0.005566185829042936
     },
     {
       "sample_index": 258,
@@ -4017,7 +4017,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004924456522281809
+      "beta_weighted": 0.008719950710827127
     },
     {
       "sample_index": 259,
@@ -4032,7 +4032,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004119068716455415
+      "beta_weighted": 0.006470670146446433
     },
     {
       "sample_index": 260,
@@ -4047,7 +4047,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00684074280287754
+      "beta_weighted": 0.010427945816714303
     },
     {
       "sample_index": 261,
@@ -4062,7 +4062,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004292159533066949
+      "beta_weighted": 0.007079965374884442
     },
     {
       "sample_index": 262,
@@ -4077,7 +4077,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004268359183683153
+      "beta_weighted": 0.00679856945435012
     },
     {
       "sample_index": 263,
@@ -4092,7 +4092,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004684581801958581
+      "beta_weighted": 0.0070566038835579185
     },
     {
       "sample_index": 264,
@@ -4107,7 +4107,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005863258327696187
+      "beta_weighted": 0.009508968892190087
     },
     {
       "sample_index": 265,
@@ -4122,7 +4122,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004026764662040733
+      "beta_weighted": 0.006593556726283829
     },
     {
       "sample_index": 266,
@@ -4137,7 +4137,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005631532485963258
+      "beta_weighted": 0.00843951010850419
     },
     {
       "sample_index": 267,
@@ -4152,7 +4152,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004242097738583975
+      "beta_weighted": 0.006655501782548619
     },
     {
       "sample_index": 268,
@@ -4167,7 +4167,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005546431996765349
+      "beta_weighted": 0.009921511647862683
     },
     {
       "sample_index": 269,
@@ -4182,7 +4182,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0045135978244094195
+      "beta_weighted": 0.007709337926027483
     },
     {
       "sample_index": 270,
@@ -4197,7 +4197,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004446731492924461
+      "beta_weighted": 0.00746360962200388
     },
     {
       "sample_index": 271,
@@ -4212,7 +4212,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00440760719170655
+      "beta_weighted": 0.007407470847449004
     },
     {
       "sample_index": 272,
@@ -4227,7 +4227,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0037145989882858325
+      "beta_weighted": 0.0057078847243976424
     },
     {
       "sample_index": 273,
@@ -4242,7 +4242,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00410108245555198
+      "beta_weighted": 0.006111687673561776
     },
     {
       "sample_index": 274,
@@ -4257,7 +4257,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0054220084813802055
+      "beta_weighted": 0.009619166319624057
     },
     {
       "sample_index": 275,
@@ -4272,7 +4272,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003753763908429684
+      "beta_weighted": 0.00594610260364833
     },
     {
       "sample_index": 276,
@@ -4287,7 +4287,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007153814516037363
+      "beta_weighted": 0.012673679626066976
     },
     {
       "sample_index": 277,
@@ -4302,7 +4302,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007696439613346789
+      "beta_weighted": 0.016845066826078853
     },
     {
       "sample_index": 278,
@@ -4317,7 +4317,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004759442730497519
+      "beta_weighted": 0.007440262996038475
     },
     {
       "sample_index": 279,
@@ -4332,7 +4332,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00525957788041658
+      "beta_weighted": 0.008145270960257077
     },
     {
       "sample_index": 280,
@@ -4347,7 +4347,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0037027429116629953
+      "beta_weighted": 0.0056376978538535735
     },
     {
       "sample_index": 281,
@@ -4362,7 +4362,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0046385917518890485
+      "beta_weighted": 0.007139990389014001
     },
     {
       "sample_index": 282,
@@ -4377,7 +4377,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004376655312175211
+      "beta_weighted": 0.007175827795012126
     },
     {
       "sample_index": 283,
@@ -4392,7 +4392,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0045733430296007824
+      "beta_weighted": 0.0077838820346953054
     },
     {
       "sample_index": 284,
@@ -4407,7 +4407,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007731373302836587
+      "beta_weighted": 0.01570635322998442
     },
     {
       "sample_index": 285,
@@ -4422,7 +4422,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038749967902239548
+      "beta_weighted": 0.006027568127527686
     },
     {
       "sample_index": 286,
@@ -4437,7 +4437,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00439620615769645
+      "beta_weighted": 0.0072135946227924914
     },
     {
       "sample_index": 287,
@@ -4452,7 +4452,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0045487640393195505
+      "beta_weighted": 0.007598141986686794
     },
     {
       "sample_index": 288,
@@ -4467,7 +4467,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003931530645578273
+      "beta_weighted": 0.006395772345927028
     },
     {
       "sample_index": 289,
@@ -4482,7 +4482,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00420796398760216
+      "beta_weighted": 0.0066080426655088275
     },
     {
       "sample_index": 290,
@@ -4497,7 +4497,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004398940936068737
+      "beta_weighted": 0.0068075783789054295
     },
     {
       "sample_index": 291,
@@ -4512,7 +4512,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005980952019773341
+      "beta_weighted": 0.009988769368811854
     },
     {
       "sample_index": 292,
@@ -4527,7 +4527,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003975432921050288
+      "beta_weighted": 0.006233930772213117
     },
     {
       "sample_index": 293,
@@ -4542,7 +4542,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004633702526204176
+      "beta_weighted": 0.007402552017027318
     },
     {
       "sample_index": 294,
@@ -4557,7 +4557,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.008083886912375578
+      "beta_weighted": 0.01726815267492755
     },
     {
       "sample_index": 295,
@@ -4572,7 +4572,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003985921491444991
+      "beta_weighted": 0.006339970873662639
     },
     {
       "sample_index": 296,
@@ -4587,7 +4587,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004181324292011856
+      "beta_weighted": 0.006643752056215443
     },
     {
       "sample_index": 297,
@@ -4602,7 +4602,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003813404247697153
+      "beta_weighted": 0.005797140555591076
     },
     {
       "sample_index": 298,
@@ -4617,7 +4617,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005890078718864053
+      "beta_weighted": 0.009212426618713779
     },
     {
       "sample_index": 299,
@@ -4632,7 +4632,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00469265850126282
+      "beta_weighted": 0.007825910355967792
     },
     {
       "sample_index": 300,
@@ -4647,7 +4647,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004180946376054403
+      "beta_weighted": 0.006965158700785313
     },
     {
       "sample_index": 301,
@@ -4662,7 +4662,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004791654490813749
+      "beta_weighted": 0.008338009734427759
     },
     {
       "sample_index": 302,
@@ -4677,7 +4677,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0045565629613093005
+      "beta_weighted": 0.007934153915645063
     },
     {
       "sample_index": 303,
@@ -4692,7 +4692,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004291242439602028
+      "beta_weighted": 0.007338844862494911
     },
     {
       "sample_index": 304,
@@ -4707,7 +4707,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0033888060208502094
+      "beta_weighted": 0.005139055771947472
     },
     {
       "sample_index": 305,
@@ -4722,7 +4722,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006715918951497305
+      "beta_weighted": 0.012062344692865282
     },
     {
       "sample_index": 306,
@@ -4737,7 +4737,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004240001114937294
+      "beta_weighted": 0.006868606269824338
     },
     {
       "sample_index": 307,
@@ -4752,7 +4752,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005462989241957044
+      "beta_weighted": 0.010602700324681899
     },
     {
       "sample_index": 308,
@@ -4767,7 +4767,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004652294960983304
+      "beta_weighted": 0.007379213953704706
     },
     {
       "sample_index": 309,
@@ -4782,7 +4782,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003629934174257502
+      "beta_weighted": 0.005481582965574118
     },
     {
       "sample_index": 310,
@@ -4797,7 +4797,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004870537165215457
+      "beta_weighted": 0.007541393719247634
     },
     {
       "sample_index": 311,
@@ -4812,7 +4812,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.007524382739468463
+      "beta_weighted": 0.015392802691286678
     },
     {
       "sample_index": 312,
@@ -4827,7 +4827,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005116443834441641
+      "beta_weighted": 0.008068898588871871
     },
     {
       "sample_index": 313,
@@ -4842,7 +4842,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0036192233347976527
+      "beta_weighted": 0.005601904332864572
     },
     {
       "sample_index": 314,
@@ -4857,7 +4857,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004862347099078048
+      "beta_weighted": 0.008292633247649974
     },
     {
       "sample_index": 315,
@@ -4872,7 +4872,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005470161901751715
+      "beta_weighted": 0.009866387825673584
     },
     {
       "sample_index": 316,
@@ -4887,7 +4887,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004375582493480447
+      "beta_weighted": 0.0065907061063508335
     },
     {
       "sample_index": 317,
@@ -4902,7 +4902,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004931699812350335
+      "beta_weighted": 0.008012445043069978
     },
     {
       "sample_index": 318,
@@ -4917,7 +4917,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005394824178075251
+      "beta_weighted": 0.007842839289650174
     },
     {
       "sample_index": 319,
@@ -4932,7 +4932,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005383802444668706
+      "beta_weighted": 0.009557214584318616
     },
     {
       "sample_index": 320,
@@ -4947,7 +4947,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003999496828969354
+      "beta_weighted": 0.006151054775434102
     },
     {
       "sample_index": 321,
@@ -4962,7 +4962,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00388185420423834
+      "beta_weighted": 0.005947663048692008
     },
     {
       "sample_index": 322,
@@ -4977,7 +4977,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004184555884798901
+      "beta_weighted": 0.006484265398267807
     },
     {
       "sample_index": 323,
@@ -4992,7 +4992,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004215195365597071
+      "beta_weighted": 0.006397706139185719
     },
     {
       "sample_index": 324,
@@ -5007,7 +5007,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004249500560900974
+      "beta_weighted": 0.00635716445723803
     },
     {
       "sample_index": 325,
@@ -5022,7 +5022,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004928095362273853
+      "beta_weighted": 0.00864414743483053
     },
     {
       "sample_index": 326,
@@ -5037,7 +5037,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004433113635265491
+      "beta_weighted": 0.006868308370941843
     },
     {
       "sample_index": 327,
@@ -5052,7 +5052,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0042291862337801136
+      "beta_weighted": 0.006736413484292175
     },
     {
       "sample_index": 328,
@@ -5067,7 +5067,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006111752188932842
+      "beta_weighted": 0.012124094113922458
     },
     {
       "sample_index": 329,
@@ -5082,7 +5082,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004521817531094315
+      "beta_weighted": 0.007334269883939506
     },
     {
       "sample_index": 330,
@@ -5097,7 +5097,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0050565439934210175
+      "beta_weighted": 0.008835376609147533
     },
     {
       "sample_index": 331,
@@ -5112,7 +5112,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004321585820281812
+      "beta_weighted": 0.006563407939645428
     },
     {
       "sample_index": 332,
@@ -5127,7 +5127,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005050338627101761
+      "beta_weighted": 0.008135529392143123
     },
     {
       "sample_index": 333,
@@ -5142,7 +5142,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038889846070099122
+      "beta_weighted": 0.005864842342373057
     },
     {
       "sample_index": 334,
@@ -5157,7 +5157,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004875461141385899
+      "beta_weighted": 0.008366551922122071
     },
     {
       "sample_index": 335,
@@ -5172,7 +5172,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005552134741695127
+      "beta_weighted": 0.00917303081971708
     },
     {
       "sample_index": 336,
@@ -5187,7 +5187,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006165327199739009
+      "beta_weighted": 0.009981406551252767
     },
     {
       "sample_index": 337,
@@ -5202,7 +5202,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003511663283292552
+      "beta_weighted": 0.005275250503970692
     },
     {
       "sample_index": 338,
@@ -5217,7 +5217,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004494427418712119
+      "beta_weighted": 0.0076763553482268035
     },
     {
       "sample_index": 339,
@@ -5232,7 +5232,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004494632414299269
+      "beta_weighted": 0.00751335886938713
     },
     {
       "sample_index": 340,
@@ -5247,7 +5247,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003989090166782774
+      "beta_weighted": 0.006306727060783931
     },
     {
       "sample_index": 341,
@@ -5262,7 +5262,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00849625483599379
+      "beta_weighted": 0.015247964177433187
     },
     {
       "sample_index": 342,
@@ -5277,7 +5277,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004114408982283411
+      "beta_weighted": 0.006178464904186961
     },
     {
       "sample_index": 343,
@@ -5292,7 +5292,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005681387161613999
+      "beta_weighted": 0.010912633250227757
     },
     {
       "sample_index": 344,
@@ -5307,7 +5307,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004947170499477706
+      "beta_weighted": 0.007549655790266556
     },
     {
       "sample_index": 345,
@@ -5322,7 +5322,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005172171676233432
+      "beta_weighted": 0.008344811914979352
     },
     {
       "sample_index": 346,
@@ -5337,7 +5337,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0033658035037146877
+      "beta_weighted": 0.005088722452408658
     },
     {
       "sample_index": 347,
@@ -5352,7 +5352,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0049702598062547785
+      "beta_weighted": 0.008316597722764293
     },
     {
       "sample_index": 348,
@@ -5367,7 +5367,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005946504452625323
+      "beta_weighted": 0.011577880302264866
     },
     {
       "sample_index": 349,
@@ -5382,7 +5382,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005613010088934811
+      "beta_weighted": 0.0100439274151523
     },
     {
       "sample_index": 350,
@@ -5397,7 +5397,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0049734353302199035
+      "beta_weighted": 0.0074397344762201275
     },
     {
       "sample_index": 351,
@@ -5412,7 +5412,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005849402069450658
+      "beta_weighted": 0.009584681747333209
     },
     {
       "sample_index": 352,
@@ -5427,7 +5427,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0038145005508398704
+      "beta_weighted": 0.005738616370102258
     },
     {
       "sample_index": 353,
@@ -5442,7 +5442,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005606557916879448
+      "beta_weighted": 0.007969533007050878
     },
     {
       "sample_index": 354,
@@ -5457,7 +5457,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00718572166469736
+      "beta_weighted": 0.015306864639978476
     },
     {
       "sample_index": 355,
@@ -5472,7 +5472,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005006115023387096
+      "beta_weighted": 0.008732331400059624
     },
     {
       "sample_index": 356,
@@ -5487,7 +5487,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004981813781530711
+      "beta_weighted": 0.009001690484358305
     },
     {
       "sample_index": 357,
@@ -5502,7 +5502,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004381543359716912
+      "beta_weighted": 0.006509755790066737
     },
     {
       "sample_index": 358,
@@ -5517,7 +5517,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004273675201146849
+      "beta_weighted": 0.007005664674720988
     },
     {
       "sample_index": 359,
@@ -5532,7 +5532,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004148827369040288
+      "beta_weighted": 0.006668273063779544
     },
     {
       "sample_index": 360,
@@ -5547,7 +5547,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0060299553761433014
+      "beta_weighted": 0.010727971977583002
     },
     {
       "sample_index": 361,
@@ -5562,7 +5562,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005803319848441474
+      "beta_weighted": 0.008980187204350575
     },
     {
       "sample_index": 362,
@@ -5577,7 +5577,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.003959948704296663
+      "beta_weighted": 0.006330607441687211
     },
     {
       "sample_index": 363,
@@ -5592,7 +5592,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0070710835955855224
+      "beta_weighted": 0.014921080730504384
     },
     {
       "sample_index": 364,
@@ -5607,7 +5607,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004430216791710421
+      "beta_weighted": 0.006715842586318412
     },
     {
       "sample_index": 365,
@@ -5622,7 +5622,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00409063782393356
+      "beta_weighted": 0.0064524774082069265
     },
     {
       "sample_index": 366,
@@ -5637,7 +5637,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005707725142915389
+      "beta_weighted": 0.010898861740545463
     },
     {
       "sample_index": 367,
@@ -5652,7 +5652,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005489507690331018
+      "beta_weighted": 0.010611387962664028
     },
     {
       "sample_index": 368,
@@ -5667,7 +5667,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006530639831616107
+      "beta_weighted": 0.01283650317690208
     },
     {
       "sample_index": 369,
@@ -5682,7 +5682,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004287512389920285
+      "beta_weighted": 0.006540673474877004
     },
     {
       "sample_index": 370,
@@ -5697,7 +5697,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0034519278391763695
+      "beta_weighted": 0.005134382979045971
     },
     {
       "sample_index": 371,
@@ -5712,7 +5712,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004459518347960134
+      "beta_weighted": 0.007128602382221936
     },
     {
       "sample_index": 372,
@@ -5727,7 +5727,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005021084806857559
+      "beta_weighted": 0.007291276787499815
     },
     {
       "sample_index": 373,
@@ -5742,7 +5742,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005220451999369623
+      "beta_weighted": 0.008576886236465308
     },
     {
       "sample_index": 374,
@@ -5757,7 +5757,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004295231204079105
+      "beta_weighted": 0.0063863303223051174
     },
     {
       "sample_index": 375,
@@ -5772,7 +5772,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004630925179415289
+      "beta_weighted": 0.007048953662092642
     },
     {
       "sample_index": 376,
@@ -5787,7 +5787,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0068764122628773286
+      "beta_weighted": 0.013499662555750344
     },
     {
       "sample_index": 377,
@@ -5802,7 +5802,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0042449374689421575
+      "beta_weighted": 0.007176682108048149
     },
     {
       "sample_index": 378,
@@ -5817,7 +5817,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.006882682480837289
+      "beta_weighted": 0.01411221777429622
     },
     {
       "sample_index": 379,
@@ -5832,7 +5832,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005459131916944967
+      "beta_weighted": 0.00973672297321588
     },
     {
       "sample_index": 380,
@@ -5847,7 +5847,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005327327607257955
+      "beta_weighted": 0.009662077051596175
     },
     {
       "sample_index": 381,
@@ -5862,7 +5862,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004923151138606044
+      "beta_weighted": 0.008719819158084842
     },
     {
       "sample_index": 382,
@@ -5877,7 +5877,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0044734325069746405
+      "beta_weighted": 0.006920150776981198
     },
     {
       "sample_index": 383,
@@ -5892,7 +5892,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005311167958929149
+      "beta_weighted": 0.007697070288096921
     },
     {
       "sample_index": 384,
@@ -5907,7 +5907,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00476762304606453
+      "beta_weighted": 0.008425866821774939
     },
     {
       "sample_index": 385,
@@ -5922,7 +5922,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00481609159945221
+      "beta_weighted": 0.008421678137600195
     },
     {
       "sample_index": 386,
@@ -5937,7 +5937,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005368009908281772
+      "beta_weighted": 0.009728859542325337
     },
     {
       "sample_index": 387,
@@ -5952,7 +5952,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.0043932489681159925
+      "beta_weighted": 0.007119375854261776
     },
     {
       "sample_index": 388,
@@ -5967,7 +5967,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004490128234748264
+      "beta_weighted": 0.0066380333676126085
     },
     {
       "sample_index": 389,
@@ -5982,7 +5982,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004275052862892733
+      "beta_weighted": 0.006841741117795028
     },
     {
       "sample_index": 390,
@@ -5997,7 +5997,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.005177766139024437
+      "beta_weighted": 0.00866276634279851
     },
     {
       "sample_index": 391,
@@ -6012,7 +6012,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00415471710803988
+      "beta_weighted": 0.0063576771456855
     },
     {
       "sample_index": 392,
@@ -6027,7 +6027,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004144738927490216
+      "beta_weighted": 0.006571643879124876
     },
     {
       "sample_index": 393,
@@ -6042,7 +6042,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004549992473027146
+      "beta_weighted": 0.00694075051277704
     },
     {
       "sample_index": 394,
@@ -6057,7 +6057,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.00769439715538578
+      "beta_weighted": 0.015100826478877248
     },
     {
       "sample_index": 395,
@@ -6072,7 +6072,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004988937462203725
+      "beta_weighted": 0.00862028778235024
     },
     {
       "sample_index": 396,
@@ -6087,7 +6087,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004157413442626533
+      "beta_weighted": 0.006314152793103609
     },
     {
       "sample_index": 397,
@@ -6102,7 +6102,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004373017620463157
+      "beta_weighted": 0.006537928991163791
     },
     {
       "sample_index": 398,
@@ -6117,7 +6117,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004401304423030193
+      "beta_weighted": 0.0074767839210506774
     },
     {
       "sample_index": 399,
@@ -6132,7 +6132,7 @@
       },
       "best_model_bic": "Empirical",
       "best_model_bic_pessimistic_tep_vs_null": "TEP",
-      "beta_weighted": 0.004456156687335386
+      "beta_weighted": 0.0071924182053888395
     }
   ]
 }

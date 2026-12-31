@@ -189,6 +189,7 @@ def weighted_mean(values: np.ndarray, uncertainties: np.ndarray, scale_errors_by
     
     return {
         'mean': mean,
+        'formal_error': error_int,
         'error': error,
         'chi2_red': chi2_red,
         'birge_ratio': birge_ratio,

@@ -120,7 +120,7 @@ def near_symmetry_cancellation_factor(
     coherence_threshold: float = ASYMMETRY_COHERENCE_THRESHOLD,
 ) -> float:
     """
-    Quadratic suppression for trajectories with |cos asymmetry| below the
+    Cubic suppression for trajectories with |cos asymmetry| below the
     coherence threshold. Unity for asymmetric detections.
     """
     if coherence_threshold <= 0:

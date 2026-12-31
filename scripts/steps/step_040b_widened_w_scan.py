@@ -87,7 +87,15 @@ def main():
         if null_max[i] >= observed_max - 1e-15:
             exceedances += 1
 
+    # Keep the selected weight fixed to isolate the leverage of small denominators.
+    index = np.asarray(sc_cmb_cos) + best_w * np.asarray(earth_cmb_proj)/30
+    influence = {}
+    for omitted in [[r["mission"]] for r in rows] + [["Cassini", "MESSENGER_2005"]]:
+        keep = np.array([r['mission'] not in omitted for r in rows])
+        influence[','.join(omitted)] = float(np.corrcoef(index[keep], ratios[keep])[0,1])
+
     output = {
+        "fixed_weight_r_after_omission": influence,
         "scan_range": [int(W_MIN), int(W_MAX)],
         "n_grid": N_GRID,
         "observed_max_abs_r": observed_max,

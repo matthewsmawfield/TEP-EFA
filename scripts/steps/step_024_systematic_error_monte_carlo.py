@@ -36,6 +36,7 @@ class SystematicErrorMonteCarlo:
     def __init__(self, seed: int = 42):
         self.seed = seed
         np.random.seed(seed)
+        self.state_vectors = json.loads((PROJECT_ROOT / "results/step038_3d_state_vectors.json").read_text())
         self.logger = StepLogger("step_024_systematic_error_monte_carlo")
         
         # Systematic error magnitudes (from literature and DSN specifications)
@@ -220,7 +221,7 @@ class SystematicErrorMonteCarlo:
             "flyby_date": flyby_date,
             "mission_name": mission_name,
             "dec_in_deg": dec_in_deg if dec_in_deg is not None else 0.0,
-            "state_vectors": {},
+            "state_vectors": self.state_vectors,
             "ephemeris": [],
         }
 
@@ -299,10 +300,9 @@ class SystematicErrorMonteCarlo:
             velocity = flyby['perigee_velocity_km_s']
             cos_asym = flyby.get('cos_asymmetry', 0.0)
             precision = flyby.get('tracking_precision_mm_s', 0.05)
-            # Estimate perigee latitude from declinations (approximate; defaults to equatorial)
-            dec_in = flyby.get('declination_in_deg', 0.0)
-            dec_out = flyby.get('declination_out_deg', 0.0)
-            perigee_lat_deg = (dec_in + dec_out) / 2.0 if dec_in is not None and dec_out is not None else 0.0
+            dec_in = flyby.get('declination_in_deg')
+            # Use perigee position, not the mean of the incoming and outgoing velocity angles.
+            perigee_lat_deg = self.state_vectors[mission]["dec_deg"]
 
             # Monte Carlo trials
             dv_perturbed = self.inject_dsn_systematics(observed, precision, n_trials)

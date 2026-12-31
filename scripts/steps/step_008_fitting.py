@@ -1517,14 +1517,16 @@ def analyze_fit_quality(all_fits: dict) -> dict:
     beta_eff_random_tau = float(np.sqrt(tau2_eff))
     beta_eff_random_prediction_unc = float(np.sqrt(tau2_eff + beta_eff_random_unc**2))
 
-    # Use the larger random-effects uncertainty for headline uncertainty while
-    # preserving the fixed-effect weighted mean as the Step 008 pooled diagnostic.
-    recommended_uncertainty = max(float(inflated_unc), beta_random_unc)
-    recommended_uncertainty_model = (
-        "random_effects_standard_error"
-        if beta_random_unc >= float(inflated_unc)
-        else "birge_scaled_fixed_effect"
-    )
+    recommended_uncertainty = float(inflated_unc)
+    recommended_uncertainty_model = "birge_scaled_fixed_effect"
+    # Quantify leverage without excluding any flyby from the primary fit.
+    influence = {}
+    for i, name in enumerate(successful):
+        keep = np.arange(len(weights_fixed)) != i
+        influence[name] = {
+            "weight_fraction": float(weights_fixed[i] / weights_fixed.sum()),
+            "leave_one_out_mean": float(np.average(np.asarray(beta_values)[keep], weights=weights_fixed[keep])) if keep.any() else None,
+        }
 
     # PPN compliance using beta_eff
     ppn_compliant = all(v["fit"]["ppn_compliant"] for v in successful.values())
@@ -1554,10 +1556,10 @@ def analyze_fit_quality(all_fits: dict) -> dict:
             "mean": float(np.mean(sg_betas)),
             "std": float(np.std(sg_betas)),
             "weighted_mean": float(res_sg["mean"]),
-            "weighted_uncertainty": float(res_sg["error"]),
+            "weighted_uncertainty": float(res_sg["formal_error"]),
             "inflated_uncertainty": float(res_sg["error"]),
             "weighted_mean_beta_eff": float(res_sg_eff["mean"]),
-            "weighted_uncertainty_beta_eff": float(res_sg_eff["error"]),
+            "weighted_uncertainty_beta_eff": float(res_sg_eff["formal_error"]),
         }
         recommended_beta_sign_gated_diagnostic = float(res_sg["mean"])
         recommended_uncertainty_sign_gated_diagnostic = float(res_sg["error"])
@@ -1616,7 +1618,8 @@ def analyze_fit_quality(all_fits: dict) -> dict:
             "mean": float(beta_mean),
             "std": float(beta_std),
             "weighted_mean": float(beta_weighted),
-            "weighted_uncertainty": float(beta_weighted_unc),
+            "weighted_uncertainty": float(res_beta["formal_error"]),
+            "influence": influence,
             "inflated_uncertainty": float(inflated_unc),
             "random_effects_mean": beta_random_mean,
             "random_effects_uncertainty": beta_random_unc,
@@ -1629,7 +1632,8 @@ def analyze_fit_quality(all_fits: dict) -> dict:
             "mean": float(beta_eff_mean),
             "std": float(beta_eff_std),
             "weighted_mean": float(beta_eff_weighted),
-            "weighted_uncertainty": float(beta_eff_weighted_unc),
+            "weighted_uncertainty": float(res_beta_eff["formal_error"]),
+            "inflated_uncertainty": float(beta_eff_weighted_unc),
             "random_effects_mean": beta_eff_random_mean,
             "random_effects_uncertainty": beta_eff_random_unc,
             "between_flyby_tau": beta_eff_random_tau,

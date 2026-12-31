@@ -20,11 +20,11 @@
  </ul>
 </div>
 
- <p>Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley &amp; Budnik 2007; Müller et al. 2008, 2010) and Juno (Aksenov &amp; Tuchin 2020). All values were measured by NASA/JPL using Deep Space Network Doppler tracking with the Orbit Determination Program. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040 / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.</p>
+ <p>Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley &amp; Budnik 2007; Müller et al. 2008, 2010) and Juno (Thompson et al. 2014). All values were measured by NASA/JPL using Deep Space Network Doppler tracking with the Orbit Determination Program. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040 / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.</p>
 
  <h2>3.2 TEP Temporal Topology Model</h2>
 
- <p>The TEP framework provides a quantitative model for the flyby anomaly through the perigee proper-time offset arising from the temporal-field amplitude excursion. With the universal conformal coupling A(φ) = exp(β_A φ/M<sub>Pl</sub>), the accumulated offset along the trajectory projects into an apparent velocity discontinuity under GR-based orbit determination:</p>
+ <p>The TEP framework provides a quantitative model for the flyby anomaly through the perigee proper-time offset arising from the temporal-field amplitude excursion. With the universal conformal coupling $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$, the accumulated offset along the trajectory projects into an apparent velocity discontinuity under GR-based orbit determination:</p>
 
  <div class="equation">
  \begin{equation}
@@ -32,9 +32,9 @@
  \end{equation}
  </div>
 
- <p>Under the amplitude–shear split (Paper 0 §7), the Earth-vicinity Temporal Shear is screened by the two-body operator, so this kernel is not a physical force on the spacecraft — the shear-force channel is closed. It is the orbit-determination-equivalent kernel of the clock-sector artefact in a clock-carrying link: the spacecraft's matter-metric rate offset $\eta(t) = \exp(\beta_A\psi/M_{\rm Pl})-1$ carries the same radial gradient $\beta_A\nabla\phi/M_{\rm Pl}$, and a tracking filter that assumes the GR time standard reconstructs the accumulated rate-offset excursion exactly as if it were this impulse. The two signatures are observationally indistinguishable over a flyby arc <em>where the term is present in the observable</em> — one-way, non-coherent, or regenerative-ranging links; in the coherent two-way class of the published catalogue the transponder endpoint cancels it identically (Section 5.2). The mechanism-faithful forward model is the Step 043 OD rederivation (Table 3h), which computes the artefact's signature on the clock-carrying link class over the real arcs. Here β<sub>A,eff</sub> = β_A × S_⊕(r) is the effective artefact-response amplitude, where S_⊕(r) is the continuous clock-amplitude response profile. The characteristic surface ratio S_⊕ ≈ 0.35 is fixed by the UCD saturation geometry as S_⊕ = (R_⊕ − R_sol)/R_⊕ with R_sol ≈ 4146 km (distinct from the embedding factor R_sol/R_⊕ used in Paper 6). The radial component of the apparent impulse is indistinguishable from a small shift in GM and is absorbed by orbit determination. The non-radial component—modulated by Earth's oblateness (J2, J3, J4) and the spacecraft's trajectory geometry—produces the apparent net velocity change that reads as the flyby anomaly.</p>
+ <p>Under the amplitude–shear split (Paper 0 §7), the Earth-vicinity Temporal Shear is screened by the two-body operator, so this kernel is not a physical force on the spacecraft — the shear-force channel is closed. It is the orbit-determination-equivalent kernel of the clock-sector artefact in a clock-carrying link: the spacecraft's matter-metric rate offset $\eta(t) = \exp(\beta_A\psi/M_{\rm Pl})-1$ carries the same radial gradient $\beta_A\nabla\phi/M_{\rm Pl}$, and a tracking filter that assumes the GR time standard reconstructs the accumulated rate-offset excursion exactly as if it were this impulse. The two signatures are observationally indistinguishable over a flyby arc <em>where the term is present in the observable</em> — one-way, non-coherent, or regenerative-ranging links; in the coherent two-way class of the published catalogue the transponder endpoint cancels it identically (Section 5.2). The mechanism-faithful forward model is the Step 043 OD rederivation (Table 9), which computes the artefact's signature on the clock-carrying link class over the real arcs. Here $\beta_{A,{\rm eff}} = \beta_A \times S_\oplus(r)$ is the effective artefact-response amplitude, where $S_\oplus(r)$ is the continuous clock-amplitude response profile. The characteristic surface ratio $S_\oplus \approx 0.35$ is fixed by the UCD saturation geometry as $S_\oplus = (R_\oplus - R_{\rm sol})/R_\oplus$ with $R_{\rm sol} \approx 4146$ km (distinct from the embedding factor $R_{\rm sol}/R_\oplus$ used in Paper 6). The radial component of the apparent impulse is indistinguishable from a small shift in GM and is absorbed by orbit determination. The non-radial component—modulated by Earth's oblateness (J2, J3, J4) and the spacecraft's trajectory geometry—produces the apparent net velocity change that reads as the flyby anomaly.</p>
 
- <p>The predicted velocity discontinuity is resolved through rigorous numerical integration of the artefact kernel along the trajectory in the Earth-centered inertial (ECI) frame — the accumulated apparent impulse that an orbit-determination filter would attribute to dynamics, not a physical trajectory deflection. This approach captures the accumulated proper-time offset as the spacecraft traverses the varying field amplitude, incorporating a 4th-order Spherical Harmonic Expansion (SHEX) for the geopotential to ensure that local gravitational perturbations are not conflated with the clock-sector response:</p>
+ <p>Step 007 uses one perigee approximation for every encounter. Availability of published angles affects the source of the geometry only. We compare trajectory integration separately in Step 026b.</p>
 
  <div class="equation">
  \begin{equation}
@@ -61,7 +61,8 @@
 
  <h3>3.2b Full 3D Trajectory Integration</h3>
 
- <p>The perigee approximation provides a computationally efficient closed-form estimate, but the primary predictions are validated against full 3D trajectory integration to capture the accumulated proper-time offset along the spacecraft path. JPL Horizons ephemeris data for historical flybys provide scalar range and velocity observables rather than complete 3D state vectors. To reconstruct the trajectory, perigee state vectors (position and velocity) from the TEP geometry model serve as anchor points, and the hyperbolic orbit is propagated via Keplerian mechanics to generate full 3D ephemeris consistent with the JPL Horizons time grid. The reconstructed trajectory is validated against the JPL range data to ensure physical consistency.</p>
+ <p>We convert the archived apparent sky directions of date into Cartesian vectors using range and range rate, unwrapping right ascension and taking fourth-order central angular differences on the interior of regular grids. For CMB projections we rotate instantaneous vectors into J2000 axes using the IAU 1976/1980 precession and nutation matrices. The velocity direction is identical in the projection and speed calculations. We add the heliocentric Earth velocity from ERFA at the sampled perigee time. The archived apparent states remain approximations to geometric states.</p>
+<p>For ionospheric sampling we subtract Greenwich apparent sidereal time from right ascension and convert the Earth-fixed vector to WGS84 latitude and height. We approximate UT1 by UTC and neglect polar motion. We use the density at minimum sampled height to avoid extrapolating between two passages through the same altitude. The empirical plasma factor is $(1+n_e/5000)^{-0.3}$ with density in cm$^{-3}$. The separately recorded plasma sign and screening diagnostics do not multiply the primary template.</p>
 
  <p>The apparent velocity discontinuity is accumulated by integrating the TEP clock-sector response along the reconstructed path:</p>
 
@@ -71,15 +72,15 @@
  \end{equation}
  </div>
 
- <p>where $\mathcal{B}(\lambda, r) = [J_2 + J_3 \sin(\lambda) + J_4 P_4(\sin\lambda)] (R_\oplus/r)^2$ is the zonal harmonic bracket, $\mathcal{E}(t)$ is the geometry envelope factor, and $s_{\rm disf}(t)$ is the disformal modulation factor. The integration uses 240–360 points per flyby and captures altitude-dependent field gradient variation, local plasma modulation, and velocity-dependent disformal factors at each point along the trajectory.</p>
+<p>The integrated sensitivity varies radius and the zonal bracket along the sampled arc while retaining the perigee envelope, velocity factor and asymptotic difference. The primary perigee comparison uses identical coefficient conventions.</p>
 
- <p>Step 019 applies the same impulse integrator along idealized asymmetric flyby arcs (metadata: <code>idealized_analytic_hypoflyby</code>). On comparable rows of Table 3b (Section&nbsp;4.1.2), the ratio $\Delta v_{\rm 3D}/\Delta v_{\rm simplified}$ differs from unity by tens of percent for the three gated primaries—a consistency check inside the analytic path class—while ratios against the Step&nbsp;007 perigee impulse are deliberately not marketed as ±10% “agreement.” Symmetric/high-altitude cases remain perturbatively small in Step&nbsp;007, matching the qualitative null catalogue. Ensemble fitting continues to anchor on Step&nbsp;007 + Step&nbsp;008; Step&nbsp;019 is a diagnostic shim for the trajectory integrator, not a calibration of Anderson-scale residuals.</p>
+ <p>Step 019 applies the same impulse integrator along idealized asymmetric flyby arcs (metadata: <code>idealized_analytic_hypoflyby</code>; archived in <code>results/step019_3d_field_integration_results.json</code>, Section&nbsp;4.1.2): across NEAR, Galileo 1990, and Rosetta 2005, the ratio $\Delta v_{\rm 3D}/\Delta v_{\rm simplified}$ spans 1.26–1.46—a consistency check inside the analytic path class—while archived-minute Horizons trajectory integration is evaluated directly against perigee templates in Step&nbsp;026b (Section&nbsp;4.1.2), and ratios against the Step&nbsp;007 perigee impulse are deliberately not marketed as ±10% “agreement.” Symmetric/high-altitude cases remain perturbatively small in Step&nbsp;007, matching the qualitative null catalogue. Ensemble fitting continues to anchor on Step&nbsp;007 + Step&nbsp;008; Step&nbsp;019 is a diagnostic shim for the trajectory integrator, not a calibration of Anderson-scale residuals.</p>
 
- <p>J3 contribution: The J3 term adds a latitude-dependent asymmetry to the non-radial component of the artefact kernel. However, J3 is two orders of magnitude smaller than J2 ($|J_3/J_2| \approx 2.3 \times 10^{-3}$), and its inclusion does not collapse the heterogeneity in fitted β<sub>fit</sub> across the gated ensemble (factor ~3.3 across the tightly constrained members at fixed reference coupling, extending to ~15 with the negative-branch Galileo 1992 member, with formal Cochran Q ≫ 1). This indicates that remaining spread arises from phase-boundary and geometry–plasma modulation in the envelope, not from neglected J3 alone.</p>
+ <p>J3 contribution: The J3 term adds a latitude-dependent asymmetry to the non-radial component of the artefact kernel. However, J3 is two orders of magnitude smaller than J2 ($|J_3/J_2| \approx 2.3 \times 10^{-3}$), and its inclusion does not collapse the heterogeneity in fitted $\beta_{\rm fit}$ across the gated ensemble (factor ~2.7 across the tightly constrained members at fixed reference coupling, extending to ~10.4 with the negative-branch Galileo 1992 member, with formal Cochran Q ≫ 1). This indicates that remaining spread arises from phase-boundary and geometry–plasma modulation in the envelope, not from neglected J3 alone.</p>
 
- <p>The scalar field φ relaxes outside Earth with a profile scale λ_T = 4200 km — the operational value anchored on the measured GNSS clock-correlation length L_c = 4201 km (±15% calibration band). Under the corpus's terrestrial transfer-sketch identification (Paper 6 §2) the exterior profile varies on 𝒪(R_T) with an undetermined order-unity prefactor, since a gradual screening transition produces no exterior structure sharper than the scale over which the integrated source charge changes over; the adopted value sits 1.3% above the ansatz target R_T = 4146 km, within the stated prefactor freedom and calibration band (the two are not independent: ρ_T was itself calibrated from L_c). This is a stated ansatz anchoring the profile scale — not a derived equality, and distinct from the in-medium Compton wavelength of a candidate chameleon completion.</p>
+ <p>The scalar field φ relaxes outside Earth with a profile scale $\lambda_T = 4200$ km — the operational value anchored on the measured GNSS clock-correlation length $L_c = 4201$ km (±15% calibration band). Under the corpus's terrestrial transfer-sketch identification (Paper 6 §2) the exterior profile varies on $\mathcal{O}(R_T)$ with an undetermined order-unity prefactor, since a gradual screening transition produces no exterior structure sharper than the scale over which the integrated source charge changes over; the adopted value sits 1.3% above the ansatz target $R_T = 4146$ km, within the stated prefactor freedom and calibration band (the two are not independent: $\rho_T$ was itself calibrated from $L_c$). This is a stated ansatz anchoring the profile scale — not a derived equality, and distinct from the in-medium Compton wavelength of a candidate chameleon completion.</p>
 
- <p>The trajectory asymmetry factor $\cos\delta_{\rm in} - \cos\delta_{\rm out}$ is the dominant source of inter-flyby variation. Nearly symmetric trajectories (e.g., MESSENGER, $\cos\delta_{\rm in} - \cos\delta_{\rm out} \approx 0.005$) predict negligible anomalies, consistent with observations. Asymmetric trajectories (e.g., NEAR with $\cos\delta_{\rm in} - \cos\delta_{\rm out} = 0.625$) predict large anomalies. Cassini carries a small negative asymmetry factor ($-0.022$), verified by independent JPL Horizons reconstruction (Table 1a) — a physical property of the trajectory, not a convention artifact. The kernel therefore predicts a negative apparent anomaly, consistent in sign with the corrected $-2 \pm 1$ mm/s catalogue value, though the predicted magnitude is negligible and the amplitude shortfall remains a genuine limitation of the phenomenological kernel for this geometry, not a convention mismatch. The mechanism-faithful calculation is consistent with this reading: the Step 043 OD rederivation, which propagates the proper-time artefact through the batch least-squares filter rather than the kernel, returns only a negligible endpoint remnant for Cassini ($\Delta V_{\rm app} = +0.01$ mm/s, Table 3h) — the clock-sector channel does not produce the corrected $-2\pm1$ mm/s catalogue value, consistently with that datum's coherent two-way link class, in which the term is absent at the observable (Section 5.2).</p>
+ <p>The trajectory asymmetry factor $\cos\delta_{\rm in} - \cos\delta_{\rm out}$ is the dominant source of inter-flyby variation. Nearly symmetric trajectories (e.g., MESSENGER, $\cos\delta_{\rm in} - \cos\delta_{\rm out} \approx 0.005$) predict negligible anomalies, consistent with observations. Asymmetric trajectories (e.g., NEAR with $\cos\delta_{\rm in} - \cos\delta_{\rm out} = 0.625$) predict large anomalies. Cassini carries a small negative asymmetry factor ($-0.022$), verified by independent JPL Horizons reconstruction (Table 2) — a physical property of the trajectory, not a convention artifact. The kernel therefore predicts a negative apparent anomaly, consistent in sign with the corrected $-2 \pm 1$ mm/s catalogue value, though the predicted magnitude is negligible and the amplitude shortfall remains a genuine limitation of the phenomenological kernel for this geometry, not a convention mismatch. The mechanism-faithful calculation is consistent with this reading: the Step 043 OD rederivation, which propagates the proper-time artefact through the batch least-squares filter rather than the kernel, returns only a negligible endpoint remnant for Cassini ($\Delta V_{\rm app} = +0.01$ mm/s, Table 9) — the clock-sector channel does not produce the corrected $-2\pm1$ mm/s catalogue value, consistently with that datum's coherent two-way link class, in which the term is absent at the observable (Section 5.2).</p>
 
  <div class="equation">
  \begin{equation}
@@ -111,23 +112,23 @@
  <li>Earth well depth (unscreened source response): $\Delta\phi = \psi_{\rm uns}\,M_{\rm Pl} = 3.39 \times 10^{9}$ GeV</li>
  <li>Surface clock excursion: $\eta_\oplus = e^{-\psi_{\rm uns}} - 1 = -1.3926 \times 10^{-9}$ (clock-carrying link class; Step 043). This is the amplitude-sector excursion, not the static lapse: the corpus's weak-field lapse ledger gives $\ln(A/A_\infty) = 2\beta_A^2\,\Phi_N$ on the unscreened branch and the measured redshift-channel lapse $\tilde N \to e^{\Phi_N}$ under screening of the shear sector (Paper 0 §2.2, R9) — $\eta_\oplus$ is the transport excursion a carried clock accumulates, which static clock comparisons do not constrain</li>
  <li>Interior: excursion pinned at the well depth ($\phi_{\rm interior} = 0$ in complement units)</li>
- <li>TEP exterior profile scale: $\lambda_T \approx 4200$ km (set equal to the geometric saturation scale R_T(M_⊕) under the Paper 6 §2 transfer-sketch ansatz, up to an order-unity prefactor; the GNSS covariance scale $L_c = 4201$ km is the empirical anchor of that identification)</li>
+ <li>TEP exterior profile scale: $\lambda_T \approx 4200$ km (set equal to the geometric saturation scale $R_T(M_\oplus)$ under the Paper 6 §2 transfer-sketch ansatz, up to an order-unity prefactor; the GNSS covariance scale $L_c = 4201$ km is the empirical anchor of that identification)</li>
  <li>Characteristic suppression: $S_{\oplus} \approx 0.35$ (UCD-derived from Step 010)</li>
  </ul>
 </div>
 
 <p>
- Fundamental coupling: The bare conformal coupling is β_A = −1.0, established in Paper 0 (Jakarta) §2.2. The fitted values reported here (β<sub>fit</sub> ∼ 10⁻³) are the fitted response amplitudes; the effective clock-sector response β<sub>A,eff</sub> = S_⊕(r) β<sub>fit</sub> is derived from these under the excursion projection S_⊕(r) defined above. The sign of the artefact contribution in the flyby geometry is determined by trajectory asymmetry; the reported β<sub>fit</sub> magnitudes should be compared to the absolute fundamental scale |β_A| = 1.0 — the ratio κ_flyby = β_fit/|β_A| ≈ 4.7×10⁻³ is the population-level channel response coefficient, reported as an unexplained transfer-map quantity of the same open class as the Paper 0 Γ_X entries pending the action-level derivation. The fitted flyby amplitude is a trajectory-response coefficient; Solar-System PPN bounds apply to the screened source-charge projection α<sub>eff</sub> = S_Σ α_0, not to the fitted flyby amplitude itself. The converse direction closes identically: terrestrial bounds on the Earth environment constrain the shear channel, for which the corpus's own two-body operator returns an Earth-vicinity suppression of ∼10⁻²¹, whereas the claimed flyby observable is the unsuppressed clock-amplitude channel — and even there it is a transport excursion accumulated by a clock carried through the relaxing radial profile, not a stationary rate offset that inter-comparisons between clocks at rest in the terrestrial environment could bound. The same unsuppressed terrestrial amplitude response is the structure that the corpus's GNSS coherence-length measurement anchors (L_c = 4201 km, Section 3.11), so the fitted excursion scale is consistent with — indeed required by — the corpus's own terrestrial calibration rather than bounded away by it.
+ Fundamental coupling: The bare conformal coupling is $\beta_A = -1.0$, established in Paper 0 (Jakarta) §2.2. The fitted values reported here ($\beta_{\rm fit} \sim 10^{-3}$) are the fitted response amplitudes; the effective clock-sector response $\beta_{A,{\rm eff}} = S_\oplus(r)\,\beta_{\rm fit}$ is derived from these under the excursion projection $S_\oplus(r)$ defined above. The sign of the artefact contribution in the flyby geometry is determined by trajectory asymmetry; the reported $\beta_{\rm fit}$ magnitudes should be compared to the absolute fundamental scale $|\beta_A| = 1.0$ — the ratio $\kappa_{\rm flyby} = \beta_{\rm fit}/|\beta_A| \approx 7.80\times 10^{-3}$ is the population-level channel response coefficient, reported as an unexplained transfer-map quantity of the same open class as the Paper 0 $\Gamma_X$ entries pending the action-level derivation. The fitted flyby amplitude is a trajectory-response coefficient; Solar-System PPN bounds apply to the screened source-charge projection $\alpha_{\rm eff} = S_\Sigma \alpha_0$, not to the fitted flyby amplitude itself. The converse direction closes identically: terrestrial bounds on the Earth environment constrain the shear channel, for which the corpus's own two-body operator returns an Earth-vicinity suppression of ∼10⁻²¹, whereas the claimed flyby observable is the unsuppressed clock-amplitude channel — and even there it is a transport excursion accumulated by a clock carried through the relaxing radial profile, not a stationary rate offset that inter-comparisons between clocks at rest in the terrestrial environment could bound. The same unsuppressed terrestrial amplitude response is the structure that the corpus's GNSS coherence-length measurement anchors ($L_c = 4201$ km, Section 3.11), so the fitted excursion scale is consistent with — indeed required by — the corpus's own terrestrial calibration rather than bounded away by it.
 </p>
 
-<p>Ambient field value: Under the canonical excursion normalization, the ambient reference carries the full well depth φ_space = Δφ = 3.39×10⁹ GeV in complement units, while the physical excursion ψ(r) decays to the interplanetary baseline over λ_T — no ad-hoc density cutoff enters, since the profile is geometric rather than density-minimum-derived. The normalization is β-independent, so the reference amplitude β = 10⁻⁴ enters only as a linear scaling of the response, not of the field.</p>
+<p>Ambient field value: Under the canonical excursion normalization, the ambient reference carries the full well depth $\phi_{\rm space} = \Delta\phi = 3.39\times 10^9$ GeV in complement units, while the physical excursion ψ(r) decays to the interplanetary baseline over $\lambda_T$ — no ad-hoc density cutoff enters, since the profile is geometric rather than density-minimum-derived. The normalization is β-independent, so the reference amplitude β = 10⁻⁴ enters only as a linear scaling of the response, not of the field.</p>
 
-<p>Geometry modulation factors: Per-flyby fitted β<sub>fit</sub> in the six-member sign-consistent ensemble spans roughly a factor of three across the tightly constrained members (extending to a factor of ≈15 across the four amplitude-informative fits) — formally divergent for the near-zero-prediction Cassini and MESSENGER members — reflecting substantial geometry-, plasma-, and velocity-dependent modulation encoded in the Step 007 envelope. Four physical mechanisms are tracked in the analysis: (1) <em>inclination-dependent screening</em>—higher latitude trajectories sample less equatorial bulge; (2) <em>J2 oblateness</em>—altitude-dependent screening from Earth's shape; (3) <em>plasma environment</em>—ionospheric density modulates local screening (IRI at perigee, Step 033); and (4) <em>velocity effects</em>—disformal coupling in the high-velocity regime. These factors are incorporated into the clock-sector response calculation.</p>
+<p>Geometry modulation factors: Per-flyby fitted $\beta_{\rm fit}$ in the six-member sign-consistent ensemble spans a factor of 2.7 across the tightly constrained members (extending to a factor of 10.4 across the four amplitude-informative fits) — formally divergent for the near-zero-prediction Cassini and MESSENGER members — reflecting substantial geometry-, plasma-, and velocity-dependent modulation encoded in the Step 007 envelope. Four physical mechanisms are tracked in the analysis: (1) <em>inclination-dependent screening</em>—higher latitude trajectories sample less equatorial bulge; (2) <em>J2 oblateness</em>—altitude-dependent screening from Earth's shape; (3) <em>plasma environment</em>—ionospheric density modulates local screening (IRI at perigee, Step 033); and (4) <em>velocity effects</em>—disformal coupling in the high-velocity regime. These factors are incorporated into the clock-sector response calculation.</p>
 
 <h3>3.2c Component-Level Geometry Factor Analysis</h3>
 
 <p>
- To address the extreme heterogeneity in fitted β<sub>fit</sub> values across flybys (see Section 4.8), a component-level analysis extracts the effective geometry factor for each flyby independently. The geometry factor isolates trajectory-dependent modulation of the path-resolved scalar response, revealing the physical origin of the observed variation.
+ To address the extreme heterogeneity in fitted $\beta_{\rm fit}$ values across flybys (see Section 4.8), a component-level analysis extracts the effective geometry factor for each flyby independently. The geometry factor isolates trajectory-dependent modulation of the path-resolved scalar response, revealing the physical origin of the observed variation.
 </p>
 
 <p>
@@ -175,12 +176,12 @@
 <h3>3.2d Parameter budget: fitted coupling versus envelope heuristics</h3>
 
 <p>
- The restricted Step&nbsp;008 tier fits a <em>single</em> amplitude parameter (shared β<sub>fit</sub> rescaling of the reference prediction at β<sub>A,ref</sub> = 10<sup>−4</sup>) on the sign-gated high-S/N ensemble. Separately, the Step&nbsp;007 geometry envelope carries seven <em>nominal</em> deterministic coefficients (inclination scale, J2/altitude modulation, plasma-density power-law parameters, velocity-screening exponent, and near-symmetry coherence threshold) documented in <code>scripts/utils/tep_geometry_envelope.py</code>. These coefficients are <em>not</em> varied by the nonlinear least-squares map in Step&nbsp;008; they are nevertheless physical knobs whose ±50% stress band must be machine-checked because skeptical readers will count them toward an “epicycle” budget.
+ The restricted Step&nbsp;008 tier fits a <em>single</em> amplitude parameter (shared $\beta_{\rm fit}$ rescaling of the reference prediction at $\beta_{A,{\rm ref}}$ = $10^{-4}$) on the sign-gated high-S/N ensemble. Separately, the Step&nbsp;007 geometry envelope carries seven <em>nominal</em> deterministic coefficients (inclination scale, J2/altitude modulation, plasma-density power-law parameters, velocity-screening exponent, and near-symmetry coherence threshold) documented in <code>scripts/utils/tep_geometry_envelope.py</code>. These coefficients are <em>not</em> varied by the nonlinear least-squares map in Step&nbsp;008; they are nevertheless physical knobs whose ±50% stress band must be machine-checked because skeptical readers will count them toward an “epicycle” budget.
 </p>
 
 <p>
  The pipeline therefore emits an explicit parameter audit in <code>results/step008_fitting_results.json</code> (<code>parameter_budget_audit</code>), including a defensibility score
- \(\mathrm{defensibility} = k_{\rm fit}/(k_{\rm fit}+k_{\rm heur})\) for the restricted tier, and a conservative BIC/AIC companion row that adds \(k_{\rm heur}\) to the effective parameter count as a stress test (<code>TEP_heuristic_pessimistic</code> inside <code>enhanced_validation.model_comparison</code>). Independent ±50% Monte Carlo sweeps over all seven coefficients are archived in <code>results/step041_envelope_heuristic_sensitivity.json</code> (Step&nbsp;041), including one-at-a-time leverage rankings for the inverse-variance pooled β<sub>fit</sub>.
+ \(\mathrm{defensibility} = k_{\rm fit}/(k_{\rm fit}+k_{\rm heur})\) for the restricted tier, and a conservative BIC/AIC companion row that adds \(k_{\rm heur}\) to the effective parameter count as a stress test (<code>TEP_heuristic_pessimistic</code> inside <code>enhanced_validation.model_comparison</code>). Independent ±50% Monte Carlo sweeps over all seven coefficients are archived in <code>results/step041_envelope_heuristic_sensitivity.json</code> (Step&nbsp;041), including one-at-a-time leverage rankings for the inverse-variance pooled $\beta_{\rm fit}$.
 </p>
 
 <p>
@@ -190,30 +191,30 @@
 <h2>3.3 Ensemble Selection Protocol</h2>
 
 <p>
- The gated ensemble for inverse-variance β<sub>fit</sub> fitting and Bayesian model comparison is constructed via two <em>a priori</em> criteria applied <em>before</em> any fitting. These criteria are encoded in <code>scripts/utils/flyby_ensemble.py</code> and contain no mission-specific exclusions.
+ The gated ensemble for inverse-variance $\beta_{\rm fit}$ fitting and Bayesian model comparison is constructed via two <em>a priori</em> criteria applied <em>before</em> any fitting. These criteria are encoded in <code>scripts/utils/flyby_ensemble.py</code> and contain no mission-specific exclusions.
 </p>
 
 <div class="key-concept">
  <h4>A Priori Ensemble Gates</h4>
  <ol>
- <li>Signal-to-noise gate: The published anomaly must satisfy S/N = |Δv_obs| / σ > 2. This ensures that the measurement is statistically distinguishable from zero.</li>
- <li>Sign-agreement gate (configurable): When <code>parameters.analysis.tep_physics.strict_sign_gate</code> is true, the observed anomaly must have the same sign as the TEP prediction at β<sub>A,ref</sub> = 10⁻⁴. The pipeline default is <code>false</code>: opposite-sign rows still receive an amplitude-only reference fit and remain in the primary pool; the sign-agreement-restricted subset is reported as <code>recommended_beta_sign_gated_diagnostic</code> and <code>sign_agreement_model_comparison</code> in Step 026.</li>
+ <li>Signal-to-noise gate: The published anomaly must satisfy $\mathrm{S/N} = |\Delta v_{\rm obs}| / \sigma > 2$. This ensures that the measurement is statistically distinguishable from zero.</li>
+ <li>Sign-agreement gate (configurable): When <code>parameters.analysis.tep_physics.strict_sign_gate</code> is true, the observed anomaly must have the same sign as the TEP prediction at $\beta_{A,{\rm ref}}$ = 10⁻⁴. The pipeline default is <code>false</code>: opposite-sign rows still receive an amplitude-only reference fit and remain in the primary pool; the sign-agreement-restricted subset is reported as <code>recommended_beta_sign_gated_diagnostic</code> and <code>sign_agreement_model_comparison</code> in Step 026.</li>
  </ol>
 </div>
 
 <p>
- Flybys failing either gate are excluded from the <em>fitted ensemble</em> but remain in the full catalog for hierarchical diagnostics, fixed-β<sub>ref</sub> cross-catalog stress tests, and literature comparison. The criteria are applied automatically by the pipeline; no human decision enters after the criteria are specified.
+ Flybys failing either gate are excluded from the <em>fitted ensemble</em> but remain in the full catalog for hierarchical diagnostics, fixed-$\beta_{\rm ref}$ cross-catalog stress tests, and literature comparison. The criteria are applied automatically by the pipeline; no human decision enters after the criteria are specified.
 </p>
 
 <p>
  Application to the current dataset:</p>
 <ul>
- <li><em>NEAR (1998):</em> S/N = 103.5 > 2; sign agreement (+13.46 mm/s vs +0.30 mm/s predicted at β<sub>A,ref</sub>). Passes both gates.</li>
- <li><em>Galileo 1990:</em> S/N = 49 > 2; sign agreement (+3.92 mm/s vs +0.03 mm/s predicted at β<sub>A,ref</sub>). Passes both gates.</li>
- <li><em>Rosetta 2005:</em> S/N = 60 > 2; sign agreement (+1.80 mm/s vs +0.03 mm/s predicted at β<sub>A,ref</sub>). Passes both gates.</li>
- <li><em>Cassini (1999):</em> S/N = 2.0 ≥ 2; passes sign agreement at β<sub>A,ref</sub> on the re-transcribed catalogue (−2.00 mm/s observed vs a negative, near-zero predicted total, sign product > 0). The negative predicted total arises because Cassini's high perigee velocity (19.02 km/s > v_trans ≈ 16.8 km/s) places it on the template's mixed-regime branch, where the conformal-gradient term (−1.1×10<sup>−5</sup> mm/s) and disformal term (+5×10<sup>−7</sup> mm/s) nearly cancel. Because the reference prediction is numerically negligible, the closed-form β<sub>fit</sub> rescaling is formally divergent (β<sub>fitted</sub> ≈ 19 with an uncertainty of comparable size); Cassini enters the Step 008 pool and the Step 026 gated likelihood but contributes negligible weight to the pooled amplitude.</li>
- <li><em>Galileo 1992:</em> S/N = 4.6 > 2 on the re-transcribed catalogue (−4.60 ± 1.00 mm/s vs −0.007 mm/s predicted at β<sub>A,ref</sub>, sign agreement). Passes both gates; the prediction is negative but underpredicts the observed magnitude by an order, so the fit contributes a positive residual rather than an amplitude anchor.</li>
- <li><em>MESSENGER (2005):</em> S/N = 2.0 ≥ 2 (+0.02 ± 0.01 mm/s vs +6×10<sup>−8</sup> mm/s predicted at β<sub>A,ref</sub>, sign agreement). Passes both gates; the reference prediction is numerically zero, so its closed-form rescaling is formally divergent and contributes negligible weight.</li>
+ <li><em>NEAR (1998):</em> S/N = 103.5 > 2; sign agreement (+13.46 mm/s vs +0.147 mm/s predicted at $\beta_{A,{\rm ref}}$). Passes both gates.</li>
+ <li><em>Galileo 1990:</em> S/N = 49 > 2; sign agreement (+3.92 mm/s vs +0.03 mm/s predicted at $\beta_{A,{\rm ref}}$). Passes both gates.</li>
+ <li><em>Rosetta 2005:</em> S/N = 60 > 2; sign agreement (+1.80 mm/s vs +0.03 mm/s predicted at $\beta_{A,{\rm ref}}$). Passes both gates.</li>
+ <li><em>Cassini (1999):</em> S/N = 2.0 ≥ 2; passes sign agreement at $\beta_{A,{\rm ref}}$ on the re-transcribed catalogue (−2.00 mm/s observed vs a negative, near-zero predicted total, sign product > 0). The disformal excess reduces the magnitude of the negative gradient by about 4.5%. Near-symmetry suppression leaves a very small reference shift and a negligible weight in the pooled amplitude.</li>
+ <li><em>Galileo 1992:</em> S/N = 4.6 > 2 on the re-transcribed catalogue (−4.60 ± 1.00 mm/s vs −0.00789 mm/s predicted at $\beta_{A,{\rm ref}}$, sign agreement). Passes both gates; the prediction is negative but underpredicts the observed magnitude by an order, so the observed minus predicted residual is negative.</li>
+ <li><em>MESSENGER (2005):</em> S/N = 2.0 ≥ 2 (+0.02 ± 0.01 mm/s vs $+6\times 10^{-8}$ mm/s predicted at $\beta_{A,{\rm ref}}$, sign agreement). Passes both gates; the reference prediction is numerically zero, so its closed-form rescaling is formally divergent and contributes negligible weight.</li>
  <li><em>Rosetta 2007:</em> S/N = 0.4 &lt; 2 (+0.02 ± 0.05 mm/s). Fails the S/N gate. Excluded.</li>
  <li><em>Rosetta 2009:</em> S/N = 0 (Δv = 0.00 mm/s bound). Fails the S/N gate. Excluded.</li>
  <li><em>Juno (2013):</em> Δv = 0.00 mm/s. Fails S/N gate (S/N = 0). Excluded.</li>
@@ -228,11 +229,11 @@
 <div class="key-concept">
  <h4>Deterministic Factors</h4>
  <ul>
- <li>Trajectory geometry (G_traj): G_traj = exp(-(h - 300 km)/2000 km) × (1 + |cosδ_asym|)</li>
- <li>Clock-amplitude response factor (S_⊕): $S_\oplus = (R_\oplus - R_{\rm sol})/R_\oplus$ with $R_{\rm sol} \approx 4146$ km (UCD saturation radius; matches <code>CHARACTERISTIC_SUPPRESSION</code> in <code>scripts/utils/physics.py</code>)</li>
- <li>OD absorption (F_OD): Mission-specific fraction of injected TEP signal surviving standard OD processing. Step 039 withholds post-OD columns until Step 021 supplies defensible mission OD configuration data.</li>
- <li>Plasma factor (F_plasma): bounded heuristic envelope coefficient on IRI-derived densities, modulated by solar activity indices (F10.7 flux, Kp index); the stronger Debye attenuation ansatz is quarantined at S_plasma = 1 (Section 3.10)</li>
- <li>Disformal factor (F_disf): velocity-activated sign reversal of the response template for v > 16.8 km/s with negative asymmetry (phenomenological ansatz, §3.5)</li>
+ <li>Trajectory geometry ($G_{\rm traj}$): $G_{\rm traj} = \exp[-(h - 300\text{ km})/2000\text{ km}] \times (1 + |\cos\delta_{\rm asym}|)$</li>
+ <li>Clock-amplitude response factor ($S_\oplus$): $S_\oplus = (R_\oplus - R_{\rm sol})/R_\oplus$ with $R_{\rm sol} \approx 4146$ km (UCD saturation radius; matches <code>CHARACTERISTIC_SUPPRESSION</code> in <code>scripts/utils/physics.py</code>)</li>
+ <li>OD absorption ($F_{\rm OD}$): Mission-specific fraction of injected TEP signal surviving standard OD processing. Step 039 withholds post-OD columns until Step 021 supplies defensible mission OD configuration data.</li>
+ <li>Plasma factor ($F_{\rm plasma}$): bounded heuristic envelope coefficient on IRI-derived densities, modulated by solar activity indices (F10.7 flux, Kp index); the stronger Debye attenuation ansatz is quarantined at $S_{\rm plasma} = 1$ (Section 3.10)</li>
+ <li>Disformal factor ($F_{\rm disf}$): velocity-activated sign reversal of the response template for v > 16.8 km/s with negative asymmetry (phenomenological ansatz, §3.5)</li>
  </ul>
 </div>
 
@@ -243,8 +244,8 @@
 </p>
 
 <ol>
- <li>Beta scatter statistics. The raw span and log-standard deviation of fitted β<sub>fit</sub> are reported as descriptive statistics, with an explicit note that the Step 007 prediction already includes the geometry envelope, so residual scatter reflects genuine coupling heterogeneity or model incompleteness rather than unmodeled trajectory geometry.</li>
- <li>Full-catalog detection pattern. Across all n = 12 catalogued flybys, the Step 007 deterministic prediction is classified against the published observation as true positive (predicted and observed detection), true negative (predicted and observed null), false negative, or false positive. This yields a classification accuracy that tests whether the model correctly identifies which flybys should show anomalies independent of the small fitted-β<sub>fit</sub> sample.</li>
+ <li>Beta scatter statistics. The raw span and log-standard deviation of fitted $\beta_{\rm fit}$ are reported as descriptive statistics, with an explicit note that the Step 007 prediction already includes the geometry envelope, so residual scatter reflects genuine coupling heterogeneity or model incompleteness rather than unmodeled trajectory geometry.</li>
+ <li>Full-catalog detection pattern. Across all n = 12 catalogued flybys, the Step 007 deterministic prediction is classified against the published observation as true positive (predicted and observed detection), true negative (predicted and observed null), false negative, or false positive. This yields a classification accuracy that tests whether the model correctly identifies which flybys should show anomalies independent of the small fitted-$\beta_{\rm fit}$ sample.</li>
  <li>Rank correlation. A Spearman rank correlation between predicted and observed anomaly magnitudes across the full catalog tests whether the model captures the relative ordering of anomaly sizes, again independent of the n = 6 β-fitting sample.</li>
 </ol>
 
@@ -268,12 +269,12 @@
  where:
 </p>
 <ul>
- <li>v_trans ≈ 16.8 km/s is the transition velocity (an empirical scale of the response template, see below)</li>
- <li>v_i is the flyby perigee velocity</li>
+ <li>$v_{\rm trans} \approx 16.8$ km/s is the transition velocity (an empirical scale of the response template, see below)</li>
+ <li>$v_i$ is the flyby perigee velocity</li>
  <li>p = 2 is the velocity exponent</li>
  <li>q = 1 is the gradient exponent</li>
- <li>∇φ_⊕ is the field-gradient excursion at Earth's surface</li>
- <li>∇φ_i is the field-gradient excursion at flyby altitude</li>
+ <li>$\nabla\phi_\oplus$ is the field-gradient excursion at Earth's surface</li>
+ <li>$\nabla\phi_i$ is the field-gradient excursion at flyby altitude</li>
  <li>sgn indicates aligned (positive) vs anti-aligned (negative) disformal response</li>
 </ul>
 
@@ -295,24 +296,12 @@
 <p>
  would produce a genuine velocity-dependent response at the scale where the
  disformal contribution becomes comparable to the conformal perturbation,
- $B(\phi)\,(\mathbf{v}\cdot\nabla\phi)^2/c^2 \sim A^2(\phi)-1$. Evaluated on
- the solved Earth profile under the canonical envelope
- $B(\phi)\propto B_0\varphi^2$, however, that balance is not realized at
- flyby velocities: the microscopic coefficient required is
- $B_0 \sim 1.6\times10^{18}$, exceeding both the calibrated Paper-0/28
- envelope normalization by $\sim 21$ orders of magnitude and the projected
- $10^{-19}$-fractional holonomy bound ($|B_0|\lesssim5\times10^{-8}$) by
- $\sim 26$ orders (Step 011 audit). Under the canonical action, therefore,
- no kilometre-per-second disformal transition exists, and flyby
- phenomenology at these velocities is conformal-sector — consistent with
- the fitted disformal amplitude of the hierarchical layer,
- $b_{\rm disf} = 0.026 \pm 0.043$, which is consistent with zero and is the
+ $B(\phi)\,(\mathbf{v}\cdot\nabla\phi)^2/c^2 \sim A^2(\phi)-1$. Evaluated on the solved Earth profile under the canonical envelope $B(\phi)\propto B_0\varphi^2$, however, that balance is not realized at flyby velocities: the microscopic coefficient required is $B_0 \sim 1.6\times10^{18}$, exceeding both the calibrated Paper-0/28 envelope normalization by $\sim 21$ orders of magnitude and the projected $10^{-19}$-fractional holonomy bound ($|B_0|\lesssim5\times10^{-8}$) by $\sim 26$ orders (Step 011 audit). Under the canonical action, therefore, no kilometre-per-second disformal transition exists, and flyby phenomenology at these velocities is conformal-sector — consistent with the fitted disformal amplitude of the hierarchical layer, $b_{\rm disf} = 0.027 \pm 0.031$, which is consistent with zero and is the
  expected outcome on the admissible branch (Section 4.2.2).
 </p>
 
 <p>
- The effective bookkeeping parameter $B_{\rm eff} = 4|\beta_A|R_\oplus/\lambda_T \approx
- 6.1$ is accordingly a template identity rather than a derived coefficient.
+ The effective bookkeeping parameter $B_{\rm eff} = 4|\beta_A|R_\oplus/\lambda_T \approx 6.1$ is accordingly a template identity rather than a derived coefficient.
  Writing $B_{\rm eff}\equiv (A^2-1)/(v_{\rm trans}/c)^2$ defines it through
  the balance condition itself, so inserting it back into the balance
  returns the assumed scale; it is not an action-level or shell-averaged
@@ -326,33 +315,19 @@
 </div>
 
 <p>
- where $\epsilon_\phi \equiv |\nabla\phi_\oplus|\,\lambda_T/M_{\rm
- Pl}$ is the dimensionless field excursion across one relaxation length of
- the screened profile (the Helmholtz solution of $\nabla^2\phi -
- \lambda_T^{-2}\phi = -(\beta_A/M_{\rm Pl})\rho$ for the
+ where $\epsilon_\phi \equiv |\nabla\phi_\oplus|\,\lambda_T/M_{\rm Pl}$ is the dimensionless field excursion across one relaxation length of
+ the screened profile (the Helmholtz solution of $\nabla^2\phi - \lambda_T^{-2}\phi = -(\beta_A/M_{\rm Pl})\rho$ for the
  uniform-sphere source), is retained here only as a dimensional anchor.
- Evaluated at the UCD-pinned surface combination $\epsilon_\phi =
- |\beta_A|\rho_T\lambda_T^2/M_{\rm Pl}^2 \approx 6.6\times10^{-9}$
- (the field pinned at the saturation-density source inside $R_{\rm sol}$;
- the documented $\pm40\%$ GNSS uncertainty on $\rho_T$ spans $\epsilon_\phi
- \approx (4.0\text{--}9.2)\times10^{-9}$), the combination evaluates to
- $14\text{--}16.5$ km/s, numerically bracketing the $16.8$ km/s template
- value used below (Step 011 audit). This proximity — the geometric
- combination of the clock-offset velocity $c\sqrt{2\epsilon_\phi}$ diluted
- by the layer aspect ratio $\sqrt{\lambda_T/4R_\oplus}$ — is
- recorded as a consistency observation that motivates the template scale;
- it is not a derivation, and no claim of a field-theoretic transition is
- made. The UCD-derived characteristic suppression $S_\oplus = (R_\oplus -
+ Evaluated at the UCD-pinned surface combination $\epsilon_\phi = |\beta_A|\rho_T\lambda_T^2/M_{\rm Pl}^2 \approx 6.6\times10^{-9}$
+ (the field pinned at the saturation-density source inside $R_{\rm sol}$; the documented $\pm40\%$ GNSS uncertainty on $\rho_T$ spans $\epsilon_\phi \approx (4.0\text{–}9.2)\times10^{-9}$), the combination evaluates to
+ $14\text{–}16.5$ km/s, numerically bracketing the $16.8$ km/s template value used below (Step 011 audit). This proximity — the geometric combination of the clock-offset velocity $c\sqrt{2\epsilon_\phi}$ diluted by the layer aspect ratio $\sqrt{\lambda_T/4R_\oplus}$ — is recorded as a consistency observation that motivates the template scale; it is not a derivation, and no claim of a field-theoretic transition is made. The UCD-derived characteristic suppression $S_\oplus = (R_\oplus -
  R_{\rm sol})/R_\oplus \approx 0.35$ is connected to the same field solution
  through the surface-to-transition geometry and continues to supply the
  amplitude prior (Step 010).
 </p>
 
 <p>
- Within the template, $v_{\rm trans}$ therefore marks the empirical scale
- separating the velocity-suppressed and velocity-unsaturated response
- regimes of the fitted envelope. Cassini's high perigee velocity (19.02
- km/s $> v_{\rm trans}$) places it on the velocity-activated branch of the
+ Within the template, $v_{\rm trans}$ therefore marks the empirical scale separating the velocity-suppressed and velocity-unsaturated response regimes of the fitted envelope. Cassini's high perigee velocity (19.02 km/s $> v_{\rm trans}$) places it on the velocity-activated branch of the
  template; the physical anomaly mechanism claimed in this paper remains the
  clock-sector channel (Section 4.6.3a), and the regime labels below are
  phenomenological descriptors of the fitted response, not statements about
@@ -385,15 +360,15 @@
  <li>Field amplitude excursion $d\phi/dr = (\Delta\phi / \lambda_T)\, e^{-h/\lambda_T}$: the clock-sector response strength at perigee altitude $h$, decaying exponentially with the GNSS-established relaxation length. Lower flybys experience stronger field excursions.</li>
  <li>Perigee dwell time $r_p / v_p$: the effective duration of the close encounter. Slower, lower flybys accumulate larger proper-time offsets.</li>
  <li>$J_2$ oblateness $J_2 (R_\oplus/r_p)^2$: the non-radial component of the offset arising from Earth's oblateness. The radial component is absorbed into the orbit determination program's estimate of $GM$; only the non-radial residual produces an apparent net velocity change.</li>
- <li>Trajectory asymmetry $\cos\delta_{\rm in} - \cos\delta_{\rm out}$: the difference in approach and departure $v_\infty$ declinations (from Anderson et al. (2008)). This factor determines how asymmetrically the spacecraft samples the oblate field. For symmetric trajectories ($\delta_{\rm in} \approx \delta_{\rm out}$), the non-radial impulse cancels and the predicted anomaly vanishes—correctly predicting null results for flybys such as Galileo 1992 and MESSENGER.</li>
+ <li>Trajectory asymmetry $\cos\delta_{\rm in} - \cos\delta_{\rm out}$: the difference in approach and departure $v_\infty$ declinations (from Anderson et al. (2008)). This factor determines how asymmetrically the spacecraft samples the oblate field. For symmetric trajectories ($\delta_{\rm in} \approx \delta_{\rm out}$), the non-radial impulse cancels and the predicted anomaly vanishes—correctly predicting null results for flybys such as MESSENGER, Rosetta 2007, and Rosetta 2009.</li>
 </ol>
 
 <h2>3.6 Robust Bayesian Fitting</h2>
 
  <p>
  The primary Step 008 coupling estimate is an inverse-variance scaling fit on
- the sign-gated detections, and the Step 026 model-comparison layer uses
- Gaussian weighted least-squares likelihoods. A Student's t-distribution
+ the six S/N-qualified entries, and the Step 026 model-comparison layer uses
+ Gaussian likelihoods with the variance updated at each trial. A Student's t-distribution
  likelihood with degrees of freedom $\nu = 3$ is used only in the auxiliary
  robust Bayesian/hierarchical checks, where it tests whether the conclusions
  are sensitive to outlier treatment in the small sample.
@@ -444,7 +419,7 @@
 </div>
 
 <p>
- The NEAR detection dominates the pooled estimate through its fitted-$\beta$ uncertainty ($\sigma_\beta \approx 2.3\times10^{-5}$, versus $4.9\times10^{-5}$ for Rosetta 2005, $2.4\times10^{-4}$ for Galileo 1990, and formally divergent values for the near-zero-prediction members).
+ NEAR and Rosetta 2005 dominate the pooled estimate through their fitted-$\beta_{\rm fit}$ uncertainties ($\sigma_\beta = 8.85\times10^{-5}$ and $9.35\times10^{-5}$, supplying 50.5% and 45.3% of the inverse-variance weight, versus $3.10\times10^{-4}$ for Galileo 1990, $1.27\times10^{-2}$ for Galileo 1992, and formally divergent uncertainties for the near-zero-prediction Cassini and MESSENGER members).
 </p>
 
 <p>
@@ -465,7 +440,7 @@
 
  <p>An $I^2 > 75\%$ indicates extreme heterogeneity, justifying uncertainty inflation by $\sqrt{Q/(n-1)}$ to account for model scatter beyond measurement error.</p>
 
- <p>Robustness verification: Step 008 parametric bootstrap ($10^4$ draws) yields median $\beta \approx 4.77 \times 10^{-3}$ with 95% interval $[4.42 \times 10^{-3},\,1.47 \times 10^{-2}]$, and leave-one-out recomputations $5.88 \times 10^{-3}$ (without NEAR), $4.58 \times 10^{-3}$ (without Galileo 1990), and $4.64 \times 10^{-3}$ (without Rosetta 2005). The stability coefficient $\approx 0.092$ is below the 0.5 robustness guideline, indicating moderate leave-one-out stability on the gated trio.</p>
+ <p>Robustness verification: Step 008 parametric bootstrap ($10^4$ draws) yields median $\beta \approx 7.84 \times 10^{-3}$ with 95% interval $[5.58 \times 10^{-3},\,1.55 \times 10^{-2}]$, and leave-one-out recomputations $6.41 \times 10^{-3}$ (without NEAR), $7.48 \times 10^{-3}$ (without Galileo 1990), and $9.62 \times 10^{-3}$ (without Rosetta 2005). The stability coefficient $\approx 0.121$ is below the 0.5 robustness guideline, indicating moderate leave-one-out stability across the six-member gated ensemble.</p>
 
  <ol>
  <li><em>Smooth bootstrap ($n = 10\,000$):</em> Resampling with replacement combined with Gaussian noise injection validates the weighted mean distribution and provides confidence intervals.</li>
@@ -514,7 +489,7 @@
  <li>Fit only initial state and solar radiation pressure coefficient</li>
 </ul>
 
-<p>This minimal approach would preserve TEP signals while still providing adequate orbit determination for anomaly extraction. Where the pipeline reports perigee-window statistics from sequential pairwise Doppler differences (Steps 006 and 030), those quantities are explicitly <em>not</em> commensurate with published post-OD $\Delta v$ anomalies unless a batch OD residual chain is bound; model comparison for the flyby ensemble (Step 026) uses a fractional misspecification floor as the headline likelihood. Each signal-bearing model carries a per-flyby systematic uncertainty $\sigma_{{\rm sys},i} = CV_\beta\,|\hat y_i|$, where $CV_\beta = \tau/\bar\beta \approx 0.47$ is the measured between-flyby amplitude heterogeneity (DerSimonian–Laird $\tau \approx 2.23\times10^{-3}$ on the Step 008 scale factors; $\bar\beta \approx 4.74\times10^{-3}$) and $\hat y_i$ is the model's own fitted prediction, iterated to a fixed point. The floor is dimensionless and therefore invariant under the arbitrary reference-amplitude anchor $\beta_{\rm ref}$ — a property the earlier constant geometry-spread floor lacked, since the spread of predictions evaluated at $\beta_{\rm ref}$ rescales with that anchor and can alter the model ordering without any change to the data. The Null model predicts zero signal and accordingly receives no floor: its published uncertainties are taken at face value, so the large anomaly detections penalize it directly. Per-flyby floors under the fitted models span $\approx 0$–$14$ mm/s, concentrated where a model claims a large signal. The former constant geometry-spread floor and a published-uncertainties-only block ($\sigma_{\rm sys} = 0$) are retained as labelled sensitivity analyses together with a constant-floor sweep, not the primary evidence claim.</p>
+<p>This minimal approach would preserve TEP signals while still providing adequate orbit determination for anomaly extraction. Where the pipeline reports perigee-window statistics from sequential pairwise Doppler differences (Steps 006 and 030), those quantities are explicitly <em>not</em> commensurate with published post-OD $\Delta v$ anomalies unless a batch OD residual chain is bound; model comparison for the flyby ensemble (Step 026) uses a fractional misspecification floor as the headline likelihood. Each signal-bearing model has variance $V_i=\sigma_i^2+(CV_\beta \hat y_i)^2$. Step 026 estimates $CV_\beta=\tau/\lvert\bar\beta\rvert$ from the restricted-template amplitude ratios by the DerSimonian–Laird method, using the inverse-variance mean in the denominator. The fractional scatter is 1.730 for nine rows and 0.408 for six. We hold this empirical coefficient fixed within each fit and minimize $\sum_i[\ln(2\pi V_i)+(y_i-\hat y_i)^2/V_i]/2$, updating the variance at every trial. The flexible design fits the gradient coefficient, the disformal coefficient and a constant jointly, with positive gradient amplitude and unconstrained disformal sign. Multiple starting points include full-rank three-row interpolations. Each leave-one-out fold re-estimates the scatter and coefficients on the training rows before scoring the omitted observation. All predictions use the same precomputed geometry templates. The zero model receives no fractional scatter, making its score sensitive to small quoted errors. For the shared additive comparison, we estimate a single dispersion from observed shifts by the same random-effects method and add its variance to each observational variance. Both comparisons refit scatter on the training rows in each spacecraft fold.</p>
 
 <h2>3.9 PPN Constraints and Cassini Solar Conjunction</h2>
 
@@ -564,7 +539,7 @@
  <h2>3.10 Plasma Modulation</h2>
 
  <p>
- The Cassini flyby exhibits a near-cancellation regime where the conformal-gradient term is negative (−5.6×10<sup>−5</sup> mm/s) and the disformal term is positive (+2.5×10<sup>−6</sup> mm/s), yielding a numerically negligible negative total (−5.3×10<sup>−5</sup> mm/s) at the reference coupling. The historical sign mismatch was a catalogue transcription artifact: the primary-source anomaly is itself negative (−2 ± 1 mm/s, Anderson et al. 2008), so the predicted sign agrees and the residual gap is one of magnitude — corrected in the present re-transcribed catalogue. Plasma-dependent attenuation is treated as a secondary modulation effect.
+ The Cassini flyby exhibits a near-cancellation regime where the conformal-gradient term is negative ($-1.16\times 10^{-5}$ mm/s) and the disformal excess is positive ($+5.27\times 10^{-7}$ mm/s), yielding a numerically negligible negative total ($-1.11\times 10^{-5}$ mm/s) at the reference coupling. The historical sign mismatch was a catalogue transcription artifact: the primary-source anomaly is itself negative (−2 ± 1 mm/s, Anderson et al. 2008), so the predicted sign agrees and the residual gap is one of magnitude — corrected in the present re-transcribed catalogue. Plasma-dependent attenuation is treated as a secondary modulation effect.
  </p>
 
  <p>
@@ -577,46 +552,9 @@ n_{\rm plasma}(h) = n_{\rm iono}(h) + n_{\rm mag}(h)\end{equation}
  </div>
 
  <p>
- where the ionospheric component is obtained from the International Reference Ionosphere (IRI) empirical model (Step 033), which provides continuous electron density profiles along spacecraft trajectories using historical F10.7 solar flux data. The IRI model replaces the Chapman layer approximation with real ionospheric data, improving accuracy for plasma environment reconstruction (Step 020). For theoretical reference, the Chapman layer model is:
+ Step 033 estimates the ionospheric density at each sampled position and time. Step 017 adds the magnetospheric contribution at the catalogue altitude. In the primary response the resulting density enters only through the bounded factor $(1+n_e/5000)^{-0.3}$. This empirical prescription gives 0.431 for NEAR, 0.506 for Galileo 1990, 0.203 for Galileo 1992 and 0.494 for Juno. The factor is positive throughout, so it can alter the relative amplitudes and the fitted coefficient without reversing the gradient sign.
  </p>
-
- <div class="equation">
- \begin{equation}
-n_{\rm iono}(h) = n_{\rm max} \exp\left[0.5\left(1 - \frac{h - h_{\rm max}}{H_{\rm scale}} - e^{-(h-h_{\rm max})/H_{\rm scale}}\right)\right]\end{equation}
- </div>
-
- <p>
- with $h_{\rm max} = 300$ km, $H_{\rm scale} = 50$ km, and $n_{\rm max} = 10^6$ cm$^{-3}$ (solar maximum). The magnetospheric component scales with L-shell as $n_{\rm mag} \propto L^{-4}$.
- </p>
-
- <p>
- A Debye-like plasma attenuation ansatz is used as a phenomenological proxy for ionospheric screening:
- </p>
-
- <div class="equation">
- \begin{equation}
-S_{\rm plasma} = \exp\left(-\frac{n_e}{n_{\rm ref}}\right)\end{equation}
- </div>
-
- <p>
- where $n_e$ is the electron density in cm$^{-3}$ and $n_{\rm ref} = 10^4$ cm$^{-3}$ is a reference density. Plasma attenuation is retained only as a heuristic sensitivity layer; the primary TEP prediction uses $S_{\rm plasma} = 1$, so the headline result does not depend on the phenomenological plasma ansatz.
- </p>
-
- <p>
- Plasma attenuation does not cause sign reversal—it only modulates the magnitude of the scalar field. The primary mechanism for sign reversal is disformal coupling (Section 3.5), which produces velocity-dependent effects for high-velocity anti-aligned trajectories.
- </p>
-
- <p>
- Solar activity data for plasma density estimation are obtained from documented historical records: F10.7 solar flux from NOAA/SWPC and the Kp geomagnetic index from the GFZ German Research Centre for Geosciences. The current implementation uses continuous International Reference Ionosphere (IRI) model electron density data fetched for the exact historical trajectories of each flyby (Step 033) and ingested by the plasma environment reconstruction step (Step 020). The IRI model is a well-validated empirical model based on decades of ionospheric measurements. Step 033 is configured so its mission keys mirror the cached JPL Horizons trees under <code>data/raw/jpl_horizons/&lt;mission&gt;</code>, and the Step 017 lookup table (<code>iri_mission_map</code>) maps catalogue names to those keys; together this prevents a silent plasma-path gap for a flyby that already has a reconstructed Horizons arc.
- </p>
-
- <p>
- The IRI electron density and computed phenomenological screening factor at perigee show that the ansatz predicts stronger attenuation at lower altitudes (higher plasma density), which is physically intuitive. Rosetta 2007 at 5430 km has the weakest attenuation ($S_{\rm plasma} \approx 0.96$) because it samples the most tenuous plasma environment, while NEAR at 539 km has the strongest ($S_{\rm plasma} \approx 1.3 \times 10^{-6}$) due to the dense F-region ionosphere.
- </p>
-
- <p>
- Because the Debye ansatz is phenomenological and not derived from the TEP action, the primary predictions in Table 3 use $S_{\rm plasma} = 1$ (no plasma suppression): the ansatz is computed and recorded for every flyby but is never applied to a prediction. Applying it literally would suppress NEAR’s predicted anomaly to $\sim 5 \times 10^{-6}$ mm/s, far below the observed 13.46 mm/s and inconsistent with the detection. A weaker, bounded power-law plasma factor $f_{\rm plasma} = (1 + \rho/\rho_{\rm crit})^{-0.3}$ on IRI-derived perigee densities is distinct from the quarantined ansatz: it remains an active nominal coefficient inside the Step 007 deterministic geometry envelope — one of the seven documented heuristic knobs carrying the machine-checked $\pm 50\%$ stress band (Steps 007, 041) — contributing modulation factors of 0.19–1.00 across the catalogue and 0.18–0.91 on the gated ensemble. It is carried explicitly as a template-layer coefficient, not as an action-derived scalar–plasma coupling, whose derivation remains an open refinement.
- </p>
+ <p>For comparison Step 017 stores $\exp(-n_e/n_{\rm ref})$, using the median of the 12 profile maxima as the reference density. The exponential would attenuate NEAR by a factor of $2.86\times10^{-9}$. It and the separate plasma sign diagnostic are excluded from the fitted shifts. Step 026b repeats the fits with the bounded factor set to unity.</p>
 
  <h2>3.11 UCD-Motivated Temporal Topology Derivation</h2>
 

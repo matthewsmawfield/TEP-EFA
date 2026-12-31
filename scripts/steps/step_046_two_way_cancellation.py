@@ -118,7 +118,7 @@ TURNAROUND_RATIO = 240.0 / 221.0   # standard DSN coherent ratio (~1.08597)
 TRANSPONDER_DELAY_S = 1.0e-6       # representative coherent group delay
 FD_STEP_S = 2.0                    # central-difference step for dt/dt_r
 
-# Per-mission literature-based link ledger (Section 5.2 / Table 11).
+# Per-mission literature-based link ledger (Section 5.2 / Table 13).
 # Published mission accounts and coherent-transponder tracking practice
 # motivate these assignments; raw encounter-specific links have not been
 # independently verified for every row. A coherent three-way link (different
@@ -180,7 +180,7 @@ CATALOGUE_LINK_CLASSIFICATION = {
         "measured_value_mm_s": 0.00,
         "link_class": "coherent two-way DSN Doppler (X/Ka band)",
         "carries_clock_term": False,
-        "source": "Aksenov & Tuchin (2020)",
+        "source": "Thompson et al. (2014)",
     },
     "Stardust": {
         "measured_value_mm_s": None,
@@ -531,7 +531,7 @@ def main():
         "catalogue_link_classification": {
             "audit": "Literature-based per-mission link-class ledger for the "
                      "published flyby anomaly catalogue (Section 5.2, "
-                     "Table 11); encounter-specific tracking modes are not "
+                     "Table 13); encounter-specific tracking modes are not "
                      "verified from raw telemetry for every row.",
             "basis": "The listed source papers and standard coherent transponder "
                      "tracking practice motivate the assigned classes. "

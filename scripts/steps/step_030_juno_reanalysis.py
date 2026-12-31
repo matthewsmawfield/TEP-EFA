@@ -5,7 +5,7 @@ This step implements a raw-archive check by:
 1. Downloading raw TRK-2-25 (ATDF) data from NASA PDS for Juno 2013 Earth flyby
 2. Building a Doppler **pairwise-difference residual proxy** (not orbit determination)
 3. Summarizing values in a ±2 h perigee window
-4. Comparing to a TEP-predicted +2.25 mm/s scale and a ±0.08 mm/s decision threshold
+4. Comparing to the Step 039 scale and a ±0.08 mm/s decision threshold
 
 On successful TRK processing, exports ``data/time_resolved_flyby_residuals/Juno.json``
 for Step 042 when the pairwise proxy is Doppler-derived **mm/s**; archives full rows to
@@ -46,7 +46,7 @@ The perigee-window statistic is a **pairwise Doppler difference** proxy
 Status values ``JUNO_PAIRWISE_PROXY_BELOW_0p08_MM_S_GATE`` /
 ``JUNO_PAIRWISE_PROXY_ABOVE_0p08_MM_S_GATE`` compare |mean proxy| only to
 the fixed 0.08 mm/s operational gate used historically in this repository.
-They are **not** commensurate with literature minimal-OD Δv at the +2.25 mm/s
+They are **not** commensurate with literature minimal-OD Δv at the Step 039
 TEP reference scale; OD-class adjudication requires MONTE / ODP-class residuals.
 
 Data Source: NASA PDS Radio Science Node
@@ -144,7 +144,6 @@ class JunoDSNReanalysis:
     ANALYSIS_WINDOW_HOURS = 48  # ±24 hours around perigee
     
     # TEP predictions
-    TEP_PREDICTED_SIGNAL = 2.25  # mm/s at global β̄
     FALSIFICATION_THRESHOLD = 0.08  # mm/s at 95% confidence
     
     def __init__(self):
@@ -154,6 +153,12 @@ class JunoDSNReanalysis:
         self.data_dir.mkdir(parents=True, exist_ok=True)
         self.results_dir.mkdir(parents=True, exist_ok=True)
         
+        table = json.loads((self.results_dir / "step039_flyby_prediction_table.json").read_text())
+        juno = next(row for row in table["rows"] if row["flyby"] == "Juno")
+        self.prediction_table, self.juno_prediction = table, juno
+        self.TEP_PREDICTED_SIGNAL = float(juno["raw_tep_prediction_mm_s"])
+        self.perigee = json.loads((self.results_dir / "step007_tep_predictions.json").read_text())["predictions"]["Juno"]["perigee"]
+
         # Track downloaded/processed data
         self.raw_files = []
         self.doppler_data = []
@@ -305,6 +310,7 @@ class JunoDSNReanalysis:
                     "not TRK Doppler or empirical-acceleration OD."
                 )
 
+        table, juno = self.prediction_table, self.juno_prediction
         return {
             "tier_I_literature_geometry": {
                 "status": "complete",
@@ -316,10 +322,9 @@ class JunoDSNReanalysis:
             },
             "tier_II_uncertainty_aware_null": {
                 "status": "complete_for_juno",
-                "step039_juno": (
-                    "deterministic fixed-amplitude warning at pooled β; "
-                    "uncertainty-aware raw layer: true_null when random-effects scatter propagated"
-                ),
+                "step039_juno": juno["raw_classification_uncertainty_aware"],
+                "raw_classification": juno["raw_classification"],
+                "uncertainty_model": table["metadata"]["beta_prediction_uncertainty_model"],
             },
             "tier_III_perigee_trk_minimal_od_mm_s": {
                 "status": tier_iii_status,
@@ -330,10 +335,9 @@ class JunoDSNReanalysis:
                 "detail": tier_iii_detail,
             },
             "horizons_public_ephemeris_stress_test": horizons_note,
-            "od_absorption_not_required_for_juno_null": (
-                "Step 039 classifies Juno as uncertainty-aware compatible with zero at "
-                "random-effects amplitude scatter; OD-absorption is an unvalidated conjecture "
-                "(Step 021 withholds F_OD; Step 012 synthetic quarantined)."
+            "od_absorption_status": (
+                "The raw comparison precedes orbit determination. No mission-specific "
+                "recovery fraction is established by this classification."
             ),
         }
 
@@ -1249,11 +1253,7 @@ class JunoDSNReanalysis:
                 'measured_velocity_mm_s': float(measured_v),
                 'predicted_velocity_mm_s': self.TEP_PREDICTED_SIGNAL,
                 'z_score': float(z_score),
-                'agreement_with_od_scale_prediction': (
-                    'Comparable magnitude'
-                    if abs(abs(measured_v) - abs(self.TEP_PREDICTED_SIGNAL)) < 1.0
-                    else 'Not comparable (proxy ≠ OD residual)'
-                ),
+                'agreement_with_od_scale_prediction': 'Unassessed (proxy ≠ OD residual)',
                 'claims_tep_od_scale_falsified': False,
                 'commensurate_with_literature_delta_v_mm_s': False,
             }
@@ -1263,8 +1263,8 @@ class JunoDSNReanalysis:
     def compute_matched_filter_tep_template(
         self,
         residuals: list[dict],
-        perigee_altitude_km: float = 817.0,
-        perigee_velocity_km_s: float = 14.79,
+        perigee_altitude_km: float | None = None,
+        perigee_velocity_km_s: float | None = None,
         lambda_tep_km: float = 4000.0,
         earth_radius_km: float = 6371.0,
     ) -> dict:
@@ -1328,6 +1328,10 @@ class JunoDSNReanalysis:
         t_win = times_arr[mask]
         v_win = values_arr[mask]
 
+        if perigee_altitude_km is None:
+            perigee_altitude_km = self.perigee["altitude_km"]
+        if perigee_velocity_km_s is None:
+            perigee_velocity_km_s = self.perigee["velocity_km_s"]
         # --- Build Gaussian TEP template ---
         r_p_m = (earth_radius_km + perigee_altitude_km) * 1000.0
         lambda_m = lambda_tep_km * 1000.0
@@ -1597,7 +1601,7 @@ class JunoDSNReanalysis:
         self.logger.info("REQUIREMENT: REAL DSN DATA ONLY - NO SYNTHETIC SUBSTITUTES")
         self.logger.info("="*70)
         self.logger.info("Pairwise-Doppler proxy gate: ±0.08 mm/s on |mean proxy| (not OD-scale Δv).")
-        self.logger.info("TEP reference scale +2.25 mm/s is not commensurate with this proxy without OD binding.")
+        self.logger.info(f"TEP reference scale {self.TEP_PREDICTED_SIGNAL:+.3f} mm/s is not commensurate with this proxy without OD binding.")
         self.logger.info("="*70)
         
         # Step 1: Query PDS inventory
@@ -1632,6 +1636,9 @@ class JunoDSNReanalysis:
 
             payload = {
                 "status": "no_perigee_window_trk",
+                "reference_geometry": self.perigee,
+                "raw_reference_mm_s": self.TEP_PREDICTED_SIGNAL,
+                "raw_classification": self.juno_prediction["raw_classification_uncertainty_aware"],
                 "reason": "PERIGEE_WINDOW_TRK_REQUIRED",
                 "message": "No NJPL archive on disk overlaps the 2013 Earth-flyby window",
                 "resolution": "Manual perigee-window ingest from NASA PDS (see DOWNLOAD_INSTRUCTIONS.txt)",

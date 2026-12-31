@@ -5,7 +5,7 @@ Step 039: Per-Flyby Post-OD Prediction and Classification Table
 Computes a rigorous classification table for all 12 flybys using:
   1. Step 007 raw TEP predictions (at reference beta = 1e-4)
   2. Step 008 inverse-variance pooled beta (sign-gated restricted tier), with
-     random-effects scatter used for prediction uncertainty when available
+     Birge-scaled standard error used for the pooled diagnostic
   3. Step 021 OD survival factors (F_OD), emitted only when mission-specific
      OD configuration data provide defensible values
   4. Algorithmic raw-layer classification logic with falsifiability criterion
@@ -168,6 +168,8 @@ def compute_full_catalog_raw_likelihood(rows):
                 "observed": float(observed),
                 "raw_prediction": float(raw),
                 "sigma_total": sigma_total,
+                "sigma_obs": float(sigma_obs),
+                "signed_shift": float(np.copysign(sigma_raw, raw)),
                 "tep_residual": float(observed - raw),
                 "null_residual": float(observed),
             }
@@ -181,11 +183,21 @@ def compute_full_catalog_raw_likelihood(rows):
     chi2_null = sum((row["null_residual"] / row["sigma_total"]) ** 2 for row in included)
     chi2_tep = sum((row["tep_residual"] / row["sigma_total"]) ** 2 for row in included)
 
+    # A single pooled beta moves every prediction together, with its sign.
+    # Apply identical covariance to both residual vectors as a sensitivity check.
+    shifts = np.array([r["signed_shift"] for r in included])
+    covariance = np.diag([r["sigma_obs"]**2 for r in included]) + np.outer(shifts, shifts)
+    def joint_chi2(key):
+        residual = np.array([r[key] for r in included])
+        return float(residual @ np.linalg.solve(covariance, residual))
+    shared_null, shared_tep = joint_chi2("null_residual"), joint_chi2("tep_residual")
     return {
+        "shared_beta_sensitivity": {"chi2_null": shared_null, "chi2_tep": shared_tep,
+                                    "delta_log_score": (shared_null - shared_tep)/2},
         "description": (
             "Raw fixed-amplitude (Step 008 pooled beta) full-catalog stress test over published rows with "
-            "explicit raw TEP predictions; excludes geometry-unavailable Rosetta 2009 "
-            "and no-public-report flybys."
+            "explicit raw TEP predictions including Rosetta 2009; excludes unobserved rows "
+            "without a published value."
         ),
         "n_rows": len(included),
         "included_flybys": [row["flyby"] for row in included],
@@ -198,7 +210,7 @@ def compute_full_catalog_raw_likelihood(rows):
         "notes": [
             "This is a raw-layer stress test, not a post-OD mission likelihood.",
             "Juno and Cassini remain explicit stress cases in this likelihood.",
-            "Prediction uncertainty is propagated from Step 008; random-effects amplitude scatter is used when available."
+            "Prediction uncertainty is propagated from Step 008; Birge-scaled marginal errors define a diagonal sensitivity score."
         ],
         "per_flyby": included,
     }
@@ -225,12 +237,8 @@ def main():
     beta_stats = step008["overall_analysis"]["beta_statistics"]
     beta_weighted = beta_stats["weighted_mean"]
     beta_formal_uncertainty = beta_stats["weighted_uncertainty"]
-    beta_uncertainty = beta_stats.get("random_effects_uncertainty", beta_formal_uncertainty)
-    beta_uncertainty_model = (
-        "random_effects_uncertainty"
-        if beta_stats.get("random_effects_uncertainty") is not None
-        else "weighted_uncertainty"
-    )
+    beta_uncertainty_model = "inflated_uncertainty"
+    beta_uncertainty = beta_stats[beta_uncertainty_model]
     beta_initial = 1e-4
 
     # Canonical linear scaling (β-independent excursion normalization)
@@ -372,8 +380,8 @@ def main():
                 "cos_asymmetry": cos_asym,
                 "observed_dv_mm_s": observed,
                 "observed_sigma_mm_s": sigma,
-                "raw_tep_prediction_mm_s": round(dv_raw, 3) if dv_raw is not None else None,
-                "raw_tep_uncertainty_mm_s": round(sigma_raw, 3) if sigma_raw is not None else None,
+                "raw_tep_prediction_mm_s": float(dv_raw) if dv_raw is not None else None,
+                "raw_tep_uncertainty_mm_s": float(sigma_raw) if sigma_raw is not None else None,
                 "pooled_beta_residual_mm_s": pooled_beta_residual,
                 "raw_classification": raw_classification,
                 "raw_classification_uncertainty_aware": raw_classification_uncertainty_aware,
@@ -464,7 +472,7 @@ def main():
                 "F_OD from real OD configuration data. Raw pooled-amplitude classification "
                 "uses the Step 008 inverse-variance mean scaled prediction without OD survival factors."
             ),
-            "geometry_envelope": "step007 v5.4 deterministic multipole/plasma/symmetry envelope",
+            "geometry_envelope": "step007 v5.5 deterministic multipole/plasma/symmetry envelope",
         },
         "falsifiability_criterion": {
             "description": (

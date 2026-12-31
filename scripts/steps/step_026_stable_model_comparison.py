@@ -49,8 +49,7 @@ where y_hat_i is each model's own fitted prediction and
 CV_beta = tau / beta_bar is the coefficient of variation of the measured
 between-flyby amplitude heterogeneity (DerSimonian–Laird tau on the
 per-flyby scale factors, computed in _amplitude_heterogeneity_cv). Each
-signal-bearing model is iterated to a fixed point: prediction -> floor ->
-refit -> floor, until convergence.
+signal-bearing model is optimized including the variance normalization.
 
 Rationale: the earlier constant geometry-spread floor
 (sigma_geom = std of reference-scale predictions at beta_ref = 1e-4) was
@@ -382,8 +381,7 @@ class StableModelComparison:
         b_disf allows the disformal amplitude to vary independently (as a ratio),
         and offset captures residual modulation (plasma, OD, etc.).
         
-        Note: This is a non-linear model in β. For fitting, we use an iterative
-        approach: first fit the linear combination at a reference β, then optimize β.
+        The design is linear in scale, scale times b_disf, and offset.
         """
         sigma_extra = self._sigma_sys_vec(sigma_sys, len(flybys))
         log_like = 0.0
@@ -395,50 +393,62 @@ class StableModelComparison:
             log_like += self._gauss_loglike(residual, sigma_total)
         return log_like
 
-    def fit_tep_flexible(self, flybys, sigma_sys=0.0):
-        """
-        Fit TEP flexible with linear (canonical) beta scaling.
-        
-        Strategy: For a given β, the model is linear in (b_disf, offset) with
-        design matrix columns (scale*dv_disf_base, 1.0). We iterate over β to
-        find the global optimum.
-        """
-        from scipy.optimize import minimize_scalar
-        sigma_extra = self._sigma_sys_vec(sigma_sys, len(flybys))
+    @staticmethod
+    def _fit_design(design, obs, sigma, cv, positive=True, nonnegative_second=False):
+        """Optimize the normalized Gaussian density including prediction-dependent variance."""
+        from scipy.optimize import minimize, lsq_linear
+        X = np.asarray(design, dtype=float)
+        norm = np.linalg.norm(X / sigma[:, None], axis=0)
+        norm[norm == 0] = 1.
+        Z = X / norm
+        lower = np.full(X.shape[1], -np.inf)
+        if positive:
+            lower[0] = 1e-8 * norm[0]
+        if nonnegative_second:
+            lower[1] = 0.0
+        wls = lsq_linear(Z / sigma[:, None], obs / sigma, bounds=(lower, np.inf))
+        if not wls.success:
+            raise RuntimeError(wls.message)
 
-        def _neg_loglike_at_beta(log_beta):
-            beta = np.exp(log_beta)
-            scale = beta / 1e-4
-            # Linear least squares for b_disf and offset at fixed beta
-            X = np.array([[scale * fb['dv_disf_base'], 1.0] for fb in flybys])
-            y = np.array([fb['dv_obs'] - scale * fb['dv_grad_base'] for fb in flybys])
-            w = np.array([1.0 / (fb['dv_unc']**2 + sigma_extra[i]**2) for i, fb in enumerate(flybys)])
-            W = np.diag(w)
-            
-            try:
-                beta_hat = np.linalg.lstsq(X.T @ W @ X, X.T @ W @ y, rcond=None)[0]
-                b_disf_fit, offset_fit = beta_hat[0], beta_hat[1]
-            except (np.linalg.LinAlgError, ValueError):
-                return 1e10
-            
-            log_like = self.log_likelihood_tep_flexible(flybys, beta, b_disf_fit, offset_fit, sigma_sys)
-            return -log_like
-        
-        # Optimize log_beta in a broad range around the step008 value
-        result = minimize_scalar(_neg_loglike_at_beta, bounds=(-12, -6), method='bounded')
-        beta_fit = np.exp(result.x)
-        
-        # Refit b_disf and offset at optimal beta
-        scale = beta_fit / 1e-4
-        X = np.array([[scale * fb['dv_disf_base'], 1.0] for fb in flybys])
-        y = np.array([fb['dv_obs'] - scale * fb['dv_grad_base'] for fb in flybys])
-        w = np.array([1.0 / (fb['dv_unc']**2 + sigma_extra[i]**2) for i, fb in enumerate(flybys)])
-        W = np.diag(w)
-        beta_hat = np.linalg.lstsq(X.T @ W @ X, X.T @ W @ y, rcond=None)[0]
-        b_disf_fit, offset_fit = beta_hat[0], beta_hat[1]
-        
-        log_like = self.log_likelihood_tep_flexible(flybys, beta_fit, b_disf_fit, offset_fit, sigma_sys)
-        return beta_fit, b_disf_fit, offset_fit, log_like
+        def objective(t):
+            mu = Z @ t
+            v = sigma**2 + (cv * mu)**2
+            r = mu - obs
+            value = 0.5 * np.sum(np.log(2*np.pi*v) + r**2/v)
+            grad = Z.T @ ((r + cv**2 * mu * (1 - r**2/v))/v)
+            return value, grad
+
+        if cv == 0:
+            return wls.x / norm
+        starts = [wls.x * f for f in (0.1, 1., 3.)]
+        if X.shape[1] > 1:
+            if X.shape[1] == 3:
+                starts.extend([np.array([wls.x[0], 0., v * norm[-1]]) for v in (-0.05, 0., 0.05)])
+            # Seed distinct modes by interpolating every identifiable subset.
+            from itertools import combinations
+            for subset in combinations(range(len(obs)), X.shape[1]):
+                idx = list(subset)
+                if np.linalg.cond(Z[idx]) < 1e9:
+                    start = np.linalg.solve(Z[idx], obs[idx])
+                    if start[0] > lower[0]:
+                        starts.append(start)
+        fits = [minimize(objective, np.maximum(x, lower), method="L-BFGS-B", jac=True,
+                         bounds=list(zip(lower, [None]*len(lower))),
+                         options={"ftol": 1e-14, "gtol": 1e-10, "maxiter": 2000})
+                for x in starts]
+        valid = [f for f in fits if f.success and np.isfinite(f.fun)]
+        if not valid:
+            raise RuntimeError("Fractional variance likelihood failed to converge")
+        return min(valid, key=lambda f: f.fun).x / norm
+
+    def fit_tep_flexible(self, flybys, sigma_sys=0.0):
+        """Fit scale, scale times disformal ratio, and offset by bounded linear LS."""
+        X = [[f['dv_grad_base'], f['dv_disf_base'], 1.] for f in flybys]
+        sigma = np.hypot([f['dv_unc'] for f in flybys], self._sigma_sys_vec(sigma_sys, len(flybys)))
+        obs = np.array([f['dv_obs'] for f in flybys])
+        x, y, offset = self._fit_design(X, obs, sigma, 0.)
+        params = (x*1e-4, y/x, offset)
+        return (*params, self.log_likelihood_tep_flexible(flybys, *params, sigma_sys))
 
     def log_likelihood_null(self, flybys, sigma_sys=0.0):
         """
@@ -901,6 +911,9 @@ class StableModelComparison:
         frac = self.fractional_floor_model_comparison(full_catalog_flybys)
         if frac is not None:
             result = frac
+            result["leave_one_out"] = self.fractional_leave_one_out(full_catalog_flybys)
+            result["leave_mission_out"] = self.fractional_leave_one_out(full_catalog_flybys, group_missions=True)
+            result["component_sensitivity"] = self.component_sensitivity(full_catalog_flybys)
             self.logger.info(
                 f"Headline systematic model: fractional misspecification floor "
                 f"(cv_amp = {frac['amplitude_heterogeneity']['cv_amp']:.3f}); "
@@ -970,6 +983,60 @@ class StableModelComparison:
 
         return result
 
+    def component_sensitivity(self, rows):
+        """Hold the scatter rule fixed while varying only the allowed response terms."""
+        cv = self._amplitude_heterogeneity_cv(rows)["cv_amp"]
+        obs, sigma, grad, disf, base = (np.asarray([r[k] for r in rows])
+            for k in ("dv_obs", "dv_unc", "dv_grad_base", "dv_disf_base", "dv_pred_base"))
+        if not np.allclose(grad+disf, base, atol=1e-14, rtol=1e-10):
+            raise ValueError("Step 007 component sum differs from the restricted prediction")
+        fits = {}
+        for name, columns, constrain in [
+            ("nominal", [base], False), ("nominal_offset", [base, np.ones_like(base)], False),
+            ("gradient", [grad], False), ("gradient_offset", [grad, np.ones_like(base)], False),
+            ("nonnegative", [grad, disf], True), ("nonnegative_offset", [grad, disf, np.ones_like(base)], True),
+            ("signed", [grad, disf], False), ("signed_offset", [grad, disf, np.ones_like(base)], False)
+        ]:
+            X = np.column_stack(columns)
+            coef = self._fit_design(X, obs, sigma, cv, nonnegative_second=constrain)
+            mu = X @ coef
+            variance = sigma**2 + (cv*mu)**2
+            terms = -0.5*(np.log(2*np.pi*variance) + (obs-mu)**2/variance)
+            fits[name] = {"coefficients": coef.tolist(), "log_likelihood": float(terms.sum()),
+                          "contributions": dict(zip((r["name"] for r in rows), terms.tolist()))}
+        return fits
+
+    def fractional_leave_one_out(self, rows, group_missions=False, *, shared=False):
+        """Refit the amplitude scatter and all coefficients without the scored flyby."""
+        folds = {}
+        for i, row in enumerate(rows):
+            train = rows[:i] + rows[i+1:]
+            if group_missions:
+                mission = row["name"].split("_")[0]
+                train = [r for r in train if r["name"].split("_")[0] != mission]
+            if shared:
+                tau = self.shared_heterogeneity_model_comparison(train)["shared_tau_obs_mm_s"]
+                fit = self._evaluate_four_tiers(train, tau, log_details=False)
+                cv = 0.
+            else:
+                fit = self.fractional_floor_model_comparison(train)
+                cv = fit["amplitude_heterogeneity"]["cv_amp"]
+                tau = 0.
+            p = fit["fitted_parameters"]
+            f = p["TEP_flexible"]
+            means = {
+                "Anderson": p["Anderson"]["A"]*row["vinf_km_s"]*row["cos_asymmetry"],
+                "TEP_restricted": p["TEP_restricted"]["beta"]/1e-4*row["dv_pred_base"],
+                "TEP_flexible": f["beta"]/1e-4*(row["dv_grad_base"]+f["b_disf"]*row["dv_disf_base"])+f["offset"],
+            }
+            folds[row["name"]] = {
+                "training_cv": cv, "training_tau_mm_s": tau, "flexible_parameters": f, "training_names": [r["name"] for r in train], "prediction_mm_s": means,
+                "log_score": {k: self._gauss_loglike(row["dv_obs"]-mu, np.hypot(row["dv_unc"], np.hypot(tau, cv*mu)))
+                              for k, mu in means.items()},
+            }
+        return {"folds": folds, "sum_log_score": {
+            key: sum(f["log_score"][key] for f in folds.values()) for key in means}}
+
     def _amplitude_heterogeneity_cv(self, flybys):
         """
         Fractional between-flyby scatter of the fitted response amplitude,
@@ -985,7 +1052,7 @@ class StableModelComparison:
         base = np.array([fb["dv_pred_base"] for fb in flybys], dtype=float)
         obs = np.array([fb["dv_obs"] for fb in flybys], dtype=float)
         unc = np.array([fb["dv_unc"] for fb in flybys], dtype=float)
-        inform = np.abs(base) > 1e-8
+        inform = base != 0
         if inform.sum() < 2:
             return None
         x_i = obs[inform] / base[inform]
@@ -1017,9 +1084,8 @@ class StableModelComparison:
         from the catalogue itself via DerSimonian–Laird on the implied
         per-flyby amplitude scale factors.  The Null model predicts zero
         signal, hence zero floor: it is evaluated against the published
-        uncertainties at face value (the anomalies are real detections, so
-        this is the correct honest penalty).  Each model is iterated to the
-        fixed point pred -> floor -> refit.
+        uncertainties at face value. Each alternative maximizes the
+        full Gaussian likelihood with the floor recomputed at every trial.
         """
         het = self._amplitude_heterogeneity_cv(flybys)
         if het is None or het["cv_amp"] is None:
@@ -1035,48 +1101,21 @@ class StableModelComparison:
         # Null: zero predicted signal -> zero misspecification floor
         log_like_null = self.log_likelihood_null(flybys, 0.0)
 
-        # TEP restricted fixed point
-        pred_tr = np.zeros(n_data)
-        for _ in range(80):
-            floor = cv * np.abs(pred_tr)
-            beta_tr, _, _ = self.fit_tep_restricted(flybys, floor)
-            scale = (beta_tr / 1e-4) if beta_tr else 1e-8
-            pred_new = base * scale
-            if np.allclose(pred_new, pred_tr, atol=1e-12):
-                pred_tr = pred_new
-                break
-            pred_tr = pred_new
-        floor_tr = cv * np.abs(pred_tr)
-        beta_tr, log_like_tr, meta_tr = self.fit_tep_restricted(flybys, floor_tr)
-
-        # Anderson fixed point
-        pred_and = np.zeros(n_data)
-        for _ in range(80):
-            floor = cv * np.abs(pred_and)
-            A_fit, B_fit, _ = self.fit_anderson(flybys, floor)
-            pred_new = A_fit * asym + B_fit
-            if np.allclose(pred_new, pred_and, atol=1e-12):
-                pred_and = pred_new
-                break
-            pred_and = pred_new
-        floor_and = cv * np.abs(pred_and)
-        A_fit, B_fit, log_like_and = self.fit_anderson(flybys, floor_and)
-
-        # TEP flexible fixed point
-        pred_tf = np.zeros(n_data)
-        beta_flex, b_disf_flex, offset_flex = 1e-4, 0.0, 0.0
-        for _ in range(80):
-            floor = cv * np.abs(pred_tf)
-            beta_flex, b_disf_flex, offset_flex, _ = self.fit_tep_flexible(
-                flybys, floor)
-            pred_new = (beta_flex / 1e-4) * (grad + b_disf_flex * disf) + offset_flex
-            if np.allclose(pred_new, pred_tf, atol=1e-12):
-                pred_tf = pred_new
-                break
-            pred_tf = pred_new
-        floor_tf = cv * np.abs(pred_tf)
-        beta_flex, b_disf_flex, offset_flex, log_like_tf = \
-            self.fit_tep_flexible(flybys, floor_tf)
+        unc = np.array([fb["dv_unc"] for fb in flybys])
+        x, = self._fit_design(base[:, None], obs, unc, cv)
+        beta_tr = x * 1e-4
+        floor_tr = cv * np.abs(base * x)
+        log_like_tr = self.log_likelihood_tep_restricted(flybys, beta_tr, floor_tr)
+        meta_tr = {"optimal_scale_factor_x": float(x), "positive_beta_scale_feasible": bool(x > 1e-8),
+                   "log_likelihood_evaluated_at_beta": float(beta_tr)}
+        A_fit, = self._fit_design(asym[:, None], obs, unc, cv, positive=False)
+        floor_and = cv * np.abs(A_fit * asym)
+        log_like_and = self.log_likelihood_anderson(flybys, A_fit, sigma_sys=floor_and)
+        design = np.column_stack((grad, disf, np.ones(n_data)))
+        coeff = self._fit_design(design, obs, unc, cv)
+        beta_flex, b_disf_flex, offset_flex = coeff[0]*1e-4, coeff[1]/coeff[0], coeff[2]
+        floor_tf = cv * np.abs(design @ coeff)
+        log_like_tf = self.log_likelihood_tep_flexible(flybys, beta_flex, b_disf_flex, offset_flex, floor_tf)
 
         aic_null, aicc_null, bic_null = self.compute_aic_bic(log_like_null, 0, n_data)
         aic_and, aicc_and, bic_and = self.compute_aic_bic(log_like_and, 1, n_data)

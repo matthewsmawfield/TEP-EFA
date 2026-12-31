@@ -1,5 +1,12 @@
 {
   "status": "no_perigee_window_trk",
+  "reference_geometry": {
+    "altitude_km": 559.0,
+    "velocity_km_s": 14.93,
+    "datetime": "2013-10-09"
+  },
+  "raw_reference_mm_s": 3.017611361817542,
+  "raw_classification": "raw_tension",
   "reason": "PERIGEE_WINDOW_TRK_REQUIRED",
   "message": "No NJPL archive on disk overlaps the 2013 Earth-flyby window",
   "resolution": "Manual perigee-window ingest from NASA PDS (see DOWNLOAD_INSTRUCTIONS.txt)",
@@ -85,9 +92,9 @@
       "status": "computed",
       "scipy_least_squares": {
         "success": true,
-        "message": "`ftol` termination condition is satisfied.",
-        "nfev": 41,
-        "cost": 0.0015580744515861216,
+        "message": "`xtol` termination condition is satisfied.",
+        "nfev": 36,
+        "cost": 0.0015580744515774196,
         "method": "trf",
         "x_scale_m_m_s": [
           500000.0,
@@ -100,28 +107,28 @@
         "residuals_scaled_by_sigma_rdot_m_s": 50.0
       },
       "batch_least_squares": {
-        "prefit_rms_rdot_residual_m_s": 79.90303355664295,
-        "prefit_rms_rdot_residual_mm_s": 79903.03355664296,
-        "post_fit_rms_rdot_residual_m_s": 0.14690125443243976,
-        "post_fit_rms_rdot_residual_mm_s": 146.90125443243977,
-        "prefit_rms_m_s": 79.90303355664295,
-        "prefit_rms_mm_s": 79903.03355664296,
-        "post_fit_rms_m_s": 0.14690125443243976,
-        "post_fit_rms_mm_s": 146.90125443243977,
+        "prefit_rms_rdot_residual_m_s": 0.8725639949839079,
+        "prefit_rms_rdot_residual_mm_s": 872.563994983908,
+        "post_fit_rms_rdot_residual_m_s": 0.1469012544320295,
+        "post_fit_rms_rdot_residual_mm_s": 146.9012544320295,
+        "prefit_rms_m_s": 0.8725639949839079,
+        "prefit_rms_mm_s": 872.563994983908,
+        "post_fit_rms_m_s": 0.1469012544320295,
+        "post_fit_rms_mm_s": 146.9012544320295,
         "state_estimate_m_m_s": [
-          -89553720.73092367,
-          -72999748.41941667,
-          -35487097.15510893,
-          8440.522388248248,
-          6045.258841512668,
-          2595.88841909685
+          -89640762.94583067,
+          -72686150.35048735,
+          -35908542.1072907,
+          8447.558595423116,
+          6020.514964985173,
+          2630.2780585267624
         ],
         "residual_definition": "RMS of (pure-Kepler geocentric deldot model \u2212 Horizons velocity_m_s); prefit/post_fit_rms_m_s duplicate prefit/post_fit_rms_rdot_residual_m_s for legacy readers."
       },
       "residuals_summary": {
         "n_obs": 361,
-        "mean_m_s": 0.027407275775699746,
-        "median_abs_m_s": 0.06084538222239644
+        "mean_m_s": 0.027407275622043953,
+        "median_abs_m_s": 0.060845378753583645
       },
       "interpretation": "Match Horizons geocentric ``deldot`` only. Weakest public-data path; included for comparison with the range+velocity joint fit."
     },
@@ -129,32 +136,32 @@
       "status": "computed",
       "interpretation": "Joint fit to Horizons geocentric ``range_m`` and ``velocity_m_s`` under pure Kepler. Uses all public ephemeris columns in the Step 004 JSON; still not TRK Doppler or empirical-acceleration OD.",
       "sigmas_used_m": {
-        "range_m": 252512.17638221895,
+        "range_m": 7324.564718278164,
         "rdot_m_s": 50.0,
         "range_sigma_from": "max(floor, prefit std of |r_kepler|-|r_Horizons|)"
       },
       "scipy_least_squares": {
         "success": true,
         "message": "`xtol` termination condition is satisfied.",
-        "nfev": 42,
-        "cost": 0.1001705960501035,
+        "nfev": 36,
+        "cost": 33.33897288899693,
         "method": "trf",
-        "prefit_cost_l2": 2255.9509638367617
+        "prefit_cost_l2": 514.0232596090854
       },
       "batch_least_squares": {
         "state_estimate_m_m_s": [
-          -89328880.22209655,
-          -73403994.26068048,
-          -35221034.179553255,
-          8431.962272436444,
-          6052.326109225915,
-          2606.935016264962
+          -89804790.87290613,
+          -72376401.421734,
+          -36139094.798171006,
+          8450.162125137176,
+          6021.040317152348,
+          2620.1988045890234
         ],
-        "post_fit_rms_range_m": 5405.195548464319,
-        "post_fit_rms_rdot_m_s": 0.49182948068338844,
-        "post_fit_rms_rdot_mm_s": 491.82948068338845,
-        "prefit_rms_range_m": 485413.11833257583,
-        "prefit_rms_rdot_m_s": 79.90303355664295
+        "post_fit_rms_range_m": 3132.8921514232,
+        "post_fit_rms_rdot_m_s": 2.0950101499211384,
+        "post_fit_rms_rdot_mm_s": 2095.0101499211382,
+        "prefit_rms_range_m": 8739.229732831836,
+        "prefit_rms_rdot_m_s": 0.8725639949839079
       }
     },
     "status": "computed"

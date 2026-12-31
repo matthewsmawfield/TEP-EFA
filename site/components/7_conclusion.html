@@ -14,7 +14,7 @@
  <li>
  Six-member TEP ensemble: Inverse-variance fitting (Step 008) enters NEAR ($13.46 \pm 0.13$
  mm/s), Galileo 1990 ($3.92 \pm 0.08$ mm/s), Rosetta 2005 ($1.80 \pm
- 0.03$ mm/s), Cassini ($-2.00 \pm 1.00$ mm/s), Galileo 1992 ($-4.60 \pm 1.00$ mm/s), and MESSENGER ($+0.02 \pm 0.01$ mm/s) under the S/N ≥ 2 pre-fit admission gate (with <code>strict_sign_gate = false</code> in the active pipeline configuration). Evaluated on the ungated catalogue prior to S/N filtering, all 7 of 7 published nonzero anomalies (including Rosetta 2007; one-sided binomial $p = 0.0078$) agree in sign with the reference prediction at $\beta_{\rm ref}=10^{-4}$, so the six S/N-qualified detections also satisfy sign concordance without selection circularity. At $\beta_{\rm ref}$, Rosetta 2005 predicts $\Delta v_{\rm TEP} \approx 0.03$ mm/s vs $1.80$ mm/s observed; the full-model fit yields $\beta_{\rm fitted} \approx 5.15\times10^{-3}$. Cassini and MESSENGER carry near-zero reference predictions, so their per-flyby rescalings are poorly constrained and contribute negligible pooled weight. The amplitude-informative gated $\beta_{\rm fit}$ values span roughly a factor of 3.3 ($4.43\times10^{-3}$ to $1.44\times10^{-2}$, with Galileo 1992 at $6.7\times10^{-2}$),
+ 0.03$ mm/s), Cassini ($-2.00 \pm 1.00$ mm/s), Galileo 1992 ($-4.60 \pm 1.00$ mm/s), and MESSENGER ($+0.02 \pm 0.01$ mm/s) under the S/N ≥ 2 pre-fit admission gate (with <code>strict_sign_gate = false</code> in the active pipeline configuration). Evaluated on the ungated catalogue prior to S/N filtering, all 7 of 7 published nonzero anomalies (including Rosetta 2007; one-sided binomial $p = 0.0078$) agree in sign with the reference prediction at $\beta_{\rm ref}=10^{-4}$, so the six S/N-qualified detections also satisfy sign concordance without selection circularity. At $\beta_{\rm ref}$, Rosetta 2005 predicts $\Delta v_{\rm TEP} = 0.0321$ mm/s vs $1.80$ mm/s observed, yielding $\beta_{\rm fit} = 5.61\times10^{-3}$. Cassini and MESSENGER carry near-zero reference predictions, so their per-flyby rescalings are poorly constrained and contribute negligible pooled weight. Across the tightly constrained positive detections (Rosetta 2005, NEAR at $9.16\times10^{-3}$, and Galileo 1990 at $1.52\times10^{-2}$), $\beta_{\rm fit}$ spans a factor of 2.7 ($5.61\times10^{-3}$ to $1.52\times10^{-2}$), extending to a factor of 10.4 overall with Galileo 1992 at $5.83\times10^{-2}$,
  consistent with geometry-dependent modulation (the plasma term is a bounded heuristic envelope coefficient; the stronger Debye attenuation ansatz is quarantined at $S_{\rm plasma}=1$, Section 3.10). The flyby
  trajectory-response amplitudes $\beta_{\rm fit}$ are distinct from the
  bare conformal coupling $\beta_A = -1.0$ and from the Cassini source
@@ -24,10 +24,8 @@
  </li>
 
  <li>
- TEP parameter estimate: The inverse-variance weighted
- mean $\beta_{\rm fit} \approx 4.74 \times 10^{-3} \pm 1.28 \times 10^{-3}$ (random-effects standard error; formal inverse-variance error $5.83 \times 10^{-4}$) summarizes the gated ensemble. This is the flyby trajectory-response amplitude, distinct from the bare conformal coupling $\beta_A = -1.0$ and from the Cassini source charge $\alpha_{\rm eff}$. Formal heterogeneity (reduced $\chi^2 \approx 236$, $I^2 \approx
- 99.6\%$) signals that a single rescaling does not exhaust the geometry physics carried by the envelope (the plasma term is a bounded heuristic envelope coefficient). Bootstrap resampling ($10^4$ draws) and
- leave-one-out recomputations in Step 008 show moderate stability (coefficient $\approx 0.092$), with NEAR as the dominant lever.
+The inverse-variance mean is $\beta_{\rm fit}=7.80 \times 10^{-3}$ with formal uncertainty $6.29 \times 10^{-5}$ and Birge-scaled uncertainty $1.04 \times 10^{-3}$. The random-effects estimate is $1.09 \times 10^{-2} \pm 1.82 \times 10^{-3}$ with between-flyby dispersion $\tau=3.18 \times 10^{-3}$. Heterogeneity is extreme (I² = 99.64%).
+
  </li>
 
  <li>
@@ -35,16 +33,8 @@
  </li>
 
  <li>
- TEP suppression by modern orbit determination: Analysis
- of the expanded dataset reveals that published null results (MESSENGER,
- Rosetta 2007) are consistent with universal-$\beta_{\rm fit}$ null predictions,
- while Juno is the sole raw-tension case at
- universal $\beta_{\rm fit}$. Post-OD survival factors are withheld until mission
- OD configuration yields defensible $F_{\rm OD}$ estimates. Rosetta 2009 is treated as a
- published null/bound case with insufficient explicit geometry for the
- universal-$\beta_{\rm fit}$ prediction table; Stardust, OSIRIS-REx, and BepiColombo
- have no public anomaly report and are not used in quantitative
- likelihood.
+The published bounds for Rosetta 2007 and 2009 are consistent with the pooled template. Juno is the sole raw tension. Step 021 withholds mission-specific survival factors. Three unreported flybys have no measured anomaly for scoring.
+
  </li>
 
  <li>
@@ -66,33 +56,17 @@
  <li>
  Systematic uncertainty compression: Transitioning from
  empirical characteristic suppression factors to a UCD-derived estimate via
- the Self-Consistent Field (SCF) solver and the corrected uncertainty analysis (Step 025) provides a rigorous uncertainty budget. The total relative uncertainty is 152.7%, with heterogeneity contributing 149.4% and systematic uncertainty contributing 29.2%. The systematic component is dominated by characteristic suppression uncertainty (25.0%, Paper 6 UCD) and relaxation length uncertainty (15.0%, SCF theoretical prior). This shift from "parameter fitting" to "systematic prediction" with proper variance decomposition strengthens the theoretical foundation of the TEP analysis.
+ the Self-Consistent Field (SCF) solver and the corrected uncertainty analysis (Step 025) provides a rigorous uncertainty budget. The total relative uncertainty is 152.5%, with heterogeneity contributing 149.7% and systematic uncertainty contributing 29.2%. The systematic component is dominated by characteristic suppression uncertainty (25.0%, Paper 6 UCD) and relaxation length uncertainty (15.0%, SCF theoretical prior). This shift from "parameter fitting" to "systematic prediction" with proper variance decomposition strengthens the theoretical foundation of the TEP analysis.
  </li>
 
  <li>
- Robust statistical checks: The primary gated fit and
- model-comparison layer use inverse-variance/Gaussian weighted
- likelihoods, while Student's t likelihoods are retained in auxiliary
- Bayesian checks to test sensitivity to outliers. Residual diagnostics on
- the gated ensemble is consistent with normality (Shapiro–Wilk $p \approx 0.95$, $n = 6$),
- so heterogeneity diagnostics, not normality alone, dominate the
- statistical interpretation.
- (NEAR, Galileo 1990, Rosetta 2005, Cassini, Galileo 1992, MESSENGER).
+The spacecraft holdouts distinguish the predictive performance of the templates from their fit to the full catalogue. The two scatter models produce different rankings.
+
  </li>
 
  <li>
- Cosmographic CMB-frame directional consistency: Full 3D
- spacecraft state vectors from JPL Horizons were tested for CMB-frame
- velocity geometry (Step 040, n = 9). The exploratory both-aligned flag
- yields Pearson r = −0.57, p = 0.11, and Mann-Whitney U = 7.5, p = 0.79.
- Multivariate regression on residual ratio achieves R² = 0.96 (adjusted
- R² = 0.94), and an optimal weighted combination of spacecraft and Earth
- CMB projections gives r = 0.96. The widened scan (Step 040b) establishes
- that the optimum is interior (w = −2.35, r = 0.961) rather than
- boundary-limited, and the correlation survives the scan-free permutation
- calibration (p = 0.007 over 20,000 grid-rescanning permutations). The
- result is sample-limited at n = 9 but is a calibrated interior optimum
- rather than a boundary artifact.
+The widened scan of spacecraft alignment plus a weighted Earth projection peaks at w = −2.325 with r = 0.961. Rescanning 801 weights in each of 20,000 permutations gives p = 0.00735. Holding this weight fixed and omitting Cassini and MESSENGER gives r = −0.010. These encounters have exceptionally small predicted shifts, so their ratios dominate the association.
+
  </li>
 </ol>
 
@@ -101,7 +75,7 @@
 <p>
  The TEP interpretation of the Earth flyby anomaly provides a coherent
  theoretical framework connecting spacecraft dynamics to fundamental physics.
- The flyby trajectory-response amplitude $\beta_{\rm fit} \approx 4.74\times10^{-3}$ (weighted mean)
+ The flyby trajectory-response amplitude $\beta_{\rm fit} \approx 7.80\times10^{-3}$ (weighted mean)
  is a trajectory-response coefficient, not the bare coupling $\beta_A$ or the
  Cassini source charge $\alpha_{\rm eff}$. Interpreted as the clock-sector
  amplitude response under the amplitude–shear split, the flyby catalogue's
@@ -127,44 +101,30 @@
 
 <ul>
  <li>
- Effect sizes: Cohen's $d$ relative to the published null population ($n_{\rm null}=3$) yields a large effect for NEAR ($d \approx 2.5$), medium for Galileo 1990 ($d \approx 0.73$), large-in-magnitude negative for Galileo 1992 ($d \approx -0.87$), and small effects for Rosetta 2005 ($d \approx 0.34$) and Cassini ($d \approx -0.38$). The coefficient of variation CV $\approx 149\%$ across the six gated $\beta_{\rm fit}$ fits is inflated by the near-zero-prediction members and reflects genuine geometry-dependent modulation at fixed envelope.
+ Effect sizes: Cohen's $d$ relative to the published null population ($n_{\rm null}=3$) yields a large effect for NEAR ($d \approx 2.5$), medium for Galileo 1990 ($d \approx 0.73$), large-in-magnitude negative for Galileo 1992 ($d \approx -0.87$), and small effects for Rosetta 2005 ($d \approx 0.34$) and Cassini ($d \approx -0.38$). The coefficient of variation CV $\approx 149.7\%$ across the six gated $\beta_{\rm fit}$ fits is inflated by the near-zero-prediction members and reflects genuine geometry-dependent modulation at fixed envelope.
  </li>
  <li>
- Model comparison: On the full n = 9 catalog under the fractional misspecification floor, Step 026 gives a large information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$); the Anderson empirical law — the published $v_\infty$-weighted form with one amplitude fitted on the same catalogue — attains the nominally smallest BIC overall but only at parity-level separation ($\Delta{\rm BIC}\approx0.06$), with the ordering systematic-convention dependent (the corrected Anderson-shaped comparator leads under the published-uncertainties-only sensitivity)
+ Flexible TEP gives the lowest BIC for nine rows under fractional scatter. The fitted disformal response has the opposite sign to the nominal contribution.
  </li>
  <li>
- Akaike model weight is split between the Anderson empirical tier and TEP restricted ($\approx 0.51$ versus $\approx 0.49$, full $n=9$ catalogue under the fractional misspecification floor) — statistical parity; the TEP restricted and flexible tiers remain far above the Null and are documented in Step 026 outputs.
+Anderson has the best fractional-scatter holdout score. Restricted TEP leads with shared additive scatter, largely through NEAR.
  </li>
  <li>
  Robustness: Bootstrap resampling, leave-one-out
  recomputations, and auxiliary robust checks are reported in Step 008/013.
  </li>
  <li>
- Prediction accuracy: Step 008 reports $R^2 \approx 0.85$ (correlation $r \approx 0.93$) between pooled-$\beta$ predicted and observed anomalies across the six-member ensemble; prediction intervals are bootstrap-derived.
+The two Galileo encounters have the expected opposite signs. Both restricted predictions underestimate the magnitudes in the joint holdout.
  </li>
- <li>
- Residual analysis: Shapiro–Wilk $p \approx 0.95$
- on the gated six-member ensemble; heterogeneity diagnostics dominate formal tests.
- </li>
- <li>
- Sensitivity analysis: All parameters stable across
- plausible ranges; fit stability maintained
- </li>
-</ul>
+<li>The disformal coefficient is sensitive to the plasma prescription and to which spacecraft are included in training (Section 4.5.3–4.5.4).</li>
 
-<p>
- The catalog of Earth flyby events (six published nonzero entries — four firm detections and two ~2σ marginal entries, Cassini and MESSENGER — plus three published nulls/bounds and several without public anomaly reports) provides the empirical substrate. Step 026's headline likelihood uses the full n = 9 catalog with a fractional misspecification floor ($\sigma_{{\rm sys},i} = CV_\beta|\hat y_i|$, $CV_\beta \approx 0.47$, measured from the catalogue's own amplitude heterogeneity and invariant under the field-normalization anchor). The archived comparison gives $\Delta{\rm BIC}\approx1.67\times10^{4}$ for the restricted geometric template relative to Null and near-parity with the catalogue-fitted Anderson tier. These scores describe catalogue organization under the documented fitting convention, not support for the clock-sector mechanism. Section 4.5 states the outstanding likelihood-optimum and nuisance-accounting checks; the physical clock-sector test is a clock-carrying pass, with the profile independently constrained by clock observations.
-</p>
+</ul>
 
 <h2>Robustness Assessment</h2>
 
 <p>
  Several potential concerns have been investigated and addressed through
- rigorous statistical analysis (Step 024, Step 025, Step 026):
-</p>
-
-<p>
- Systematic error discrimination: trajectory asymmetry ($\cos\delta_{\rm in} - \cos\delta_{\rm out}$) organizes the adopted catalogue template, and while the hardware and environmental systematics explicitly modelled in Step 024 (0.12 mm/s combined) do not reproduce this pattern, this correlation does not by itself exclude unmodeled geometry-dependent tracking or orbit-determination reconstruction errors pending raw DSN reanalysis. Within the gated n = 6 ensemble the ordering is positive but imperfect (Spearman ρ = +0.66, p = 0.156), a qualitative consistency check rather than a primary discriminator. On the ungated re-transcribed catalogue, all 7 of 7 published nonzero anomalies (and all 6 S/N ≥ 2 entries) agree in sign with the reference prediction, while the geometry envelope carries seven nominal deterministic coefficients plus one fitted amplitude against six S/N-qualified anomalies, so the archived scores characterize template organization under the adopted convention, not confirmation of the clock-sector mechanism in the coherent two-way observable. The broader catalogue rank correlations are complementary diagnostics on overlapping data: asymmetry-vs-magnitude gives ρ = 0.56 (p = 0.11, n = 9) and ρ = 0.68 (p = 0.090, n = 7 nonzero anomalies) in the Step 009 ordering diagnostic. See Section 5.5 for comprehensive systematic uncertainty budget.
+ rigorous statistical analysis (Step 024, Step 025, Step 026), complementing the full-catalogue rank statistics of Section 4.3:
 </p>
 
 <p>
@@ -178,34 +138,19 @@
 </p>
 
 <p>
- β<sub>fit</sub> scatter as physical modulation: Fitted β<sub>A,eff</sub> spans roughly a factor of
- 3.3 across the tightly constrained members ($4.43\times10^{-3}$ to $1.44\times10^{-2}$), extending to $6.7\times10^{-2}$ for Galileo 1992 and formally divergent for the near-zero-prediction Cassini and MESSENGER members (Step 009), reflecting geometry-dependent
- modulation: altitude ($J_2$ gradient suppression), perigee latitude
- (inclination-dependent coupling), and velocity (the response template's disformal branch);
- the plasma term is a bounded heuristic envelope coefficient (Section 3.10). Step 009 does not report a
- formal variance decomposition because n = 6 renders ANOVA-style
- partitioning statistically underpowered. Instead, it reports deterministic geometry
- modulation metrics: beta scatter statistics, full-catalog detection-pattern
- classification, and Spearman rank correlation
- (ρ = 0.56 over the n = 9 catalogue; ρ = +0.66 in the gated ensemble). Leave-one-out recomputation on the six-member ensemble reports stability
- coefficient ≈ 0.092. The UCD-derived characteristic suppression $S_\oplus \approx
- 0.35$ provides a cross-scale prior. See Section 4.3 for the quantitative
- geometry modulation assessment and Section 5.5 for detailed interpretation.
+The pooled mean is dominated by NEAR and Rosetta 2005. The four informative per-flyby amplitudes span a factor of 10.4. The dispersion limits transfer of an amplitude calibration to a new spacecraft.
+
 </p>
 
 <p>
- Cassini status: At $\beta_{\rm ref}=10^{-4}$ the Step 007 envelope yields a negative $\Delta v_{\rm TEP}$ of negligible magnitude, and the corrected published anomaly is $-2.00 \pm 1.00$ mm/s, so Cassini is sign-consistent at $\beta_{\rm ref}$ and enters the gated ensemble (n = 6) — its residual tension is amplitude-only. Galileo 1992, transcribed as a null in the earlier catalogue, is a genuine negative detection ($-4.60 \pm 1.00$ mm/s) whose magnitude is underpredicted ($\approx -0.33$ mm/s at the pooled amplitude). Addressing these amplitude shortfalls requires independent DSN OD or envelope refinements, not only a universal rescaling of $\beta_{\rm fit}$.
-</p>
-
-<p>
- Juno falsification pressure: At the refit weighted-mean $\beta_{\rm fit}$, Step 039 predicts $\Delta v_{\rm TEP}^{\rm raw}\approx +0.12$ mm/s with uncertainty $\sim 0.03$ mm/s while the published bound is $0.00\pm 0.02$ mm/s. This raw-tension case is the headline stress test on universal $\beta_{\rm fit}$ before mission-specific OD survival factors are supplied (Step 021). Independent raw DSN re-analysis with TEP-inclusive orbit determination is required to adjudicate the tension.
+The reference predictions have the observed signs for both Cassini and Galileo 1992. At the pooled amplitude the predictions are −0.00087 and −0.615 mm/s, respectively, neither reproducing the central observed magnitude, while Juno remains the sole fixed-amplitude raw tension ($7.46\sigma$ pooled mean, $2.97\sigma$ random-effects; Section 5.7a) and its available public Doppler archive does not cover perigee.
 </p>
 
 <p>
  Sample size as complete dataset: The analysis includes all
  accessible Earth gravity assist flybys with adequate DSN tracking between
  1990–2020. The rarity of suitable flyby events (low altitude, Doppler
- tracking, no major maneuvers) means only a handful of literature anomalies exist; six enter the gated $\beta_{\rm fit}$ ensemble. Step 008 bootstrap 95% CI $[4.42\times10^{-3},\,1.47\times10^{-2}]$ brackets the gated fits (bootstrap median $4.77\times10^{-3}$). Additional flybys would test envelope refinements rather than restate the same $n=6$ compression.
+ tracking, no major maneuvers) means only a handful of literature anomalies exist; six enter the gated $\beta_{\rm fit}$ ensemble. Step 008 bootstrap 95% CI $[5.58\times10^{-3},\,1.55\times10^{-2}]$ brackets the tightly constrained fits (bootstrap median $7.84\times10^{-3}$). Additional flybys would test envelope refinements rather than restate the same $n=6$ compression.
 </p>
 
 <p>
@@ -217,13 +162,8 @@
 </p>
 
 <p>
- Model comparison: Step 026 on the full n = 9 catalog gives a large
- information-criterion separation between TEP restricted and Null ($\Delta{\rm BIC}\approx16690$).
- The Anderson empirical model, fitted on the same catalogue, attains the nominally smallest BIC
- overall ($\Delta{\rm BIC}\approx0.06$ ahead of TEP restricted — parity-level; $\Delta{\rm BIC}\approx16689.6$ ahead of Null),
- confirming that trajectory asymmetry carries genuine signal. The TEP flexible model
- (3 parameters) is penalized by its parameter count and does not outperform the restricted model on BIC.
- Residual diagnostics on the gated ensemble are consistent with normality (Shapiro–Wilk $p\approx0.95$, $n=6$).
+A useful test of the disformal term requires new trajectories with large projected velocities on both asymmetry branches. The scatter prescription, geometry and tracking pipeline should be fixed before examining the shifts.
+
 </p>
 
 <p>
@@ -250,7 +190,7 @@
  GNSS clock correlation: GNSS atomic clock
  correlation analysis provides a
  cross-consistency check with the GNSS/UCD terrestrial calibration on the transition radius ($R_{\rm sol} \approx
- 4200$ km). This shared-input dependency is disclosed explicitly to avoid circular claims of independent validation.
+ 4146$ km, anchored on the GNSS correlation scale $\lambda_T \approx 4200$ km). This shared-input dependency is disclosed explicitly to avoid circular claims of independent validation.
  </li>
  <li>
  Lunar Laser Ranging: Precision LLR analysis in related work 

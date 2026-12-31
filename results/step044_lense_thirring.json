@@ -6,45 +6,45 @@
   "flyby_results": [
     {
       "mission": "NEAR",
-      "perigee_range_km": 6910.6468646,
-      "perigee_speed_km_s": 12.712118754306168,
+      "perigee_range_km": 6910.6468645999985,
+      "perigee_speed_km_s": 12.73838317680316,
       "dv_lt_vector_mm_s": [
-        -0.0001930749996679934,
-        -0.00010032932295537479,
-        0.0001389901546011432
+        -0.00019328118279377782,
+        -9.989422214211115e-05,
+        0.00013783994593981262
       ],
-      "dv_lt_magnitude_mm_s": 0.0002581902237063387,
-      "dv_lt_along_track_mm_s": 6.647447362946365e-07,
+      "dv_lt_magnitude_mm_s": 0.0002575583854900276,
+      "dv_lt_along_track_mm_s": 6.57893488195394e-07,
       "observed_anomaly_mm_s": 13.46,
-      "fraction_of_anomaly": 1.9182037422462014e-05,
+      "fraction_of_anomaly": 1.9135095504459703e-05,
       "excluded_lt1pct": true
     },
     {
       "mission": "Galileo_1990",
       "perigee_range_km": 7340.7422852,
-      "perigee_speed_km_s": 13.699761732136826,
+      "perigee_speed_km_s": 13.73728721062562,
       "dv_lt_vector_mm_s": [
-        0.00011591419997271569,
-        -0.00019048167262737748,
-        0.00023350797314930773
+        0.00011549069884266324,
+        -0.00019009839408707543,
+        0.00023336619914504671
       ],
-      "dv_lt_magnitude_mm_s": 0.0003228704738537359,
-      "dv_lt_along_track_mm_s": 9.832996199640827e-06,
+      "dv_lt_magnitude_mm_s": 0.0003223899561975487,
+      "dv_lt_along_track_mm_s": 9.785488017829647e-06,
       "observed_anomaly_mm_s": 3.92,
-      "fraction_of_anomaly": 8.236491679942242e-05,
+      "fraction_of_anomaly": 8.224233576468079e-05,
       "excluded_lt1pct": true
     },
     {
       "mission": "Galileo_1992",
       "perigee_range_km": 6681.4750789,
-      "perigee_speed_km_s": 14.022036458233172,
+      "perigee_speed_km_s": 14.07645393027264,
       "dv_lt_vector_mm_s": [
-        0.00017919398120847327,
-        -8.16932793587698e-05,
-        -0.00035221037200821383
+        0.00017966709746154396,
+        -8.096119714135577e-05,
+        -0.0003512341616717325
       ],
-      "dv_lt_magnitude_mm_s": 0.00040352995049177835,
-      "dv_lt_along_track_mm_s": -1.2111720777190303e-05,
+      "dv_lt_magnitude_mm_s": 0.0004027411298564652,
+      "dv_lt_along_track_mm_s": -1.2038019007457657e-05,
       "observed_anomaly_mm_s": -4.6,
       "fraction_of_anomaly": null,
       "excluded_lt1pct": null
@@ -52,14 +52,14 @@
     {
       "mission": "Cassini",
       "perigee_range_km": 7563.8011978,
-      "perigee_speed_km_s": 18.886454112740054,
+      "perigee_speed_km_s": 19.017075880487507,
       "dv_lt_vector_mm_s": [
-        0.0001137527580992719,
-        0.00019081205240639157,
-        0.0002261609161988669
+        0.00011373959682275371,
+        0.00019053759073717333,
+        0.00022594138886227082
       ],
-      "dv_lt_magnitude_mm_s": 0.00031701370527887577,
-      "dv_lt_along_track_mm_s": 1.6167821764864367e-05,
+      "dv_lt_magnitude_mm_s": 0.0003166871967262665,
+      "dv_lt_along_track_mm_s": 1.603924800290363e-05,
       "observed_anomaly_mm_s": -2.0,
       "fraction_of_anomaly": null,
       "excluded_lt1pct": null
@@ -67,104 +67,104 @@
     {
       "mission": "Rosetta_2005",
       "perigee_range_km": 8333.7836108,
-      "perigee_speed_km_s": 10.506440379701305,
+      "perigee_speed_km_s": 10.516958667022529,
       "dv_lt_vector_mm_s": [
-        0.00019634726076200222,
-        2.8174248679454685e-05,
-        0.0001693327401219379
+        0.00019641383142333815,
+        2.7960507769482355e-05,
+        0.00016904668609868208
       ],
-      "dv_lt_magnitude_mm_s": 0.0002608056977418193,
-      "dv_lt_along_track_mm_s": -2.458418689814674e-06,
+      "dv_lt_magnitude_mm_s": 0.00026064720456983446,
+      "dv_lt_along_track_mm_s": -2.4548537738439276e-06,
       "observed_anomaly_mm_s": 1.8,
-      "fraction_of_anomaly": 0.00014489205430101072,
+      "fraction_of_anomaly": 0.00014480400253879692,
       "excluded_lt1pct": true
     },
     {
       "mission": "Rosetta_2007",
       "perigee_range_km": 11681.101406,
-      "perigee_speed_km_s": 12.400511870961362,
+      "perigee_speed_km_s": 12.482758061671179,
       "dv_lt_vector_mm_s": [
-        -6.0317932350874245e-05,
-        6.493861406855098e-05,
-        -0.00010632405841980951
+        -6.0267423628681794e-05,
+        6.499089088489645e-05,
+        -0.00010611520246643368
       ],
-      "dv_lt_magnitude_mm_s": 0.00013841994783660307,
-      "dv_lt_along_track_mm_s": -1.1403941034308488e-06,
+      "dv_lt_magnitude_mm_s": 0.00013826212222927767,
+      "dv_lt_along_track_mm_s": -1.1304395913691185e-06,
       "observed_anomaly_mm_s": 0.02,
-      "fraction_of_anomaly": 0.006920997391830153,
+      "fraction_of_anomaly": 0.006913106111463884,
       "excluded_lt1pct": true
     },
     {
       "mission": "Rosetta_2009",
       "perigee_range_km": 8862.1586734,
-      "perigee_speed_km_s": 13.315164694159158,
+      "perigee_speed_km_s": 13.339605015439094,
       "dv_lt_vector_mm_s": [
-        1.1791601542405215e-05,
-        -0.00021652192319156978,
-        -5.751641673708746e-05
+        1.119726153317648e-05,
+        -0.00021632314799818492,
+        -5.749628889137666e-05
       ],
-      "dv_lt_magnitude_mm_s": 0.00022434108692744007,
-      "dv_lt_along_track_mm_s": 4.944012549796868e-06,
+      "dv_lt_magnitude_mm_s": 0.00022411360124269033,
+      "dv_lt_along_track_mm_s": 4.929815216143034e-06,
       "observed_anomaly_mm_s": 0.0,
       "fraction_of_anomaly": null,
       "excluded_lt1pct": null
     },
     {
       "mission": "MESSENGER_2005",
-      "perigee_range_km": 8713.9238152,
-      "perigee_speed_km_s": 10.35811242010543,
+      "perigee_range_km": 8713.923815200002,
+      "perigee_speed_km_s": 10.387794136552595,
       "dv_lt_vector_mm_s": [
-        -1.7641531153465357e-05,
-        4.257734269783394e-06,
-        0.0002663783936059612
+        -1.7346909298298315e-05,
+        4.2655777724035355e-06,
+        0.000266229167849672
       ],
-      "dv_lt_magnitude_mm_s": 0.00026699588105932116,
-      "dv_lt_along_track_mm_s": -1.036312068669284e-06,
+      "dv_lt_magnitude_mm_s": 0.00026682781007583267,
+      "dv_lt_along_track_mm_s": -1.033270004824589e-06,
       "observed_anomaly_mm_s": 0.02,
-      "fraction_of_anomaly": 0.013349794052966059,
+      "fraction_of_anomaly": 0.013341390503791633,
       "excluded_lt1pct": false
     },
     {
       "mission": "Juno",
       "perigee_range_km": 6940.3534622,
-      "perigee_speed_km_s": 14.864781393930741,
+      "perigee_speed_km_s": 14.926950927400922,
       "dv_lt_vector_mm_s": [
-        -0.00014258712960200985,
-        -8.180778583592666e-05,
-        0.00031870055123813147
+        -0.000142072432192698,
+        -8.215214496187014e-05,
+        0.0003183026716753443
       ],
-      "dv_lt_magnitude_mm_s": 0.0003585995603887518,
-      "dv_lt_along_track_mm_s": 1.0868523894689542e-05,
+      "dv_lt_magnitude_mm_s": 0.00035812028943728796,
+      "dv_lt_along_track_mm_s": 1.0790577622150843e-05,
       "observed_anomaly_mm_s": 0.0,
       "fraction_of_anomaly": null,
       "excluded_lt1pct": null
     },
     {
       "mission": "Stardust",
-      "perigee_range_km": 12379.498515,
-      "perigee_speed_km_s": 10.303870536162172,
+      "perigee_range_km": 12379.498514999997,
+      "perigee_speed_km_s": 10.315282322255934,
       "dv_lt_vector_mm_s": [
-        2.3883560468492683e-05,
-        -2.1579990433444865e-06,
-        -0.00012400272277874775
+        2.3869841063486016e-05,
+        -2.1447038557519544e-06,
+        -0.00012397292780884082
       ],
-      "dv_lt_magnitude_mm_s": 0.0001263002639627732,
-      "dv_lt_along_track_mm_s": -1.5918497019956414e-06,
+      "dv_lt_magnitude_mm_s": 0.00012626819035893808,
+      "dv_lt_along_track_mm_s": -1.589585940542577e-06,
       "observed_anomaly_mm_s": null,
       "fraction_of_anomaly": null,
       "excluded_lt1pct": null
     },
     {
       "mission": "OSIRIS-REx",
-      "perigee_range_km": 23592.756704,
-      "perigee_speed_km_s": 8.521522601369774,
+      "perigee_range_km": 23592.756703999996,
+      "perigee_speed_km_s": 8.520078763859704,
       "dv_lt_vector_mm_s": [
-        -2.584028402993912e-06,
-        3.2341484866170306e-05,
-        5.93290961326967e-06
+        -2.3908607047160952e-06,
+        3.234458684770786e-05,
+        5.913349869668347e-06
       ],
-      "dv_lt_magnitude_mm_s": 3.2982544817151846e-05,
-      "dv_lt_along_track_mm_s": -1.1580653984666815e-08,
+      "dv_lt_magnitude_mm_s": 3.296750248258697e-05,
+      "dv_lt_along_track_mm_s": -1.1549800073620279e-08,
       "observed_anomaly_mm_s": null,
       "fraction_of_anomaly": null,
       "excluded_lt1pct": null
@@ -172,14 +172,14 @@
     {
       "mission": "BepiColombo",
       "perigee_range_km": 19062.48002,
-      "perigee_speed_km_s": 7.5933651144983045,
+      "perigee_speed_km_s": 7.594434888832414,
       "dv_lt_vector_mm_s": [
-        -6.870194516266045e-06,
-        -4.165831054416841e-05,
-        -3.435956709923491e-05
+        -7.12918778145811e-06,
+        -4.1649471035097524e-05,
+        -3.433123856103234e-05
       ],
-      "dv_lt_magnitude_mm_s": 5.4435229964909043e-05,
-      "dv_lt_along_track_mm_s": 3.7686884196060865e-08,
+      "dv_lt_magnitude_mm_s": 5.444389494756261e-05,
+      "dv_lt_along_track_mm_s": 3.769408450119189e-08,
       "observed_anomaly_mm_s": null,
       "fraction_of_anomaly": null,
       "excluded_lt1pct": null
@@ -188,9 +188,9 @@
   "summary": {
     "n_flybys": 12,
     "dv_lt_range_mm_s": [
-      3.2982544817151846e-05,
-      0.00040352995049177835
+      3.296750248258697e-05,
+      0.0004027411298564652
     ],
-    "conclusion": "Lense-Thirring contribution is at most 4.04e-04 mm/s, at least three orders below every published nonzero anomaly"
+    "conclusion": "Lense-Thirring contribution is at most 4.03e-04 mm/s, at least three orders below every published nonzero anomaly"
   }
 }

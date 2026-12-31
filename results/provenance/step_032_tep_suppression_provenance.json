@@ -1,14 +1,14 @@
 {
   "step_name": "step_032_tep_suppression",
   "step_number": "032",
-  "timestamp": "2026-09-26T17:25:56.664601+00:00",
+  "timestamp": "2026-12-31T08:56:56.356066+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step032_tep_suppression_analysis.json",
       "description": "TEP suppression analysis report",
       "size_bytes": 10478,
-      "hash": "70f4f58e9fafdbc09cc5de456b6bfcba5b83fb0dfd778d84f71af51f5997081b"
+      "hash": "fd6865a1aa7e29fc2bd0b2e6dd66764b92cda255a115dbcf140db91d06d7d397"
     }
   ],
   "parameters": {},

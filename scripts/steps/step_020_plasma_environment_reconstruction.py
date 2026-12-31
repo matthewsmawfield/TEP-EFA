@@ -309,7 +309,7 @@ class PlasmaEnvironmentReconstructor:
     
     def compute_iri_density(self, altitude_km: float, mission_name: str):
         """
-        Compute electron density using IRI trajectory profiles from step_027.
+        Use the sampled Step 033 perigee density, independent of catalogue rounding.
         
         Parameters:
         - altitude_km: Altitude in km
@@ -322,8 +322,7 @@ class PlasmaEnvironmentReconstructor:
         if iri_mission_name not in self.iri_interpolators:
             return None, None
 
-        log_density = self.iri_interpolators[iri_mission_name](altitude_km)
-        n_e_cm3 = 10**log_density
+        n_e_cm3 = float(self.iri_profiles[iri_mission_name]['iri_perigee_cm3'])
         return n_e_cm3, 0.15
     
     def compute_plasma_screening_factor(self, n_e_cm3: float):

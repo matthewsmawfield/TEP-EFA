@@ -71,6 +71,7 @@ CORE_STEPS: list[tuple[str, str]] = [
     ('step_024_systematic_error_monte_carlo.py', 'Step 024: Systematic Error Monte Carlo'),
     ('step_025_corrected_uncertainty.py', 'Step 025: Corrected Uncertainty Analysis'),
     ('step_026_stable_model_comparison.py', 'Step 026: Stable Model Comparison'),
+    ('step_026b_geometry_validation.py', 'Step 026b: Geometry and holdout validation'),
     
     # Phase 9: Publication tables & validation (039, 027)
     ('step_039_flyby_prediction_table.py', 'Step 039: Flyby Prediction Table'),

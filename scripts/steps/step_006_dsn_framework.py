@@ -20,7 +20,7 @@ Minimal OD Configuration:
 - Estimation: Initial state (6 params) + SRP coefficient (1 param) only
 
 Target Mission: Juno 2013 (priority)
-- Shows largest tension: predicted +2.25 mm/s vs observed 0.00 ± 0.02 mm/s
+- Compare Step 039 predictions with the reported 0.00 ± 0.02 mm/s
 - Modern OD pipeline used (similar to current JPL ODP)
 - Raw TRK-2-34 data available in NASA PDS archives
 - Definitive falsification test: minimal OD should recover ~2 mm/s if TEP is correct
@@ -1221,13 +1221,12 @@ def main():
     logger.info("")
     logger.info("Purpose:")
     logger.info("  - Process raw DSN tracking data with minimal orbit determination")
-    logger.info("  - Provide empirical proof of TEP signal suppression by standard OD")
+    logger.info("  - Test for TEP signal suppression by standard OD")
     logger.info("  - Definitive falsification test for the TEP framework")
     logger.info("")
     logger.info("Target: Juno 2013 (priority mission)")
-    logger.info("  - Predicted: +2.25 mm/s")
+    logger.info("  - Raw prediction and uncertainty are calculated downstream in Steps 039 and 039b.")
     logger.info("  - Observed (standard OD): 0.00 ± 0.02 mm/s")
-    logger.info("  - Tension: 112σ")
     logger.info("")
     logger.info("Falsification pathway (current implementation):")
     logger.info(

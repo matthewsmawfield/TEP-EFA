@@ -50,6 +50,27 @@ STALE_MARKERS = (
     "favors the Null",
     "direct experimental validation",
     "overwhelming evidence",
+    "5.15\\times10^{-3}",
+    "5.15 \\times 10^{-3}",
+    "5.15×10⁻³",
+    "1.61\\times10^{-2}",
+    "1.61 \\times 10^{-2}",
+    "1.61×10⁻²",
+    "6.3\\times10^{-2}",
+    "6.65\\times10^{-2}",
+    "4.74\\times10^{-3}",
+    "4.74 \\times 10^{-3}",
+    "4.74×10⁻³",
+    "4.7×10⁻³",
+    "4.77\\times10^{-3}",
+    "4.42\\times10^{-3}",
+    "1.47\\times10^{-2}",
+    "0.047",
+    "149.4%",
+    "152.3%",
+    "0.80%",
+    "lacks explicit geometry",
+    "insufficient explicit geometry",
 )
 
 
@@ -90,7 +111,7 @@ class ClaimConsistencyAuditor:
         }
 
     def _manuscript_sources(self) -> list[Path]:
-        sources = [self.project_root / "C15-TEP-EFA-v0.6-Yogyakarta.md"]
+        sources = sorted(self.project_root.glob("C15-TEP-EFA-*.md"))
         sources.extend(sorted((self.project_root / "site/components").glob("*.html")))
         return [path for path in sources if path.exists()]
 
@@ -279,9 +300,9 @@ class ClaimConsistencyAuditor:
     def audit_model_comparison_table(self) -> bool:
         headline = self.expected["model"]
         gated = self.expected["model_gated"]
-        text = self._combined_manuscript_text()
+        text = (self.project_root / "site/components/5_results.html").read_text()
 
-        # Table 7 / full-catalog IC (n = 9, geometry-spread)
+        # Full catalogue with fractional scatter
         required_headline_ic = [
             f"log L = {headline['log_likelihoods']['Null']}",
             f"log L = {headline['log_likelihoods']['TEP_restricted']}",
@@ -390,24 +411,15 @@ class ClaimConsistencyAuditor:
                 "(excluded flyby); skipping headline-vs-gated sanity check."
             )
             return False
-        # Under the fractional-floor likelihood the ordering between the
-        # full-catalog and gated log10 BF values can legitimately invert:
-        # the added null/bound flybys are fit perfectly by the Null, so they
-        # slightly dilute the evidence ratio.  What must hold is that both
-        # blocks report the same order of decisive separation (and that they
-        # are not trivially equal, which would indicate a swapped block).
-        if abs(float(headline_log10_bf) - float(gated_log10_bf)) < 1e-9:
-            self.violations.append(
-                "Step 026 headline and gated log10 BF for TEP vs Null are "
-                "identical — headline/gated blocks may be swapped."
-            )
-            return False
-        if float(headline_log10_bf) < 100 or float(gated_log10_bf) < 100:
-            self.violations.append(
-                "Step 026 log10 BF for TEP vs Null is not decisive in "
-                f"headline ({headline_log10_bf}) or gated ({gated_log10_bf}) block."
-            )
-            return False
+        # Validate arithmetic, independent of the direction or size of the effect.
+        for block in (headline_block, gated_block):
+            ic = block["information_criteria"]
+            for key in ("TEP_restricted", "TEP_flexible", "Anderson"):
+                expected = (ic["Null"]["BIC"] - ic[key]["BIC"]) / (2 * math.log(10))
+                reported = block["bayes_factors"][f"log10_BF_{key}_vs_Null"]
+                if not math.isclose(reported, expected, abs_tol=1e-7):
+                    self.violations.append(f"Inconsistent BIC conversion for {key}")
+                    return False
         return True
 
     def audit_variance_decomposition(self) -> bool:
@@ -464,22 +476,19 @@ class ClaimConsistencyAuditor:
         return True
 
     def audit_component_table(self) -> bool:
-        text = self._combined_manuscript_text()
+        text = (self.project_root / "site/components/5_results.html").read_text(encoding="utf-8")
+        table = re.search(
+            r"<caption>\s*Table (?:3a|4)[.:]\s*Response at reference amplitude[\s\S]*?</table>",
+            text,
+            re.I,
+        )
         violations = []
-        for mission_key, label in self.PRIMARY_DETECTIONS:
-            component = self.expected["components"][mission_key]
-            # Check for either markdown row OR all HTML cells
-            markdown_row = f"| {label} | {self._format_signed_mm(component['grad'])} | {self._format_signed_mm(component['disf'])} | {self._format_signed_mm(component['total'])} |"
-            html_cells = [
-                f"<td>{label}</td>",
-                f"<td>{self._format_signed_mm(component['grad'])}</td>",
-                f"<td>{self._format_signed_mm(component['disf'])}</td>",
-                f"<td>{self._format_signed_mm(component['total'])}</td>",
-            ]
-            has_markdown = markdown_row in text
-            has_html = all(cell in text for cell in html_cells)
-            if not (has_markdown or has_html):
-                violations.append(f"Component table missing {label} row (expected grad={component['grad']}, disf={component['disf']}, total={component['total']})")
+        for mission_key, component in self.expected["components"].items():
+            label = mission_key.replace("_", " ")
+            cells = "".join(f"<td>{component[name]:+.5g}</td>" for name in ("grad","disf","total"))
+            row = f"<tr><td>{label}</td>{cells}</tr>"
+            if table is None or table.group().count(row) != 1:
+                violations.append(f"Missing or inconsistent component row for {label}: {cells}")
 
         if violations:
             self.violations.extend(violations)
@@ -499,21 +508,102 @@ class ClaimConsistencyAuditor:
         )
         if not match:
             self.violations.append(
-                "Discussion Table 8 (mechanism comparison): caption/tbody block not found in site/components/6_discussion.html"
+                "Discussion mechanism comparison table (Table 12): caption/tbody block not found in site/components/6_discussion.html"
             )
             return False
         tbody = match.group(1)
         if "Atmospheric drag" not in tbody:
             self.violations.append(
-                "Discussion Table 8 missing mechanism rows (e.g. Atmospheric drag); "
-                "possible accidental sync with cosmographic Table 8 from Step 040."
+                "Discussion mechanism comparison table missing mechanism rows (e.g. Atmospheric drag); "
+                "possible accidental sync with cosmographic table from Step 040."
             )
             return False
         if re.search(r"<td>\s*NEAR\s*</td>\s*<td>\s*0\.984\s*</td>", tbody, re.IGNORECASE):
             self.violations.append(
-                "Discussion Table 8 contains cosmographic-style rows (NEAR / 0.984); "
+                "Discussion mechanism comparison table contains cosmographic-style rows (NEAR / 0.984); "
                 "expected mechanism comparison, not Step 040 mission table."
             )
+            return False
+        return True
+
+    def audit_cross_section_consistency_and_tables(self) -> bool:
+        """Audit 4_methodology, 5_results, 6_discussion, 7_conclusion for numeric & table parity."""
+        violations: list[str] = []
+        components_dir = self.project_root / "site/components"
+        html_paths = sorted(components_dir.glob("*.html"))
+
+        # 1. Verify gap-free sequential numbered table captions and zero dangling Table references
+        defined_tables: list[str] = []
+        for path in html_paths:
+            txt = path.read_text(encoding="utf-8")
+            for m in re.finditer(r"<caption[^>]*>\s*Table[\s\u00a0]+(\d+[a-z]?)\b", txt, re.I):
+                defined_tables.append(m.group(1))
+
+        expected_seq = [str(i) for i in range(1, len(defined_tables) + 1)]
+        if defined_tables != expected_seq:
+            violations.append(
+                f"Numbered table captions must form a gap-free 1..N sequence; got {defined_tables}"
+            )
+
+        defined_set = set(defined_tables)
+        for path in html_paths:
+            txt = path.read_text(encoding="utf-8")
+            for m in re.finditer(r"\bTable(?:&nbsp;|[\s\u00a0])+(\d+[a-z]?)\b", txt):
+                ref = m.group(1)
+                if ref not in defined_set:
+                    violations.append(
+                        f"Dangling reference 'Table {ref}' in {path.name} (defined: {sorted(defined_set, key=lambda s: (int(re.match(r'\\d+', s).group()), s))})"
+                    )
+
+        # 2. Verify cross-section numeric parity across 4_methodology, 5_results, 6_discussion, 7_conclusion
+        step008 = self._load_json("results/step008_fitting_results.json")
+        step025 = self._load_json("results/step025_corrected_uncertainty.json")
+        loo_stab = f"{step008['robustness_analysis']['leave_one_out']['stability_coefficient']:.3f}"
+        budget = step025["corrected_uncertainty_budget"]
+        stat_pct = f"{budget['statistical_relative_uncertainty'] * 100:.2f}%"
+        het_pct = f"{budget['heterogeneity_relative_uncertainty'] * 100:.1f}%"
+        tot_pct = f"{budget['total_relative_uncertainty'] * 100:.1f}%"
+
+        meth_txt = (components_dir / "4_methodology.html").read_text(encoding="utf-8")
+        res_txt = (components_dir / "5_results.html").read_text(encoding="utf-8")
+        disc_txt = (components_dir / "6_discussion.html").read_text(encoding="utf-8")
+        conc_txt = (components_dir / "7_conclusion.html").read_text(encoding="utf-8")
+
+        for label, content in (
+            ("4_methodology.html", meth_txt),
+            ("6_discussion.html", disc_txt),
+        ):
+            if loo_stab not in content:
+                violations.append(f"{label} missing Step 008 LOO stability coefficient {loo_stab}")
+
+        for req in (stat_pct, het_pct, tot_pct):
+            if req not in res_txt:
+                violations.append(f"5_results.html missing Step 025 uncertainty value {req}")
+        for req in (het_pct, tot_pct):
+            if req not in disc_txt:
+                violations.append(f"6_discussion.html missing Step 025 uncertainty value {req}")
+            if req not in conc_txt:
+                violations.append(f"7_conclusion.html missing Step 025 uncertainty value {req}")
+
+        for req in ("5.61\\times10^{-3}", "1.52\\times10^{-2}", "5.83\\times10^{-2}", "7.84\\times10^{-3}"):
+            if req not in conc_txt:
+                violations.append(f"7_conclusion.html missing Step 008 amplitude/bootstrap value {req}")
+
+        for req in ("5.61 \\times 10^{-3}", "1.52 \\times 10^{-2}"):
+            if req not in disc_txt:
+                violations.append(f"6_discussion.html missing Step 008 amplitude span endpoint {req}")
+
+        for fname, content in (
+            ("4_methodology.html", meth_txt),
+            ("6_discussion.html", disc_txt),
+            ("7_conclusion.html", conc_txt),
+        ):
+            for stale_token in ("0.047", "5.15\\times10^{-3}", "5.15 \\times 10^{-3}", "1.61\\times10^{-2}", "1.61 \\times 10^{-2}", "4.74\\times10^{-3}", "4.77\\times10^{-3}"):
+                if stale_token in content:
+                    violations.append(f"{fname} contains stale v0.6 token: {stale_token}")
+
+        if violations:
+            self.violations.extend(violations)
             return False
         return True
 
@@ -669,6 +759,13 @@ class ClaimConsistencyAuditor:
         if random_unc is not None and not value_in_text(random_unc, text):
             violations.append(f"Manuscript missing random-effects uncertainty ≈ {random_unc:.2e}")
 
+        # Require the current heterogeneity results in the manuscript.
+        het = step008["overall_analysis"]["heterogeneity_tests"]
+        for field in ("cochran_Q", "reduced_chi_squared", "I_squared_percent"):
+            expected = f"{het[field]:.2f}"
+            if expected not in text:
+                violations.append(f"Missing current {field} = {expected}")
+
         # Check bootstrap intervals
         bootstrap = step008["robustness_analysis"]["bootstrap"]
         ci_lower = bootstrap['ci_95_lower']
@@ -682,50 +779,21 @@ class ClaimConsistencyAuditor:
         return True
 
     def audit_evidence_framing(self) -> bool:
-        """
-        Guard the manuscript's core evidence frame.
-
-        The defensible high-level claim is:
-        - strong BIC-surrogate evidence for TEP restricted over Null,
-        - positive/moderate but not decisive evidence over Anderson at n=3,
-        - Juno is a deterministic warning case, not an uncertainty-aware raw-tension case.
-        """
-        text = self._combined_manuscript_text()
-        text_lower = text.lower()
+        """Check the signed contrasts against the fitted models, regardless of ranking."""
+        text = "\n".join(path.read_text() for path in self._manuscript_sources() if path.suffix == ".html")
         violations = []
+        for phrase in ("direct experimental validation", "overwhelming evidence",
+                       "pattern that systematic errors cannot explain"):
+            if phrase in text.lower():
+                violations.append(f"Evidence framing contains unsupported claim: {phrase}")
 
-        banned = [
-            "prefers the null",
-            "favours the null",
-            "favors the null",
-            "direct experimental validation",
-            "overwhelming evidence",
-            "juno is a 5",
-            "pattern that systematic errors cannot explain",
-        ]
-        for phrase in banned:
-            if phrase in text_lower:
-                violations.append(f"Evidence framing contains banned phrase: {phrase}")
-
-        if not (
-            "strongly favoured over the Null" in text
-            or "strongly favored over the Null" in text
-            or "strong evidence for TEP over Null" in text
-            or "favours the restricted model" in text
-            or "favors the restricted model" in text
-        ):
-            violations.append(
-                "Evidence framing should explicitly state that TEP restricted is strongly favoured over Null."
-            )
-
-        if not (
-            "moderately favoured over the Anderson" in text
-            or "moderately favored over the Anderson" in text
-            or "positive but not decisive" in text
-        ):
-            violations.append(
-                "Evidence framing should distinguish the Anderson comparison as positive/moderate but not decisive."
-            )
+        block = self._load_json("results/step026_stable_model_comparison.json")["full_catalog_model_comparison"]
+        criteria = block["information_criteria"]
+        for name, digits in (("Null", 1), ("Anderson", 2)):
+            delta = criteria[name]["BIC"] - criteria["TEP_restricted"]["BIC"]
+            expected = f"Restricted TEP vs {name} gives BIC({name}) − BIC(restricted) = {delta:+.{digits}f}"
+            if expected not in text:
+                violations.append(f"Missing signed comparison: {expected}")
 
         ledger_required = [
             ("Evidence Ledger for Review", None),
@@ -781,30 +849,24 @@ class ClaimConsistencyAuditor:
         return True
 
     def audit_delta_bic_prose_consistency(self) -> bool:
-        text = self._combined_manuscript_text()
-        violations = []
-
-        anderson_null_val = self.expected["model"]["bayes"]["delta_bic_anderson_null"]
-        tep_anderson_val = self.expected["model"]["bayes"]["delta_bic_tep_anderson"]
-
-        for match in re.finditer(r"636\.4", text):
-            start = max(0, match.start() - 300)
-            end = min(len(text), match.end() + 300)
-            context = text[start:end]
-            if ("TEP restricted" in context or "over Anderson" in context
-                    or "preference over Anderson" in context):
-                if "Anderson vs Null" not in context and "separation vs Null" not in context:
-                    violations.append(
-                        f"ΔBIC ≈ {anderson_null_val} (Anderson vs Null) appears in prose "
-                        f"about TEP vs Anderson. Expected ΔBIC ≈ {tep_anderson_val} "
-                        f"for TEP restricted vs Anderson."
-                    )
-                    break
-
-        if violations:
-            self.violations.extend(violations)
-            return False
-        return True
+        data = self._load_json("results/step026_stable_model_comparison.json")
+        block = data["full_catalog_model_comparison"]
+        text = (self.project_root / "site/components/5_results.html").read_text()
+        required = []
+        for key, label in (("Null","Null"), ("Anderson","Anderson-shaped"),
+                           ("TEP_restricted","TEP restricted"), ("TEP_flexible","TEP flexible")):
+            ic = block["information_criteria"][key]
+            ll = block["log_likelihoods"][key]
+            required.append(f"{label}: log L = {ll:.2f}, AIC = {ic['AIC']:.1f}, "
+                            f"BIC = {ic['BIC']:.1f}, AICc = {ic['AICc']:.2f}")
+        for key, label in (("TEP_flexible","flexible TEP"), ("TEP_restricted","TEP restricted"),
+                           ("Anderson","Anderson")):
+            weight = block["model_selection"]["akaike_weights"][key]
+            required.append(f"{100 * weight:.1f}% for {label}")
+            name = "restricted TEP" if key == "TEP_restricted" else label
+            score = block["leave_one_out"]["sum_log_score"][key]
+            required.append(f"{score:.2f} for {name}".replace("-", "−"))
+        return self._require_substrings(text, required, "Step 026 model assignments")
 
     def run_all_audits(self, logger: StepLogger | None = None) -> bool:
         emit = logger.info if logger else print
@@ -824,7 +886,8 @@ class ClaimConsistencyAuditor:
             ("Model comparison table", self.audit_model_comparison_table),
             ("Variance decomposition", self.audit_variance_decomposition),
             ("Component table", self.audit_component_table),
-            ("Discussion Table 8 (mechanisms)", self.audit_discussion_comparison_table8),
+            ("Discussion mechanism table (Table 12)", self.audit_discussion_comparison_table8),
+            ("Cross-section numeric & table sequence parity", self.audit_cross_section_consistency_and_tables),
             ("Reproduction checklist", self.audit_reproduction_checklist),
             ("Table 3 values", self.audit_table3_values),
             ("Evidence framing", self.audit_evidence_framing),

@@ -378,8 +378,8 @@ class ArchivalDataMiner:
             mission_name='Juno',
             flyby_date='2013-10-09',
             jpl_id='-61',
-            perigee_altitude_km=817.4,
-            perigee_velocity_km_s=14.79,
+            perigee_altitude_km=559.0,
+            perigee_velocity_km_s=14.93,
             dsn_tracking_available=True,
             tracking_bands=['X-band', 'Ka-band'],
             tracking_precision_mm_s=0.02,
@@ -387,14 +387,15 @@ class ArchivalDataMiner:
             processed_ephemeris_available=True,
             published_anomaly_mm_s=0.0,
             published_anomaly_uncertainty_mm_s=0.02,
-            anomaly_reference='Aksenov & Tuchin (2020)',
-            anomaly_reference_doi='10.1093/mnras/staa059',
+            anomaly_reference='Thompson et al. (2014)',
+            anomaly_reference_doi=None,
             altitude_classification='low',
             detection_significance='null',
             usable_for_analysis=True,
             usability_notes='High-precision tracking; strict upper bound',
-            declination_in_deg=-26.9,
-            declination_out_deg=34.6
+            # Use the archived geocentric trajectory in Step 007.
+            declination_in_deg=None,
+            declination_out_deg=None
         ))
         
         # Category 3: High-altitude predicted nulls (extend sample with constraints)

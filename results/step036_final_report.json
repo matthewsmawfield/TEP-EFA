@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-09-26T17:26:07.905999+00:00",
+  "report_date": "2026-12-31T08:56:56.778681+00:00",
   "uncertainty": null,
   "uncertainty_fraction": null,
   "uncertainty_absolute": null,
@@ -15,14 +15,14 @@
     "calibration_status": "literature_and_pipeline_outputs",
     "data_source": "peer_reviewed_literature_and_pipeline_outputs",
     "recommended_action": "Replace literature anomaly inputs with independent DSN OD reanalysis before external claims",
-    "derivation": "Literature synthesis with beta-scatter consistency chi2~1178",
+    "derivation": "Literature synthesis with beta-scatter consistency chi2~1378",
     "findings": [
       {
         "spacecraft": "NEAR",
         "observed_anomaly_mm_s": 13.46,
         "anomaly_uncertainty_mm_s": 0.01,
-        "fitted_beta": 0.004432860207985661,
-        "beta_uncertainty": 4.281365728366537e-05,
+        "fitted_beta": 0.00916310668251082,
+        "beta_uncertainty": 8.849954448190242e-05,
         "ppn_gamma_deviation": 3.9999999200000014e-08,
         "ppn_compliant": true,
         "significance": "major",
@@ -34,8 +34,8 @@
         "spacecraft": "Galileo_1990",
         "observed_anomaly_mm_s": 3.92,
         "anomaly_uncertainty_mm_s": 0.03,
-        "fitted_beta": 0.014365339863169504,
-        "beta_uncertainty": 0.0002931702012891736,
+        "fitted_beta": 0.01516758364567371,
+        "beta_uncertainty": 0.00030954252338109617,
         "ppn_gamma_deviation": 3.9999999200000014e-08,
         "ppn_compliant": true,
         "significance": "moderate",
@@ -47,8 +47,8 @@
         "spacecraft": "Rosetta_2005",
         "observed_anomaly_mm_s": 1.82,
         "anomaly_uncertainty_mm_s": 0.05,
-        "fitted_beta": 0.005149302528978886,
-        "beta_uncertainty": 8.582170881631476e-05,
+        "fitted_beta": 0.005607145928100393,
+        "beta_uncertainty": 9.345243213500656e-05,
         "ppn_gamma_deviation": 3.9999999200000014e-08,
         "ppn_compliant": true,
         "significance": "moderate",
@@ -60,8 +60,8 @@
         "spacecraft": "Cassini",
         "observed_anomaly_mm_s": 0.11,
         "anomaly_uncertainty_mm_s": 0.05,
-        "fitted_beta": 18.885039915881105,
-        "beta_uncertainty": 9.442519957940553,
+        "fitted_beta": 17.989662483140734,
+        "beta_uncertainty": 8.994831241570367,
         "ppn_gamma_deviation": 3.9999999200000014e-08,
         "ppn_compliant": true,
         "significance": "minor",
@@ -71,25 +71,25 @@
       }
     ],
     "statistics": {
-      "beta_mean": 8.821879001889387,
-      "beta_std": 13.18265696365941,
-      "beta_weighted_mean": 0.004740427344114228,
-      "beta_weighted_uncertainty": 0.0005831834163655893,
-      "beta_recommended_uncertainty": 0.001284638299761141,
-      "beta_recommended_uncertainty_model": "random_effects_standard_error",
-      "beta_random_effects_mean": 0.008400307207161162,
-      "beta_random_effects_uncertainty": 0.001284638299761141,
-      "beta_between_flyby_tau": 0.0022266573940929613,
-      "beta_random_effects_prediction_uncertainty": 0.0025706611429517604,
-      "beta_hierarchical_median": 0.005266637993765226,
-      "beta_min": 0.004432860207985661,
-      "beta_max": 33.955832505982364,
+      "beta_mean": 8.453894883115067,
+      "beta_std": 12.652709475962235,
+      "beta_weighted_mean": 0.007800622187029295,
+      "beta_weighted_uncertainty": 6.291612128242237e-05,
+      "beta_recommended_uncertainty": 0.0010445680328726144,
+      "beta_recommended_uncertainty_model": "birge_scaled_fixed_effect",
+      "beta_random_effects_mean": 0.010904655971770011,
+      "beta_random_effects_uncertainty": 0.0018216215410952739,
+      "beta_between_flyby_tau": 0.0031803662577771412,
+      "beta_random_effects_prediction_uncertainty": 0.0036651104448010424,
+      "beta_hierarchical_median": 0.009032285470162956,
+      "beta_min": 0.005607145928100393,
+      "beta_max": 32.64543874011889,
       "n_fits": 6,
       "n_total_spacecraft": 12,
-      "chi2_consistency": 1178.3905540492274,
-      "reduced_chi2": 235.67811080984546,
-      "I_squared_percent": 99.57569245757963,
-      "heterogeneity_p_value": 1.4079923233989182e-252
+      "chi2_consistency": 1378.2232889060404,
+      "reduced_chi2": 275.6446577812081,
+      "I_squared_percent": 99.6372140827798,
+      "heterogeneity_p_value": 7.200432342912848e-296
     },
     "ppn_analysis": {
       "implied_gamma_deviation": 3.9999999200000014e-08,
@@ -102,20 +102,20 @@
         "r_sol_sun_m": 287386797.430775,
         "s_sun_surface": 0.5872895461545007,
         "s_sun_path_cassini": 0.8968223865386251,
-        "solar_beta_bare": 0.004740427344114228,
-        "beta_eff_sun_surface": 0.00278400342350323,
-        "beta_eff_sun_path_cassini": 0.004251321363961478,
-        "gamma_deviation_sun_surface": 0.011074351628320276,
-        "gamma_deviation_sun_path_cassini": 0.01686191462012227,
-        "margin_sun_surface": 0.002076871023417971,
-        "margin_sun_path_cassini": 0.0013640206653966096,
+        "solar_beta_bare": 0.007800622187029295,
+        "beta_eff_sun_surface": 0.004581223863943163,
+        "beta_eff_sun_path_cassini": 0.006995772606257762,
+        "gamma_deviation_sun_surface": 0.01815851897484976,
+        "gamma_deviation_sun_path_cassini": 0.02759696622437445,
+        "margin_sun_surface": 0.0012666231222852413,
+        "margin_sun_path_cassini": 0.0008334249429086058,
         "note": "UCD saturation radius ansatz extended to Sun (diagnostic only \u2014 not the canonical source charge; the Jakarta radial solution supplies S_sun <= 1e-8, compliant). Cassini path at ~4 R_sun during 2002 solar conjunction; linear source-charge map, Paper 0 \u00a77."
       }
     },
     "conclusion": {
       "tep_viable": true,
-      "recommended_beta": 0.004740427344114228,
-      "beta_uncertainty": 0.001284638299761141,
+      "recommended_beta": 0.007800622187029295,
+      "beta_uncertainty": 0.0010445680328726144,
       "ppn_gamma_deviation": 3.9999999200000014e-08,
       "ppn_gamma_deviation_max_fit": 3.9999999200000014e-08,
       "ppn_bound": 2.3e-05,
@@ -123,9 +123,19 @@
       "ppn_worst_fit_safety_margin": 575.0000115,
       "ppn_compliant": true,
       "n_supporting_flybys": 4,
-      "n_null_results": 8,
+      "n_null_results": 3,
+      "published_nulls_or_bounds": [
+        "Rosetta 2009",
+        "Juno",
+        "Rosetta 2007"
+      ],
+      "no_public_anomaly_report": [
+        "Stardust",
+        "OSIRIS-REx",
+        "BepiColombo"
+      ],
       "confidence": "limited",
-      "confidence_rationale": "Four literature-reported detections satisfy PPN constraints in the current fit set, but the sample remains small and per-flyby \u03b2 values span nearly an order of magnitude; per-flyby \u03b2 consistency \u03c7\u00b2\u22481178 indicates weak ensemble agreement",
+      "confidence_rationale": "Four literature-reported detections satisfy PPN constraints in the current fit set, but the sample remains small and per-flyby \u03b2 values span nearly an order of magnitude; per-flyby \u03b2 consistency \u03c7\u00b2\u22481378 indicates weak ensemble agreement",
       "caveats": [
         "Analysis relies on literature anomaly values, not independent DSN data analysis",
         "4 flybys yielded successful fits: NEAR, Galileo_1990, Rosetta_2005, Cassini",
@@ -133,14 +143,14 @@
         "screening restoration phase-boundary factor derived from first-principles PREM integration (Step 015); GNSS cross-check must agree before elevating confidence",
         "Null results at high altitude support restoration but do not independently constrain \u03b2",
         "Extreme between-flyby heterogeneity requires reporting random-effects scatter alongside the formal inverse-variance mean",
-        "Hierarchical Bayesian pooled \u03b2\u2080 median (Step 015) is 5.27e-03; per-flyby \u03b2 scatter remains large relative to this pooled scale"
+        "Hierarchical Bayesian pooled \u03b2\u2080 median (Step 015) is 9.03e-03; per-flyby \u03b2 scatter remains large relative to this pooled scale"
       ],
-      "physical_interpretation": "The fixed-effect pooled \u03b2 = 4.74e-03 is a flyby-response amplitude; Cassini compliance is evaluated on the solar source-charge projection S_\u03a3^(\u2299) \u2272 1e-8 (Jakarta radial solution), giving |\u03b3-1| = 4.00e-08, within the bound by a factor 5.8e+02. The Ambient Symmetry Restoration mechanism addresses both detections (NEAR, Galileo 1990, Rosetta 2005) and non-detections (MESSENGER, Juno) across varying flyby geometries.",
+      "physical_interpretation": "The fixed-effect pooled \u03b2 = 7.80e-03 is a flyby-response amplitude; Cassini compliance is evaluated on the solar source-charge projection S_\u03a3^(\u2299) \u2272 1e-8 (Jakarta radial solution), giving |\u03b3-1| = 4.00e-08, within the bound by a factor 5.8e+02. Juno remains a raw tension before mission-specific orbit determination.",
       "random_effects_beta_summary": {
-        "mean": 0.008400307207161162,
-        "uncertainty": 0.001284638299761141,
-        "between_flyby_tau": 0.0022266573940929613,
-        "prediction_uncertainty": 0.0025706611429517604,
+        "mean": 0.010904655971770011,
+        "uncertainty": 0.0018216215410952739,
+        "between_flyby_tau": 0.0031803662577771412,
+        "prediction_uncertainty": 0.0036651104448010424,
         "interpretation": "Population-level scatter summary for geometry-dependent fitted amplitudes; the fixed-effect weighted mean remains the restricted-tier pooled diagnostic."
       },
       "uncertainty": null,
@@ -150,13 +160,13 @@
       "calibration_status": "literature_and_pipeline_outputs",
       "data_source": "peer_reviewed_literature_and_pipeline_outputs",
       "recommended_action": "Replace literature anomaly inputs with independent DSN OD reanalysis before external claims",
-      "derivation": "Literature synthesis with beta-scatter consistency chi2~1178"
+      "derivation": "Literature synthesis with beta-scatter consistency chi2~1378"
     },
     "data_provenance": {
       "trajectory_source": "NASA JPL Horizons ephemeris system",
       "anomaly_source": "Peer-reviewed literature (Anderson et al. 2008)",
       "measurement_method": "DSN Doppler tracking + JPL ODP",
-      "acquisition_date": "2026-09-26T17:26:07.904979+00:00"
+      "acquisition_date": "2026-12-31T08:56:56.777794+00:00"
     }
   },
   "raw_data": {
@@ -173,23 +183,27 @@
           "sigma_mm_s": 0.13
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 0.3036414271704807,
-          "dv_grad_mm_s": 0.17754586128672503,
-          "dv_disf_mm_s": 0.12609556588375567,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 0.14689341144189072,
+          "dv_grad_mm_s": 0.12457845551670733,
+          "dv_disf_mm_s": 0.022314955925183386,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 396.45514356702785,
+          "cmb_direction_cosine": 0.24076648477853319,
+          "disformal_factor": 1.1791237163169896,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.080657062017727,
             "f_j2": 0.7634680971376387,
-            "f_plasma_core": 0.6148903575686837,
+            "f_plasma_core": 0.43144960126282594,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.5073135621602208,
-            "plasma_density_cm3": 20291.682934469423,
-            "plasma_screening_factor": 0.0001487545802289149,
-            "plasma_sign_factor": -0.6729998435920799,
+            "f_geometry_core": 0.35596628149239123,
+            "plasma_density_cm3": 77389.10108594249,
+            "plasma_screening_factor": 2.8563712342743156e-09,
+            "plasma_sign_factor": -0.14680856556990352,
             "asymmetry_cancellation_factor": 1.0,
-            "geometry_envelope": 0.5073135621602208
+            "geometry_envelope": 0.35596628149239123
           }
         },
         "cos_dec_asymmetry": 0.625,
@@ -207,9 +221,9 @@
         },
         "fit": {
           "beta_initial": 0.0001,
-          "beta_fitted": 0.004432860207985661,
-          "beta_eff": 0.0015481265049078789,
-          "uncertainty": 4.281365728366537e-05,
+          "beta_fitted": 0.00916310668251082,
+          "beta_eff": 0.0032001118142499724,
+          "uncertainty": 8.849954448190242e-05,
           "snr": 103.53846153846155,
           "excluded": false,
           "exclusion_reason": null,
@@ -217,7 +231,7 @@
           "ppn_gamma_deviation": 3.9999999200000014e-08,
           "status": "allowed",
           "sign_agreement": true,
-          "sign_product": 4.0870136097146705,
+          "sign_product": 1.9771853180078491,
           "strict_sign_gate": false,
           "amplitude_matched_reference_only": false
         }
@@ -234,23 +248,27 @@
           "sigma_mm_s": 0.08
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 0.027287902947916113,
-          "dv_grad_mm_s": 0.02329341078837007,
-          "dv_disf_mm_s": 0.003994492159546042,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 0.025844591278177075,
+          "dv_grad_mm_s": 0.024695672776652123,
+          "dv_disf_mm_s": 0.0011489185015249523,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 403.1120782761932,
+          "cmb_direction_cosine": 0.25801449993994086,
+          "disformal_factor": 1.04652306952379,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.0608223618522366,
             "f_j2": 0.6185041872308088,
-            "f_plasma_core": 0.4776785281517298,
+            "f_plasma_core": 0.5064347480428983,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.31341590366026323,
-            "plasma_density_cm3": 53683.71568421961,
-            "plasma_screening_factor": 7.479630329357186e-11,
-            "plasma_sign_factor": 1.0,
+            "f_geometry_core": 0.3322835230148871,
+            "plasma_density_cm3": 43293.83381360708,
+            "plasma_screening_factor": 1.6600492812575375e-05,
+            "plasma_sign_factor": 0.1679002058219663,
             "asymmetry_cancellation_factor": 1.0,
-            "geometry_envelope": 0.31341590366026323
+            "geometry_envelope": 0.3322835230148871
           }
         },
         "cos_dec_asymmetry": 0.149,
@@ -268,9 +286,9 @@
         },
         "fit": {
           "beta_initial": 0.0001,
-          "beta_fitted": 0.014365339863169504,
-          "beta_eff": 0.005016933165209881,
-          "uncertainty": 0.0002931702012891736,
+          "beta_fitted": 0.01516758364567371,
+          "beta_eff": 0.005297107771405432,
+          "uncertainty": 0.00030954252338109617,
           "snr": 49.0,
           "excluded": false,
           "exclusion_reason": null,
@@ -278,7 +296,7 @@
           "ppn_gamma_deviation": 3.9999999200000014e-08,
           "status": "allowed",
           "sign_agreement": true,
-          "sign_product": 0.10696857955583117,
+          "sign_product": 0.10131079781045413,
           "strict_sign_gate": false,
           "amplitude_matched_reference_only": false
         }
@@ -295,23 +313,27 @@
           "sigma_mm_s": 1.0
         },
         "tep_predictions": {
-          "dv_tep_mm_s": -1.0590393289654255e-05,
-          "dv_grad_mm_s": -1.1092266865508048e-05,
-          "dv_disf_mm_s": 5.018735758537929e-07,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": -1.1117495961218441e-05,
+          "dv_grad_mm_s": -1.1644348675748644e-05,
+          "dv_disf_mm_s": 5.26852714530203e-07,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 339.7097502662063,
+          "cmb_direction_cosine": -0.9566495241543538,
+          "disformal_factor": 0.9547546428571428,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.0582372648224307,
             "f_j2": 0.5554599846704401,
-            "f_plasma_core": 0.6519093297719187,
+            "f_plasma_core": 0.6843560142284895,
             "f_velocity": 0.6086884717269062,
-            "f_geometry_core": 0.23324809290825335,
-            "plasma_density_cm3": 15813.54307238807,
-            "plasma_screening_factor": 0.001040307901037897,
-            "plasma_sign_factor": -0.6511606106950714,
+            "f_geometry_core": 0.24485726449863207,
+            "plasma_density_cm3": 12702.300558607734,
+            "plasma_screening_factor": 0.039590927086888224,
+            "plasma_sign_factor": -0.888974701083585,
             "asymmetry_cancellation_factor": 0.006162037037037035,
-            "geometry_envelope": 0.0014372833873189125
+            "geometry_envelope": 0.0015088195326281445
           }
         },
         "cos_dec_asymmetry": -0.022,
@@ -329,9 +351,9 @@
         },
         "fit": {
           "beta_initial": 0.0001,
-          "beta_fitted": 18.885039915881105,
-          "beta_eff": 6.595387507900716,
-          "uncertainty": 9.442519957940553,
+          "beta_fitted": 17.989662483140734,
+          "beta_eff": 6.2826870232284,
+          "uncertainty": 8.994831241570367,
           "snr": 2.0,
           "excluded": false,
           "exclusion_reason": null,
@@ -339,7 +361,7 @@
           "ppn_gamma_deviation": 3.9999999200000014e-08,
           "status": "allowed",
           "sign_agreement": true,
-          "sign_product": 2.118078657930851e-05,
+          "sign_product": 2.2234991922436883e-05,
           "strict_sign_gate": false,
           "amplitude_matched_reference_only": false
         }
@@ -356,23 +378,27 @@
           "sigma_mm_s": 1.0
         },
         "tep_predictions": {
-          "dv_tep_mm_s": -0.006922072390837614,
-          "dv_grad_mm_s": -0.014945276736485835,
-          "dv_disf_mm_s": 0.008023204345648221,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": -0.007886132587661012,
+          "dv_grad_mm_s": -0.016428310088176978,
+          "dv_disf_mm_s": 0.008542177500515965,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 411.60310557662257,
+          "cmb_direction_cosine": 0.8635029792354623,
+          "disformal_factor": 0.48003309806870853,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.0804254668676425,
             "f_j2": 0.8590872110477069,
-            "f_plasma_core": 0.18482943289223225,
+            "f_plasma_core": 0.20317022498236206,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.17155492777200304,
-            "plasma_density_cm3": 1385164.6295424853,
-            "plasma_screening_factor": 5.279266815169121e-262,
+            "f_geometry_core": 0.1885784786917212,
+            "plasma_density_cm3": 1009152.1894909261,
+            "plasma_screening_factor": 3.837156252888089e-112,
             "plasma_sign_factor": 1.0,
             "asymmetry_cancellation_factor": 1.0,
-            "geometry_envelope": 0.17155492777200304
+            "geometry_envelope": 0.1885784786917212
           }
         },
         "cos_dec_asymmetry": -0.17,
@@ -390,9 +416,9 @@
         },
         "fit": {
           "beta_initial": 0.0001,
-          "beta_fitted": 0.06645408687272297,
-          "beta_eff": 0.023208341436479145,
-          "uncertainty": 0.014446540624504995,
+          "beta_fitted": 0.05833023917448916,
+          "beta_eff": 0.020371179118386186,
+          "uncertainty": 0.012680486777062861,
           "snr": 4.6,
           "excluded": false,
           "exclusion_reason": null,
@@ -400,7 +426,7 @@
           "ppn_gamma_deviation": 3.9999999200000014e-08,
           "status": "allowed",
           "sign_agreement": true,
-          "sign_product": 0.03184153299785302,
+          "sign_product": 0.03627620990324065,
           "strict_sign_gate": false,
           "amplitude_matched_reference_only": false
         }
@@ -417,23 +443,27 @@
           "sigma_mm_s": 0.03
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 0.03495619047181799,
-          "dv_grad_mm_s": 0.03476804670526763,
-          "dv_disf_mm_s": 0.00018814376655035964,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 0.03210189324624568,
+          "dv_grad_mm_s": 0.03192911208710835,
+          "dv_disf_mm_s": 0.0001727811591373321,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 369.946800448484,
+          "cmb_direction_cosine": -0.5717577487937904,
+          "disformal_factor": 1.005411398809524,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.0530436749333894,
             "f_j2": 0.37607278225563295,
-            "f_plasma_core": 0.9139564906151764,
+            "f_plasma_core": 0.8393286939289253,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.36194602247447005,
-            "plasma_density_cm3": 1748.671150131919,
-            "plasma_screening_factor": 0.467903140184298,
+            "f_geometry_core": 0.332391842976887,
+            "plasma_density_cm3": 3964.576328943825,
+            "plasma_screening_factor": 0.3649965983782897,
             "plasma_sign_factor": -1.0,
             "asymmetry_cancellation_factor": 1.0,
-            "geometry_envelope": 0.36194602247447005
+            "geometry_envelope": 0.332391842976887
           }
         },
         "cos_dec_asymmetry": 0.173,
@@ -451,9 +481,9 @@
         },
         "fit": {
           "beta_initial": 0.0001,
-          "beta_fitted": 0.005149302528978886,
-          "beta_eff": 0.0017983359169640592,
-          "uncertainty": 8.582170881631476e-05,
+          "beta_fitted": 0.005607145928100393,
+          "beta_eff": 0.001958232567889401,
+          "uncertainty": 9.345243213500656e-05,
           "snr": 60.00000000000001,
           "excluded": false,
           "exclusion_reason": null,
@@ -461,7 +491,7 @@
           "ppn_gamma_deviation": 3.9999999200000014e-08,
           "status": "allowed",
           "sign_agreement": true,
-          "sign_product": 0.06292114284927239,
+          "sign_product": 0.05778340784324223,
           "strict_sign_gate": false,
           "amplitude_matched_reference_only": false
         }
@@ -478,23 +508,27 @@
           "sigma_mm_s": 0.05
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 1.3222638172343492e-05,
-          "dv_grad_mm_s": 1.2728117537728261e-05,
-          "dv_disf_mm_s": 4.945206346152307e-07,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 1.3032964778355386e-05,
+          "dv_grad_mm_s": 1.2714893884371681e-05,
+          "dv_disf_mm_s": 3.1807089398370484e-07,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 403.2486430658749,
+          "cmb_direction_cosine": 0.6122746857681072,
+          "disformal_factor": 1.0250156152993661,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.1356634321612977,
             "f_j2": 0.07060895541940684,
-            "f_plasma_core": 0.9853980557488055,
+            "f_plasma_core": 0.9843742938084519,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.07901710782096327,
-            "plasma_density_cm3": 251.26982546407675,
-            "plasma_screening_factor": 0.896611063565007,
-            "plasma_sign_factor": 0.8831820337691482,
+            "f_geometry_core": 0.07893501438963167,
+            "plasma_density_cm3": 269.4965516756012,
+            "plasma_screening_factor": 0.933783268939082,
+            "plasma_sign_factor": 1.0,
             "asymmetry_cancellation_factor": 0.02274537037037038,
-            "geometry_envelope": 0.0017972733829832996
+            "geometry_envelope": 0.0017954061374826878
           }
         },
         "cos_dec_asymmetry": 0.034,
@@ -538,33 +572,37 @@
           "sigma_mm_s": 0.05
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 0.00023863365772426885,
-          "dv_grad_mm_s": 0.00022885854783638425,
-          "dv_disf_mm_s": 9.775109887884606e-06,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 0.00010950970333826077,
+          "dv_grad_mm_s": 0.00010570541449307823,
+          "dv_disf_mm_s": 3.804288845182547e-06,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 406.41179447116986,
+          "cmb_direction_cosine": 0.7957032125800406,
+          "disformal_factor": 1.035989536235456,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.0194214516948295,
             "f_j2": 0.27622733124036164,
-            "f_plasma_core": 0.9734096662043497,
+            "f_plasma_core": 0.8625590989056107,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.27410443995481265,
-            "plasma_density_cm3": 469.9642642502133,
-            "plasma_screening_factor": 0.8153662609727124,
-            "plasma_sign_factor": 0.5499940478089507,
-            "asymmetry_cancellation_factor": 0.030425939097142113,
-            "geometry_envelope": 0.008339884996321377
+            "f_geometry_core": 0.24288979957983675,
+            "plasma_density_cm3": 3184.782348385286,
+            "plasma_screening_factor": 0.4450229323507846,
+            "plasma_sign_factor": -1.0,
+            "asymmetry_cancellation_factor": 0.03018199706910885,
+            "geometry_envelope": 0.007330899219035069
           }
         },
-        "cos_dec_asymmetry": 0.037462427020661826,
+        "cos_dec_asymmetry": 0.0373620390694388,
         "disformal_transition": {
-          "xi": 0.012749207584400015,
-          "xi_abs": 0.012749207584400015,
+          "xi": 0.012715043571790551,
+          "xi_abs": 0.012715043571790551,
           "regime_classification": "conformal_dominated",
           "v_trans_km_s": 16.8,
           "v_over_v_trans": 0.7922619047619047,
-          "cos_dec_asymmetry": 0.037462427020661826,
+          "cos_dec_asymmetry": 0.0373620390694388,
           "field_gradient_ratio": 0.5421877923822795,
           "definition": "(v/v_trans)^2 * |asym| * (|grad_phi|/|grad_phi_earth|) * sgn(asym)",
           "field_gradient_ratio_r_m": 8943000.0,
@@ -598,23 +636,27 @@
           "sigma_mm_s": 0.01
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 5.8900043155992084e-08,
-          "dv_grad_mm_s": 5.8890937845810266e-08,
-          "dv_disf_mm_s": 9.105310181818204e-12,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 6.126430145177202e-08,
+          "dv_grad_mm_s": 6.12546861425041e-08,
+          "dv_disf_mm_s": 9.61530926791973e-12,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 351.31355890755077,
+          "cmb_direction_cosine": 0.005186524759897411,
+          "disformal_factor": 1.0001569726313764,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.1096100664743906,
             "f_j2": 0.30920472318929887,
-            "f_plasma_core": 0.9152563498615215,
+            "f_plasma_core": 0.951992657978871,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.3140214089935582,
-            "plasma_density_cm3": 1716.7755441545248,
-            "plasma_screening_factor": 0.47443015559579815,
-            "plasma_sign_factor": -1.0,
+            "f_geometry_core": 0.3266255141035386,
+            "plasma_density_cm3": 891.0314461622881,
+            "plasma_screening_factor": 0.7973062962969548,
+            "plasma_sign_factor": 0.11279541575864549,
             "asymmetry_cancellation_factor": 7.233796296296299e-05,
-            "geometry_envelope": 2.2715669053353462e-05
+            "geometry_envelope": 2.362742434198052e-05
           }
         },
         "cos_dec_asymmetry": 0.005,
@@ -632,9 +674,9 @@
         },
         "fit": {
           "beta_initial": 0.0001,
-          "beta_fitted": 33.955832505982364,
-          "beta_eff": 11.858692093205269,
-          "uncertainty": 16.977916252991182,
+          "beta_fitted": 32.64543874011889,
+          "beta_eff": 11.401051828090495,
+          "uncertainty": 16.322719370059446,
           "snr": 2.0,
           "excluded": false,
           "exclusion_reason": null,
@@ -642,7 +684,7 @@
           "ppn_gamma_deviation": 3.9999999200000014e-08,
           "status": "allowed",
           "sign_agreement": true,
-          "sign_product": 1.1780008631198417e-09,
+          "sign_product": 1.2252860290354403e-09,
           "strict_sign_gate": false,
           "amplitude_matched_reference_only": false
         }
@@ -650,8 +692,8 @@
       "Juno": {
         "spacecraft": "Juno",
         "perigee": {
-          "altitude_km": 817.4,
-          "velocity_km_s": 14.79,
+          "altitude_km": 559.0,
+          "velocity_km_s": 14.93,
           "datetime": "2013-10-09"
         },
         "observed": {
@@ -659,36 +701,40 @@
           "sigma_mm_s": 0.02
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 0.002618348479487422,
-          "dv_grad_mm_s": 0.002610458844874764,
-          "dv_disf_mm_s": 7.88963461265807e-06,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 0.03868423940381526,
+          "dv_grad_mm_s": 0.03834758541278129,
+          "dv_disf_mm_s": 0.0003366539910339694,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 377.86470732010315,
+          "cmb_direction_cosine": -0.45786998208674706,
+          "disformal_factor": 1.0087790140476944,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.0878484300876328,
-            "f_j2": 0.6642777979240975,
-            "f_plasma_core": 0.5954180980711038,
+            "f_j2": 0.7558934539747388,
+            "f_plasma_core": 0.49408080774671354,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.4302690996675999,
-            "plasma_density_cm3": 23155.499332327203,
-            "plasma_screening_factor": 4.2882631882685885e-05,
-            "plasma_sign_factor": -0.529765624181792,
-            "asymmetry_cancellation_factor": 0.1873223904617232,
-            "geometry_envelope": 0.08059903629154824
+            "f_geometry_core": 0.40628141657533595,
+            "plasma_density_cm3": 47437.67045694743,
+            "plasma_screening_factor": 5.789198841412811e-06,
+            "plasma_sign_factor": -0.41622540621080684,
+            "asymmetry_cancellation_factor": 1.0,
+            "geometry_envelope": 0.40628141657533595
           }
         },
-        "cos_dec_asymmetry": 0.06866116107077225,
+        "cos_dec_asymmetry": 0.1975719169474418,
         "disformal_transition": {
-          "xi": 0.043813742617986644,
-          "xi_abs": 0.043813742617986644,
+          "xi": 0.13662404573676523,
+          "xi_abs": 0.13662404573676523,
           "regime_classification": "mixed",
           "v_trans_km_s": 16.8,
-          "v_over_v_trans": 0.8803571428571427,
-          "cos_dec_asymmetry": 0.06866116107077225,
-          "field_gradient_ratio": 0.8233441895878267,
+          "v_over_v_trans": 0.8886904761904761,
+          "cos_dec_asymmetry": 0.1975719169474418,
+          "field_gradient_ratio": 0.8755901674842436,
           "definition": "(v/v_trans)^2 * |asym| * (|grad_phi|/|grad_phi_earth|) * sgn(asym)",
-          "field_gradient_ratio_r_m": 7188400.0,
+          "field_gradient_ratio_r_m": 6930000.0,
           "field_gradient_ratio_r_ref_m": 6372000.0
         },
         "fit": {
@@ -719,33 +765,37 @@
           "sigma_mm_s": null
         },
         "tep_predictions": {
-          "dv_tep_mm_s": -6.661795574435252e-05,
-          "dv_grad_mm_s": -8.011418965139675e-05,
-          "dv_disf_mm_s": 1.3496233907044227e-05,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": -4.365364382956282e-05,
+          "dv_grad_mm_s": -5.075933088899297e-05,
+          "dv_disf_mm_s": 7.105687059430149e-06,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 400.8058940716715,
+          "cmb_direction_cosine": 0.5195710202326154,
+          "disformal_factor": 0.8600122000234838,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.097043034711868,
             "f_j2": 0.04955044522445956,
-            "f_plasma_core": 0.9475807971754403,
+            "f_plasma_core": 0.9543708595292001,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.05150951688464664,
-            "plasma_density_cm3": 982.9563443073927,
-            "plasma_screening_factor": 0.6525132405696074,
-            "plasma_sign_factor": -1.0,
-            "asymmetry_cancellation_factor": 0.08855511841932871,
-            "geometry_envelope": 0.004561431367442295
+            "f_geometry_core": 0.05187861768586733,
+            "plasma_density_cm3": 842.2405779294238,
+            "plasma_screening_factor": 0.8072572902575614,
+            "plasma_sign_factor": -0.3879063225895758,
+            "asymmetry_cancellation_factor": 0.08821721465498877,
+            "geometry_envelope": 0.0045765871523982555
           }
         },
-        "cos_dec_asymmetry": -0.053487520847351866,
+        "cos_dec_asymmetry": -0.05341940255015876,
         "disformal_transition": {
-          "xi": -0.00481851993649719,
-          "xi_abs": 0.00481851993649719,
+          "xi": -0.004812383376644249,
+          "xi_abs": 0.004812383376644249,
           "regime_classification": "conformal_dominated",
           "v_trans_km_s": 16.8,
           "v_over_v_trans": 0.6136904761904762,
-          "cos_dec_asymmetry": -0.053487520847351866,
+          "cos_dec_asymmetry": -0.05341940255015876,
           "field_gradient_ratio": 0.23920068792901364,
           "definition": "(v/v_trans)^2 * |asym| * (|grad_phi|/|grad_phi_earth|) * sgn(asym)",
           "field_gradient_ratio_r_m": 12379900.0,
@@ -778,33 +828,37 @@
           "sigma_mm_s": 0.02
         },
         "tep_predictions": {
-          "dv_tep_mm_s": 4.2672655551157307e-07,
-          "dv_grad_mm_s": 3.667542276263438e-07,
-          "dv_disf_mm_s": 5.997232788522926e-08,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": 3.785304984811366e-07,
+          "dv_grad_mm_s": 3.2916386157295367e-07,
+          "dv_disf_mm_s": 4.9366636908182953e-08,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 382.87770732708816,
+          "cmb_direction_cosine": 0.8782403950472529,
+          "disformal_factor": 1.1499758712037156,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.1444983941896427,
             "f_j2": 0.00018053445970966697,
-            "f_plasma_core": 0.9998850872373294,
+            "f_plasma_core": 0.9995916869656813,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.00020659765579779578,
-            "plasma_density_cm3": 1.9156896537736887,
-            "plasma_screening_factor": 0.9991683115366207,
+            "f_geometry_core": 0.00020653703302313234,
+            "plasma_density_cm3": 6.8112420392555295,
+            "plasma_screening_factor": 0.9982699569280096,
             "plasma_sign_factor": 1.0,
             "asymmetry_cancellation_factor": 1.0,
-            "geometry_envelope": 0.00020659765579779578
+            "geometry_envelope": 0.00020653703302313234
           }
         },
-        "cos_dec_asymmetry": 0.14964087986363117,
+        "cos_dec_asymmetry": 0.14981241963322212,
         "disformal_transition": {
-          "xi": 0.0006350850667895636,
-          "xi_abs": 0.0006350850667895636,
+          "xi": 0.0006358130920867084,
+          "xi_abs": 0.0006358130920867084,
           "regime_classification": "conformal_dominated",
           "v_trans_km_s": 16.8,
           "v_over_v_trans": 0.5071428571428571,
-          "cos_dec_asymmetry": 0.14964087986363117,
+          "cos_dec_asymmetry": 0.14981241963322212,
           "field_gradient_ratio": 0.016501408735524324,
           "definition": "(v/v_trans)^2 * |asym| * (|grad_phi|/|grad_phi_earth|) * sgn(asym)",
           "field_gradient_ratio_r_m": 23610100.0,
@@ -837,33 +891,37 @@
           "sigma_mm_s": 0.03
         },
         "tep_predictions": {
-          "dv_tep_mm_s": -6.910441510321669e-08,
-          "dv_grad_mm_s": -7.695445709690507e-08,
-          "dv_disf_mm_s": 7.850041993688388e-09,
-          "model_version": "v5.4-Yogyakarta-geometry-envelope",
+          "dv_tep_mm_s": -5.130326201823754e-08,
+          "dv_grad_mm_s": -5.7219829187633356e-08,
+          "dv_disf_mm_s": 5.916567169395813e-09,
+          "model_version": "v5.5-Yogyakarta-geometry-envelope",
+          "response_method": "common_perigee",
+          "cmb_speed_km_s": 364.7054644429845,
+          "cmb_direction_cosine": 0.9989633288282206,
+          "disformal_factor": 0.8965993563176429,
           "topology_n": 3,
           "beta_reference": 0.0001,
           "geometry_envelope": {
             "f_inclination": 1.050282178035775,
             "f_j2": 0.0017482684539383933,
-            "f_plasma_core": 0.9975756317267708,
+            "f_plasma_core": 0.9996715678407105,
             "f_velocity": 1.0,
-            "f_geometry_core": 0.0018317236346956675,
-            "plasma_density_cm3": 40.619301462991714,
-            "plasma_screening_factor": 0.982512676314421,
+            "f_geometry_core": 0.0018355721406080163,
+            "plasma_density_cm3": 5.4777668189103625,
+            "plasma_screening_factor": 0.998608421418457,
             "plasma_sign_factor": 1.0,
-            "asymmetry_cancellation_factor": 0.021808174850475776,
-            "geometry_envelope": 3.994654930319213e-05
+            "asymmetry_cancellation_factor": 0.021799850523805515,
+            "geometry_envelope": 4.001519829091647e-05
           }
         },
-        "cos_dec_asymmetry": -0.03352645897833417,
+        "cos_dec_asymmetry": -0.03352219267734624,
         "disformal_transition": {
-          "xi": -0.00033297488439078314,
-          "xi_abs": 0.00033297488439078314,
+          "xi": -0.0003329325127499501,
+          "xi_abs": 0.0003329325127499501,
           "regime_classification": "conformal_dominated",
           "v_trans_km_s": 16.8,
           "v_over_v_trans": 0.45178571428571423,
-          "cos_dec_asymmetry": -0.03352645897833417,
+          "cos_dec_asymmetry": -0.03352219267734624,
           "field_gradient_ratio": 0.04865850957666969,
           "definition": "(v/v_trans)^2 * |asym| * (|grad_phi|/|grad_phi_earth|) * sgn(asym)",
           "field_gradient_ratio_r_m": 19068300.0,
@@ -921,78 +979,129 @@
         "note": "EGM96/WGS84 zonal harmonics and Jakarta v0.8 coupling scales from scripts/utils/physics.py; not fitted in Step 008 restricted tier."
       }
     },
-    "coupling_constant": 0.0016555408633894457,
-    "beta": 0.004740427344114228,
-    "beta_eff": 0.0016555408633894457,
-    "uncertainty": 0.001284638299761141,
-    "chi2": 1178.3905540492274,
+    "coupling_constant": 0.0027242794484602386,
+    "beta": 0.007800622187029295,
+    "beta_eff": 0.0027242794484602386,
+    "uncertainty": 0.0010445680328726144,
+    "chi2": 1378.2232889060404,
     "dof": 5,
-    "reduced_chi2": 235.67811080984546,
-    "p_value": 1.4079923233989182e-252,
+    "reduced_chi2": 275.6446577812081,
+    "p_value": 7.200432342912848e-296,
     "overall_analysis": {
       "n_fits": 6,
       "n_primary_detections": 6,
       "n_excluded": 0,
       "beta_statistics": {
-        "mean": 8.821879001889387,
-        "std": 13.18265696365941,
-        "weighted_mean": 0.004740427344114228,
-        "weighted_uncertainty": 0.0005831834163655893,
-        "inflated_uncertainty": 0.0005831834163655893,
-        "random_effects_mean": 0.008400307207161162,
-        "random_effects_uncertainty": 0.001284638299761141,
-        "between_flyby_tau": 0.0022266573940929613,
-        "random_effects_prediction_uncertainty": 0.0025706611429517604,
-        "min": 0.004432860207985661,
-        "max": 33.955832505982364
+        "mean": 8.453894883115067,
+        "std": 12.652709475962235,
+        "weighted_mean": 0.007800622187029295,
+        "weighted_uncertainty": 6.291612128242237e-05,
+        "influence": {
+          "NEAR": {
+            "weight_fraction": 0.5054076499693237,
+            "leave_one_out_mean": 0.006408344108045162
+          },
+          "Galileo_1990": {
+            "weight_fraction": 0.041312668163926605,
+            "leave_one_out_mean": 0.007483158062897679
+          },
+          "Cassini": {
+            "weight_fraction": 4.892578951463724e-11,
+            "leave_one_out_mean": 0.007800621307252505
+          },
+          "Galileo_1992": {
+            "weight_fraction": 2.4617958252341353e-05,
+            "leave_one_out_mean": 0.007799378220403871
+          },
+          "Rosetta_2005": {
+            "weight_fraction": 0.45325506384471437,
+            "leave_one_out_mean": 0.00961902809449674
+          },
+          "MESSENGER_2005": {
+            "weight_fraction": 1.4857264457386952e-11,
+            "leave_one_out_mean": 0.007800621702123273
+          }
+        },
+        "inflated_uncertainty": 0.0010445680328726144,
+        "random_effects_mean": 0.010904655971770011,
+        "random_effects_uncertainty": 0.0018216215410952739,
+        "between_flyby_tau": 0.0031803662577771412,
+        "random_effects_prediction_uncertainty": 0.0036651104448010424,
+        "min": 0.005607145928100393,
+        "max": 32.64543874011889
       },
       "beta_eff_statistics": {
-        "mean": 3.080941889688258,
-        "std": 4.603894481893295,
-        "weighted_mean": 0.0016555408633894457,
-        "weighted_uncertainty": 0.00020367024037253755,
-        "random_effects_mean": 0.002933712688107611,
-        "random_effects_uncertainty": 0.00044864545863577775,
-        "between_flyby_tau": 0.0007776350183419936,
-        "random_effects_prediction_uncertainty": 0.0008977744534716166,
-        "min": 0.0015481265049078789,
-        "max": 11.858692093205269,
-        "ppn_gamma_deviation": 5.4816311007045424e-06
+        "mean": 2.952427580431804,
+        "std": 4.418816290066862,
+        "weighted_mean": 0.0027242794484602386,
+        "weighted_uncertainty": 2.197274679852296e-05,
+        "inflated_uncertainty": 0.0003648036215886937,
+        "random_effects_mean": 0.0038083282902508686,
+        "random_effects_uncertainty": 0.0006361808081834854,
+        "between_flyby_tau": 0.0011107070983447087,
+        "random_effects_prediction_uncertainty": 0.0012799985464891416,
+        "min": 0.001958232567889401,
+        "max": 11.401051828090495,
+        "ppn_gamma_deviation": 1.4843397026605643e-05
       },
       "heterogeneity_tests": {
-        "chi_squared": 1178.3905540492274,
+        "chi_squared": 1378.2232889060404,
         "degrees_of_freedom": 5,
-        "reduced_chi_squared": 235.67811080984546,
-        "cochran_Q": 1178.3905540492274,
-        "I_squared_percent": 99.57569245757963,
+        "reduced_chi_squared": 275.6446577812081,
+        "cochran_Q": 1378.2232889060404,
+        "I_squared_percent": 99.6372140827798,
         "heterogeneity_interpretation": "extreme",
-        "p_value": 1.4079923233989182e-252,
+        "p_value": 7.200432342912848e-296,
         "limitation_note": "TEP v0.8 Interpretation: High I\u00b2 may reflect PHYSICAL geometry-dependent \u03b2_eff variation, but it also means the inverse-variance fixed-effect uncertainty is not a population-level uncertainty. Each flyby samples different Temporal Shear \u03a3_\u03bc = \u2207_\u03bc ln A(\u03c6) due to altitude, latitude, velocity, and trajectory asymmetry. The Step 008 inverse-variance mean over all qualified fits is the primary pooled diagnostic; beta_statistics_sign_gated_diagnostic records the legacy sign-agreement-restricted subset when it differs."
       },
-      "recommended_beta": 0.004740427344114228,
-      "recommended_beta_eff": 0.0016555408633894457,
-      "recommended_uncertainty": 0.001284638299761141,
-      "recommended_uncertainty_model": "random_effects_standard_error",
+      "recommended_beta": 0.007800622187029295,
+      "recommended_beta_eff": 0.0027242794484602386,
+      "recommended_uncertainty": 0.0010445680328726144,
+      "recommended_uncertainty_model": "birge_scaled_fixed_effect",
       "beta_statistics_sign_gated_diagnostic": {
         "n_fits": 6,
-        "mean": 8.821879001889387,
-        "std": 13.18265696365941,
-        "weighted_mean": 0.004740427344114228,
-        "weighted_uncertainty": 0.0005831834163655893,
-        "inflated_uncertainty": 0.0005831834163655893,
-        "weighted_mean_beta_eff": 0.0016555408633894457,
-        "weighted_uncertainty_beta_eff": 0.00020367024037253755
+        "mean": 8.453894883115067,
+        "std": 12.652709475962235,
+        "weighted_mean": 0.007800622187029295,
+        "weighted_uncertainty": 6.291612128242237e-05,
+        "inflated_uncertainty": 0.0010445680328726144,
+        "weighted_mean_beta_eff": 0.0027242794484602386,
+        "weighted_uncertainty_beta_eff": 2.197274679852296e-05
       },
-      "recommended_beta_sign_gated_diagnostic": 0.004740427344114228,
-      "recommended_uncertainty_sign_gated_diagnostic": 0.0005831834163655893,
+      "recommended_beta_sign_gated_diagnostic": 0.007800622187029295,
+      "recommended_uncertainty_sign_gated_diagnostic": 0.0010445680328726144,
       "ensemble_selection": {
         "strict_sign_gate": false,
         "n_snr_qualified_beta_fits": 6,
         "n_sign_agreement_at_reference_beta": 6,
+        "ungated_sign_concordance": {
+          "n_ungated_nonzero_anomalies": 7,
+          "n_ungated_sign_matches": 7,
+          "ungated_nonzero_missions": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "MESSENGER_2005"
+          ],
+          "ungated_sign_matched_missions": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "MESSENGER_2005"
+          ],
+          "binomial_p_one_sided": 0.0078125,
+          "note": "Sign agreement is evaluated here on the UNGATED set of all published nonzero anomalies prior to S/N >= 2 and sign-agreement pre-fit gating."
+        },
         "note": "recommended_beta is the inverse-variance mean over all S/N-qualified flybys with a successful closed-form \u03b2 fit in this run. recommended_beta_sign_gated_diagnostic restricts to sign_agreement==true (\u0394v_obs\u00b7\u0394v_TEP(\u03b2_ref) \u2265 0) for backward-compatible reporting."
       },
-      "t_critical": 2.570581835636314,
-      "t_confidence_interval": 0.0014991206969537133,
+      "t_critical": 2.5705818356363146,
+      "t_confidence_interval": 0.0026851476113886994,
       "ppn_compliance": true
     },
     "ensemble_config": {
@@ -1006,51 +1115,51 @@
     "robustness_analysis": {
       "bootstrap": {
         "n_bootstrap": 10000,
-        "bootstrap_mean": 0.04504018881332528,
-        "bootstrap_std": 0.9542444181535013,
-        "bootstrap_median": 0.004771494151365999,
-        "ci_95_lower": 0.004420424559673064,
-        "ci_95_upper": 0.014672999460821836,
-        "ci_68_lower": 0.004540689720151524,
-        "ci_68_upper": 0.005926731120595575,
+        "bootstrap_mean": 0.045781786821111115,
+        "bootstrap_std": 0.9108917702099528,
+        "bootstrap_median": 0.007841236350388704,
+        "ci_95_lower": 0.005583674026666898,
+        "ci_95_upper": 0.015495351337285121,
+        "ci_68_lower": 0.006387047753331153,
+        "ci_68_upper": 0.009647100655551154,
         "status": "success"
       },
       "leave_one_out": {
         "status": "success",
         "leave_one_out_results": {
           "NEAR": {
-            "beta_without_this": 0.005878703654437468,
+            "beta_without_this": 0.006408344108045163,
             "remaining_n": 5
           },
           "Galileo_1990": {
-            "beta_without_this": 0.004576065142758517,
+            "beta_without_this": 0.007483158062897679,
             "remaining_n": 5
           },
           "Cassini": {
-            "beta_without_this": 0.004740427038534782,
+            "beta_without_this": 0.007800621307252506,
             "remaining_n": 5
           },
           "Galileo_1992": {
-            "beta_without_this": 0.004740000619533843,
+            "beta_without_this": 0.007799378220403871,
             "remaining_n": 5
           },
           "Rosetta_2005": {
-            "beta_without_this": 0.00464079676690395,
+            "beta_without_this": 0.00961902809449674,
             "remaining_n": 5
           },
           "MESSENGER_2005": {
-            "beta_without_this": 0.004740427174142748,
+            "beta_without_this": 0.007800621702123273,
             "remaining_n": 5
           }
         },
-        "stability_coefficient": 0.09173183928383276,
+        "stability_coefficient": 0.12070595625472269,
         "conclusion_robust": true,
-        "interpretation": "highly robust"
+        "interpretation": "moderately robust"
       },
       "statistical_power": {
         "status": "success",
         "n_current": 6,
-        "effect_size_cv": 1.4943139620069683,
+        "effect_size_cv": 1.496672202682984,
         "cv_detectable_80_percent_power": 1.1437423758834482,
         "heterogeneity_detectable": true,
         "n_required_for_current_cv": 4.0,
@@ -1115,18 +1224,18 @@
         "models": {
           "TEP": {
             "k_parameters": 1,
-            "chi2": 1178.3905540492276,
-            "BIC": 1165.854220804626,
-            "AIC": 1166.062461335398,
-            "akaike_weight": 1.9373800988652583e-254,
+            "chi2": 1378.2232889060404,
+            "BIC": 1365.6869556614388,
+            "AIC": 1365.8951961922107,
+            "akaike_weight": 7.835880573399037e-298,
             "comparison_basis": "observational_uncertainty_only"
           },
           "TEP_heuristic_pessimistic": {
             "k_parameters": 8,
-            "chi2": 1178.3905540492276,
-            "BIC": 1178.3965370892224,
-            "AIC": 1180.062461335398,
-            "akaike_weight_three_model": 1.7666619725794546e-257,
+            "chi2": 1378.2232889060404,
+            "BIC": 1378.2292719460352,
+            "AIC": 1379.8951961922107,
+            "akaike_weight_three_model": 7.145398179121563e-301,
             "comparison_basis": "observational_uncertainty_only_with_heuristic_envelope_count_penalty",
             "note": "Conservative upper bound: adds k_heuristic_envelope_coefficients to k as if each nominal envelope coefficient were an extra free parameter."
           },
@@ -1147,9 +1256,9 @@
           }
         },
         "tep_structured_uncertainty_sensitivity": {
-          "chi2": 42.05534301836137,
-          "BIC": 48.40703921609119,
-          "AIC": 48.61527974686314,
+          "chi2": 26.484435656991092,
+          "BIC": 34.1476448900852,
+          "AIC": 34.35588542085715,
           "comparison_basis": "observational_plus_structured_theoretical_uncertainty"
         },
         "model_comparison": {
@@ -1157,89 +1266,89 @@
           "best_model_aic": "Empirical",
           "tep_evidence_weight": 1.0,
           "tep_vs_null_bayes_factor_approx": 1.0142320547350045e+304,
-          "log_evidence_delta": 7785.095352116513,
+          "log_evidence_delta": 7685.1789846881065,
           "headline_basis": "TEP vs Null on shared observational uncertainties",
           "bic_bf_literal_posterior_valid": false,
           "tep_vs_null_bayes_factor_approx_note": "BIC-based BF ~ exp(0.5*(BIC_null-BIC_tep)) is a large-sample surrogate; with published formal sigma only, chi^2_null is enormous and log_evidence_delta reaches ~1e6 while the reported BF is capped at exp(700). Do not interpret as posterior odds. Prefer Step 026 headline likelihood with sigma_geom added in quadrature.",
           "best_model_bic_pessimistic_tep_vs_null": "TEP",
-          "log_evidence_delta_tep_pessimistic_vs_null": 7778.824193974215,
-          "tep_pessimistic_akaike_weight_three_model": 1.7666619725794546e-257
+          "log_evidence_delta_tep_pessimistic_vs_null": 7678.907826545808,
+          "tep_pessimistic_akaike_weight_three_model": 7.145398179121563e-301
         }
       },
       "prediction_accuracy": {
         "n_predictions": 6,
-        "MAE_mm_s": 1.6657707637792203,
-        "RMSE_mm_s": 2.2374831680806446,
-        "MAPE_percent": 62.4512055909268,
-        "R_squared": 0.8486586673176266,
-        "correlation": 0.9303526856164192,
+        "MAE_mm_s": 1.7689115033708844,
+        "RMSE_mm_s": 2.160336221973248,
+        "MAPE_percent": 64.85308612237904,
+        "R_squared": 0.8589150479255281,
+        "correlation": 0.9611708802604846,
         "prediction_quality": "good",
-        "beta_used": 0.004740427344114228
+        "beta_used": 0.007800622187029295
       },
       "residual_analysis": {
         "residuals": {
-          "NEAR": -0.9339012416481527,
-          "Galileo_1990": 2.6264367870216323,
-          "Cassini": -1.999497970100648,
-          "Galileo_1992": -4.271864187605352,
-          "Rosetta_2005": 0.1429271884132879,
-          "MESSENGER_2005": 0.01999720788624854
+          "NEAR": 2.001399955779645,
+          "Galileo_1990": 1.9039610786074812,
+          "Cassini": -1.999132766143407,
+          "Galileo_1992": -3.984832591668367,
+          "Rosetta_2005": -0.7041474070230993,
+          "MESSENGER_2005": 0.019995221003308226
         },
         "statistics": {
-          "mean": -0.735983702672164,
-          "std": 2.1129739508203054,
-          "skewness": -0.12554267181907133,
-          "kurtosis": -0.5952355450276943,
-          "normality_p_value": 0.9463289972971951,
+          "mean": -0.46045941824073994,
+          "std": 2.1106941313518277,
+          "skewness": -0.34003282422489006,
+          "kurtosis": -1.08593067022298,
+          "normality_p_value": 0.6468667676532496,
           "normal_distribution": true
         },
         "interpretation": "residuals_appear_normal"
       },
       "systematic_uncertainty_budget": {
         "status": "success",
-        "total_relative_systematic_uncertainty": 44058.840929505146,
+        "total_relative_systematic_uncertainty": 0.29213637995662395,
         "systematic_uncertainty_by_flyby": {
           "NEAR": {
-            "beta": 0.004432860207985661,
-            "systematic_uncertainty": 195.30668276637334,
-            "relative_systematic_uncertainty": 44058.840929505146
+            "beta": 0.00916310668251082,
+            "systematic_uncertainty": 0.0026768768153850606,
+            "relative_systematic_uncertainty": 0.29213637995662395
           },
           "Galileo_1990": {
-            "beta": 0.014365339863169504,
-            "systematic_uncertainty": 632.9202239296644,
-            "relative_systematic_uncertainty": 44058.840929505146
+            "beta": 0.01516758364567371,
+            "systematic_uncertainty": 0.004431002978936411,
+            "relative_systematic_uncertainty": 0.29213637995662395
           },
           "Cassini": {
-            "beta": 18.885039915881105,
-            "systematic_uncertainty": 832052.9696011608,
-            "relative_systematic_uncertainty": 44058.840929505146
+            "beta": 17.989662483140734,
+            "systematic_uncertainty": 5.255434874466224,
+            "relative_systematic_uncertainty": 0.29213637995662395
           },
           "Galileo_1992": {
-            "beta": 0.06645408687272297,
-            "systematic_uncertainty": 2927.8900426408177,
-            "relative_systematic_uncertainty": 44058.840929505146
+            "beta": 0.05833023917448916,
+            "systematic_uncertainty": 0.017040384914439315,
+            "relative_systematic_uncertainty": 0.29213637995662395
           },
           "Rosetta_2005": {
-            "beta": 0.005149302528978886,
-            "systematic_uncertainty": 226.87230102217927,
-            "relative_systematic_uncertainty": 44058.840929505146
+            "beta": 0.005607145928100393,
+            "systematic_uncertainty": 0.0016380513133237734,
+            "relative_systematic_uncertainty": 0.29213637995662395
           },
           "MESSENGER_2005": {
-            "beta": 33.955832505982364,
-            "systematic_uncertainty": 1496054.6230099972,
-            "relative_systematic_uncertainty": 44058.840929505146
+            "beta": 32.64543874011889,
+            "systematic_uncertainty": 9.536920295634063,
+            "relative_systematic_uncertainty": 0.29213637995662395
           }
         },
         "uncertainty_breakdown": {
-          "measurement_uncertainty": 44058.84092853938,
+          "measurement_uncertainty": 0.01557769219624452,
           "trajectory_uncertainty": 0.01,
           "characteristic_suppression_uncertainty": 0.25,
           "multipole_coefficient_uncertainty": 0.001,
           "relaxation_length_uncertainty": 0.15
         },
-        "dominant_uncertainty_source": "measurement_uncertainty",
-        "dominant_contribution_percent": 4405884.092853938,
-        "interpretation": "Systematic uncertainty dominated by measurement_uncertainty (4405884.1% of total)"
+        "dominant_uncertainty_source": "characteristic_suppression_uncertainty",
+        "dominant_contribution_percent": 25.0,
+        "interpretation": "Systematic uncertainty dominated by characteristic_suppression_uncertainty (25.0% of total)"
       }
     },
     "limitations": {
@@ -1251,8 +1360,8 @@
     },
     "conclusion": {
       "tep_explains_flyby_anomaly": true,
-      "recommended_beta": 0.004740427344114228,
-      "recommended_uncertainty": 0.001284638299761141,
+      "recommended_beta": 0.007800622187029295,
+      "recommended_uncertainty": 0.0010445680328726144,
       "confidence": "limited",
       "evidence_strength": "limited",
       "sample_size_note": "Based on 6 primary detections. Enhanced validation includes a fair TEP-vs-Null comparison on shared observational uncertainties plus separate structured-uncertainty sensitivity tests."

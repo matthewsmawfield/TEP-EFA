@@ -136,14 +136,12 @@ def _beta_prior_log_sigma_from_step008(data: dict[str, Any], beta_center: float)
     if not isinstance(bs, dict):
         raise ValueError("step008_fitting_results.json: missing beta_statistics")
 
-    sig = bs.get("random_effects_uncertainty")
-    if sig is None:
-        sig = bs.get("inflated_uncertainty")
+    sig = bs.get("inflated_uncertainty")
     if sig is None:
         sig = bs.get("weighted_uncertainty")
     if sig is None:
         raise ValueError(
-            "step008 beta_statistics must contain random_effects_uncertainty, "
+            "step008 beta_statistics must contain "
             "inflated_uncertainty or weighted_uncertainty"
         )
     sig = float(sig)

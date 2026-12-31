@@ -14,9 +14,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=96.9 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 20291.682934469423,
-    "plasma_screening_factor": 0.0001487545802289149,
-    "plasma_sign_factor": -0.6729998435920799,
+    "plasma_density_cm3": 77389.10108594249,
+    "plasma_screening_factor": 2.8563712342743156e-09,
+    "plasma_sign_factor": -0.14680856556990352,
     "solar_activity": 0.9690000000000001,
     "f10_7_sfu": 96.9,
     "kp_sum": 67.0,
@@ -33,9 +33,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=230.4 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 53683.71568421961,
-    "plasma_screening_factor": 7.479630329357186e-11,
-    "plasma_sign_factor": 1.0,
+    "plasma_density_cm3": 43293.83381360708,
+    "plasma_screening_factor": 1.6600492812575375e-05,
+    "plasma_sign_factor": 0.1679002058219663,
     "solar_activity": 2.3040000000000003,
     "f10_7_sfu": 230.4,
     "kp_sum": 153.0,
@@ -52,9 +52,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=130.7 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 15813.54307238807,
-    "plasma_screening_factor": 0.001040307901037897,
-    "plasma_sign_factor": -0.6511606106950714,
+    "plasma_density_cm3": 12702.300558607734,
+    "plasma_screening_factor": 0.039590927086888224,
+    "plasma_sign_factor": -0.888974701083585,
     "solar_activity": 1.307,
     "f10_7_sfu": 130.7,
     "kp_sum": 317.0,
@@ -71,8 +71,8 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=129.0 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 1385164.6295424853,
-    "plasma_screening_factor": 5.279266815169121e-262,
+    "plasma_density_cm3": 1009152.1894909261,
+    "plasma_screening_factor": 3.837156252888089e-112,
     "plasma_sign_factor": 1.0,
     "solar_activity": 1.29,
     "f10_7_sfu": 129.0,
@@ -90,8 +90,8 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=78.9 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 1748.671150131919,
-    "plasma_screening_factor": 0.467903140184298,
+    "plasma_density_cm3": 3964.576328943825,
+    "plasma_screening_factor": 0.3649965983782897,
     "plasma_sign_factor": -1.0,
     "solar_activity": 0.789,
     "f10_7_sfu": 78.9,
@@ -109,9 +109,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=69.9 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 251.26982546407675,
-    "plasma_screening_factor": 0.896611063565007,
-    "plasma_sign_factor": 0.8831820337691482,
+    "plasma_density_cm3": 269.4965516756012,
+    "plasma_screening_factor": 0.933783268939082,
+    "plasma_sign_factor": 1.0,
     "solar_activity": 0.6990000000000001,
     "f10_7_sfu": 69.9,
     "kp_sum": 190.0,
@@ -128,9 +128,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=74.1 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 469.9642642502133,
-    "plasma_screening_factor": 0.8153662609727124,
-    "plasma_sign_factor": 0.5499940478089507,
+    "plasma_density_cm3": 3184.782348385286,
+    "plasma_screening_factor": 0.4450229323507846,
+    "plasma_sign_factor": -1.0,
     "solar_activity": 0.741,
     "f10_7_sfu": 74.1,
     "kp_sum": 33.0,
@@ -147,9 +147,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=110.2 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 1716.7755441545248,
-    "plasma_screening_factor": 0.47443015559579815,
-    "plasma_sign_factor": -1.0,
+    "plasma_density_cm3": 891.0314461622881,
+    "plasma_screening_factor": 0.7973062962969548,
+    "plasma_sign_factor": 0.11279541575864549,
     "solar_activity": 1.102,
     "f10_7_sfu": 110.2,
     "kp_sum": 173.0,
@@ -166,9 +166,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=113.4 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 23155.499332327203,
-    "plasma_screening_factor": 4.2882631882685885e-05,
-    "plasma_sign_factor": -0.529765624181792,
+    "plasma_density_cm3": 47437.67045694743,
+    "plasma_screening_factor": 5.789198841412811e-06,
+    "plasma_sign_factor": -0.41622540621080684,
     "solar_activity": 1.1340000000000001,
     "f10_7_sfu": 113.4,
     "kp_sum": 303.0,
@@ -185,9 +185,9 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=169.2 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 982.9563443073927,
-    "plasma_screening_factor": 0.6525132405696074,
-    "plasma_sign_factor": -1.0,
+    "plasma_density_cm3": 842.2405779294238,
+    "plasma_screening_factor": 0.8072572902575614,
+    "plasma_sign_factor": -0.3879063225895758,
     "solar_activity": 1.692,
     "f10_7_sfu": 169.2,
     "kp_sum": 123.0,
@@ -204,8 +204,8 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=77.5 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 1.9156896537736887,
-    "plasma_screening_factor": 0.9991683115366207,
+    "plasma_density_cm3": 6.8112420392555295,
+    "plasma_screening_factor": 0.9982699569280096,
     "plasma_sign_factor": 1.0,
     "solar_activity": 0.775,
     "f10_7_sfu": 77.5,
@@ -223,8 +223,8 @@
     "data_source": "step_033",
     "derivation": "IRI electron density at perigee with Celestrak F10.7=69.2 sfu (F10.7_OBS)",
     "recommended_action": "Derive scalar-plasma coupling from TEP action; screening ansatz remains phenomenological",
-    "plasma_density_cm3": 40.619301462991714,
-    "plasma_screening_factor": 0.982512676314421,
+    "plasma_density_cm3": 5.4777668189103625,
+    "plasma_screening_factor": 0.998608421418457,
     "plasma_sign_factor": 1.0,
     "solar_activity": 0.6920000000000001,
     "f10_7_sfu": 69.2,
@@ -243,11 +243,11 @@
     "per_flyby": {
       "NEAR": {
         "exponential": {
-          "S": 0.0001487545802289149,
-          "dv_tep_mm_s": 0.3036414271704807,
+          "S": 2.8563712342743156e-09,
+          "dv_tep_mm_s": 0.14689341144189072,
           "scale_vs_exponential": 1.0,
           "fit": {
-            "beta_fitted": 0.004432860207985661,
+            "beta_fitted": 0.00916310668251082,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -256,11 +256,11 @@
           }
         },
         "powerlaw": {
-          "S": 0.5040302895591063,
-          "dv_tep_mm_s": 1028.838750533672,
-          "scale_vs_exponential": 3388.334589654087,
+          "S": 0.40306440785782915,
+          "dv_tep_mm_s": 20728225.095742606,
+          "scale_vs_exponential": 141110652.22242758,
           "fit": {
-            "beta_fitted": 1.3082710962255382e-06,
+            "beta_fitted": 6.493561285555783e-11,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -270,10 +270,10 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 2041.2240530894182,
-          "scale_vs_exponential": 6722.482080626517,
+          "dv_tep_mm_s": 51426582.67919793,
+          "scale_vs_exponential": 350094549.33614683,
           "fit": {
-            "beta_fitted": 6.594082594523675e-07,
+            "beta_fitted": 2.6173234344510658e-11,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -282,11 +282,11 @@
           }
         },
         "saturating": {
-          "S": 0.012710886558322063,
-          "dv_tep_mm_s": 25.94576737893797,
-          "scale_vs_exponential": 85.44870711719653,
+          "S": 0.0025769541957786934,
+          "dv_tep_mm_s": 132523.94800971897,
+          "scale_vs_exponential": 902177.6178310344,
           "fit": {
-            "beta_fitted": 5.1877440367890006e-05,
+            "beta_fitted": 1.0156654855326887e-08,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -297,11 +297,11 @@
       },
       "Galileo_1990": {
         "exponential": {
-          "S": 7.479630329357186e-11,
-          "dv_tep_mm_s": 0.027287902947916113,
+          "S": 1.6600492812575375e-05,
+          "dv_tep_mm_s": 0.025844591278177075,
           "scale_vs_exponential": 1.0,
           "fit": {
-            "beta_fitted": 0.014365339863169504,
+            "beta_fitted": 0.01516758364567371,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -310,11 +310,11 @@
           }
         },
         "powerlaw": {
-          "S": 0.38391139773811506,
-          "dv_tep_mm_s": 140062229.02431655,
-          "scale_vs_exponential": 5132758984.508652,
+          "S": 0.47443820043673424,
+          "dv_tep_mm_s": 738.632371669874,
+          "scale_vs_exponential": 28579.76602220706,
           "fit": {
-            "beta_fitted": 2.798755972475234e-12,
+            "beta_fitted": 5.307105605374162e-07,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -324,10 +324,10 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 364829567.05510455,
-          "scale_vs_exponential": 13369644701.223381,
+          "dv_tep_mm_s": 1556.8568698514189,
+          "scale_vs_exponential": 60239.17550462537,
           "fit": {
-            "beta_fitted": 1.0744743173208646e-12,
+            "beta_fitted": 2.517893632941422e-07,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -336,11 +336,11 @@
           }
         },
         "saturating": {
-          "S": 0.0018360494576756786,
-          "dv_tep_mm_s": 669845.1287355773,
-          "scale_vs_exponential": 24547328.9029977,
+          "S": 0.008187744536410186,
+          "dv_tep_mm_s": 12.74714633009862,
+          "scale_vs_exponential": 493.22298011585065,
           "fit": {
-            "beta_fitted": 5.852098988014627e-10,
+            "beta_fitted": 3.075198086291736e-05,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -351,11 +351,11 @@
       },
       "Cassini": {
         "exponential": {
-          "S": 0.001040307901037897,
-          "dv_tep_mm_s": -1.0590393289654255e-05,
+          "S": 0.039590927086888224,
+          "dv_tep_mm_s": -1.1117495961218441e-05,
           "scale_vs_exponential": 1.0,
           "fit": {
-            "beta_fitted": 18.885039915881105,
+            "beta_fitted": 17.989662483140734,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -364,11 +364,11 @@
           }
         },
         "powerlaw": {
-          "S": 0.5385632864210887,
-          "dv_tep_mm_s": -0.005482604725848629,
-          "scale_vs_exponential": 517.6960454532486,
+          "S": 0.6488195239707709,
+          "dv_tep_mm_s": -0.00018219448161630976,
+          "scale_vs_exponential": 16.38808615284101,
           "fit": {
-            "beta_fitted": 0.03647901134602456,
+            "beta_fitted": 1.097728088280893,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -378,10 +378,10 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": -0.010180056576604297,
-          "scale_vs_exponential": 961.2538739755005,
+          "dv_tep_mm_s": -0.0002808091848119502,
+          "scale_vs_exponential": 25.258312284664367,
           "fit": {
-            "beta_fitted": 0.019646256235907177,
+            "beta_fitted": 0.7122274156877533,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -390,11 +390,11 @@
           }
         },
         "saturating": {
-          "S": 0.020758645115219916,
-          "dv_tep_mm_s": -0.0002113241817265892,
-          "scale_vs_exponential": 19.954328035487745,
+          "S": 0.0875086330514031,
+          "dv_tep_mm_s": -2.4573227911172594e-05,
+          "scale_vs_exponential": 2.2103203812164414,
           "fit": {
-            "beta_fitted": 0.9464132233515974,
+            "beta_fitted": 8.13893887782919,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -405,11 +405,11 @@
       },
       "Galileo_1992": {
         "exponential": {
-          "S": 5.279266815169121e-262,
-          "dv_tep_mm_s": -0.006922072390837614,
+          "S": 3.837156252888089e-112,
+          "dv_tep_mm_s": -0.007886132587661012,
           "scale_vs_exponential": 1.0,
           "fit": {
-            "beta_fitted": 0.06645408687272297,
+            "beta_fitted": 0.05833023917448916,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -418,11 +418,11 @@
           }
         },
         "powerlaw": {
-          "S": 0.14655084991367454,
-          "dv_tep_mm_s": -1.9215463577753194e+258,
-          "scale_vs_exponential": 2.775969751947076e+260,
+          "S": 0.189122920111068,
+          "dv_tep_mm_s": -3.886858717934523e+108,
+          "scale_vs_exponential": 4.9287260577080224e+110,
           "fit": {
-            "beta_fitted": 2.3939052947573298e-262,
+            "beta_fitted": 1.1834749688160625e-112,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -432,10 +432,10 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": -1.3111806304140864e+259,
-          "scale_vs_exponential": 1.8942024243341168e+261,
+          "dv_tep_mm_s": -2.0552023602701624e+109,
+          "scale_vs_exponential": 2.606096635359418e+111,
           "fit": {
-            "beta_fitted": 3.508288555595323e-263,
+            "beta_fitted": 2.2382224198084883e-113,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -444,11 +444,11 @@
           }
         },
         "saturating": {
-          "S": 2.76289031194873e-06,
-          "dv_tep_mm_s": -3.622648260985907e+253,
-          "scale_vs_exponential": 5.233473527062528e+255,
+          "S": 1.5193819848905902e-05,
+          "dv_tep_mm_s": -3.122637441499105e+104,
+          "scale_vs_exponential": 3.959656278649081e+106,
           "fit": {
-            "beta_fitted": 1.2697893001480926e-257,
+            "beta_fitted": 1.4731137015354711e-108,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -459,11 +459,11 @@
       },
       "Rosetta_2005": {
         "exponential": {
-          "S": 0.467903140184298,
-          "dv_tep_mm_s": 0.03495619047181799,
+          "S": 0.3649965983782897,
+          "dv_tep_mm_s": 0.03210189324624568,
           "scale_vs_exponential": 1.0,
           "fit": {
-            "beta_fitted": 0.005149302528978886,
+            "beta_fitted": 0.005607145928100393,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -472,11 +472,11 @@
           }
         },
         "powerlaw": {
-          "S": 0.8440801071692572,
-          "dv_tep_mm_s": 0.06305968578894196,
-          "scale_vs_exponential": 1.8039633306089595,
+          "S": 0.8112963115214206,
+          "dv_tep_mm_s": 0.07135449398501204,
+          "scale_vs_exponential": 2.2227503355540237,
           "fit": {
-            "beta_fitted": 0.002854438580655987,
+            "beta_fitted": 0.0025226161653925947,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -486,10 +486,10 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 0.07470817669240139,
-          "scale_vs_exponential": 2.137194462097688,
+          "dv_tep_mm_s": 0.08795121211780348,
+          "scale_vs_exponential": 2.739751560543532,
           "fit": {
-            "beta_fitted": 0.0024093748230681676,
+            "beta_fitted": 0.002046589190367322,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -498,11 +498,11 @@
           }
         },
         "saturating": {
-          "S": 0.6341833352599149,
-          "dv_tep_mm_s": 0.04737868066597415,
-          "scale_vs_exponential": 1.3553731120721317,
+          "S": 0.4960818504333913,
+          "dv_tep_mm_s": 0.04363100005525966,
+          "scale_vs_exponential": 1.359141023882207,
           "fit": {
-            "beta_fitted": 0.0037991771292456068,
+            "beta_fitted": 0.004125507088355204,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -513,8 +513,8 @@
       },
       "Rosetta_2007": {
         "exponential": {
-          "S": 0.896611063565007,
-          "dv_tep_mm_s": 1.3222638172343492e-05,
+          "S": 0.933783268939082,
+          "dv_tep_mm_s": 1.3032964778355386e-05,
           "scale_vs_exponential": 1.0,
           "fit": {
             "beta_fitted": null,
@@ -526,9 +526,9 @@
           }
         },
         "powerlaw": {
-          "S": 0.9694042049576491,
-          "dv_tep_mm_s": 1.4296144187578337e-05,
-          "scale_vs_exponential": 1.0811869765505793,
+          "S": 0.9803164973741167,
+          "dv_tep_mm_s": 1.3682436606980039e-05,
+          "scale_vs_exponential": 1.0498330072757711,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -540,8 +540,8 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 1.474735111985913e-05,
-          "scale_vs_exponential": 1.115310797107398,
+          "dv_tep_mm_s": 1.395716245072884e-05,
+          "scale_vs_exponential": 1.070912312592782,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -552,9 +552,9 @@
           }
         },
         "saturating": {
-          "S": 0.9882301441640818,
-          "dv_tep_mm_s": 1.4573776923216724e-05,
-          "scale_vs_exponential": 1.1021837498132012,
+          "S": 0.9953281830115588,
+          "dv_tep_mm_s": 1.389195714208109e-05,
+          "scale_vs_exponential": 1.06590920625768,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -567,8 +567,8 @@
       },
       "Rosetta_2009": {
         "exponential": {
-          "S": 0.8153662609727124,
-          "dv_tep_mm_s": 0.00023863365772426885,
+          "S": 0.4450229323507846,
+          "dv_tep_mm_s": 0.00010950970333826077,
           "scale_vs_exponential": 1.0,
           "fit": {
             "beta_fitted": null,
@@ -580,9 +580,9 @@
           }
         },
         "powerlaw": {
-          "S": 0.9457999785857669,
-          "dv_tep_mm_s": 0.0002768077601055044,
-          "scale_vs_exponential": 1.1599694810249448,
+          "S": 0.8369954600199274,
+          "dv_tep_mm_s": 0.00020596494665583667,
+          "scale_vs_exponential": 1.880791750660109,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -594,8 +594,8 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 0.0002926705079010562,
-          "scale_vs_exponential": 1.2264427017215846,
+          "dv_tep_mm_s": 0.00024607653983085284,
+          "scale_vs_exponential": 2.2470752118719144,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -606,9 +606,9 @@
           }
         },
         "saturating": {
-          "S": 0.9600023622052519,
-          "dv_tep_mm_s": 0.0002809643789328248,
-          "scale_vs_exponential": 1.1773878907621125,
+          "S": 0.604047163026186,
+          "dv_tep_mm_s": 0.0001486418357721269,
+          "scale_vs_exponential": 1.3573394068376958,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -621,11 +621,11 @@
       },
       "MESSENGER_2005": {
         "exponential": {
-          "S": 0.47443015559579815,
-          "dv_tep_mm_s": 5.8900043155992084e-08,
+          "S": 0.7973062962969548,
+          "dv_tep_mm_s": 6.126430145177202e-08,
           "scale_vs_exponential": 1.0,
           "fit": {
-            "beta_fitted": 33.955832505982364,
+            "beta_fitted": 32.64543874011889,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -634,11 +634,11 @@
           }
         },
         "powerlaw": {
-          "S": 0.8460840924358141,
-          "dv_tep_mm_s": 1.0504051854689738e-07,
-          "scale_vs_exponential": 1.7833691270599905,
+          "S": 0.9405848864152117,
+          "dv_tep_mm_s": 7.227369994436899e-08,
+          "scale_vs_exponential": 1.179703322027816,
           "fit": {
-            "beta_fitted": 19.040271579648202,
+            "beta_fitted": 27.672583547534632,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -648,10 +648,10 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 1.241490290220366e-07,
-          "scale_vs_exponential": 2.107791817626309,
+          "dv_tep_mm_s": 7.683910403857425e-08,
+          "scale_vs_exponential": 1.2542231318684487,
           "fit": {
-            "beta_fitted": 16.109670899198075,
+            "beta_fitted": 26.028413852873317,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -660,11 +660,11 @@
           }
         },
         "saturating": {
-          "S": 0.6426816572357318,
-          "dv_tep_mm_s": 7.978830371608945e-08,
-          "scale_vs_exponential": 1.3546391384599916,
+          "S": 0.9511945297343792,
+          "dv_tep_mm_s": 7.308893543118267e-08,
+          "scale_vs_exponential": 1.1930101820995893,
           "fit": {
-            "beta_fitted": 25.066330613025638,
+            "beta_fitted": 27.363922982338586,
             "excluded": false,
             "exclusion_reason": null,
             "ppn_compliant": true,
@@ -675,8 +675,8 @@
       },
       "Juno": {
         "exponential": {
-          "S": 4.2882631882685885e-05,
-          "dv_tep_mm_s": 0.002618348479487422,
+          "S": 5.789198841412811e-06,
+          "dv_tep_mm_s": 0.03868423940381526,
           "scale_vs_exponential": 1.0,
           "fit": {
             "beta_fitted": null,
@@ -688,9 +688,9 @@
           }
         },
         "powerlaw": {
-          "S": 0.48630450480059756,
-          "dv_tep_mm_s": 29.693015675808756,
-          "scale_vs_exponential": 11340.36050144921,
+          "S": 0.4626172994029693,
+          "dv_tep_mm_s": 3091.2737414428766,
+          "scale_vs_exponential": 79910.41801736956,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -702,8 +702,8 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 61.058483692196035,
-          "scale_vs_exponential": 23319.46422355098,
+          "dv_tep_mm_s": 6682.14038997746,
+          "scale_vs_exponential": 172735.47297193154,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -714,9 +714,9 @@
           }
         },
         "saturating": {
-          "S": 0.009790088050949957,
-          "dv_tep_mm_s": 0.5977679316040913,
-          "scale_vs_exponential": 228.29960804954143,
+          "S": 0.0068291111096648325,
+          "dv_tep_mm_s": 45.633079173535165,
+          "scale_vs_exponential": 1179.629737505827,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -729,8 +729,8 @@
       },
       "Stardust": {
         "exponential": {
-          "S": 0.6525132405696074,
-          "dv_tep_mm_s": -6.661795574435252e-05,
+          "S": 0.8072572902575614,
+          "dv_tep_mm_s": -4.365364382956282e-05,
           "scale_vs_exponential": 1.0,
           "fit": {
             "beta_fitted": null,
@@ -742,9 +742,9 @@
           }
         },
         "powerlaw": {
-          "S": 0.8988345569131493,
-          "dv_tep_mm_s": -9.176598574714638e-05,
-          "scale_vs_exponential": 1.3774962729162665,
+          "S": 0.9434573768344168,
+          "dv_tep_mm_s": -5.1018866963174494e-05,
+          "scale_vs_exponential": 1.1687195497898815,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -756,8 +756,8 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": -0.00010209441219338137,
-          "scale_vs_exponential": 1.532535951495875,
+          "dv_tep_mm_s": -5.407649377267909e-05,
+          "scale_vs_exponential": 1.2387624268849187,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -768,9 +768,9 @@
           }
         },
         "saturating": {
-          "S": 0.8458347913334886,
-          "dv_tep_mm_s": -8.635500583390391e-05,
-          "scale_vs_exponential": 1.2962722267445828,
+          "S": 0.9561652654813332,
+          "dv_tep_mm_s": -5.170606502445337e-05,
+          "scale_vs_exponential": 1.1844616047707188,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -783,8 +783,8 @@
       },
       "OSIRIS-REx": {
         "exponential": {
-          "S": 0.9991683115366207,
-          "dv_tep_mm_s": 4.2672655551157307e-07,
+          "S": 0.9982699569280096,
+          "dv_tep_mm_s": 3.785304984811366e-07,
           "scale_vs_exponential": 1.0,
           "fit": {
             "beta_fitted": null,
@@ -796,9 +796,9 @@
           }
         },
         "powerlaw": {
-          "S": 0.9997505245563911,
-          "dv_tep_mm_s": 4.2697520806953755e-07,
-          "scale_vs_exponential": 1.0005826976426775,
+          "S": 0.9994811214834277,
+          "dv_tep_mm_s": 3.7898975573887874e-07,
+          "scale_vs_exponential": 1.0012132635536235,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -810,8 +810,8 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": 4.2708175447969365e-07,
-          "scale_vs_exponential": 1.000832380744842,
+          "dv_tep_mm_s": 3.791865074713797e-07,
+          "scale_vs_exponential": 1.001733041308099,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -822,9 +822,9 @@
           }
         },
         "saturating": {
-          "S": 0.9999993077190567,
-          "dv_tep_mm_s": 4.270814588191338e-07,
-          "scale_vs_exponential": 1.0008316878876573,
+          "S": 0.9999970017736298,
+          "dv_tep_mm_s": 3.791853705843938e-07,
+          "scale_vs_exponential": 1.0017300378856786,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -837,8 +837,8 @@
       },
       "BepiColombo": {
         "exponential": {
-          "S": 0.982512676314421,
-          "dv_tep_mm_s": -6.910441510321669e-08,
+          "S": 0.998608421418457,
+          "dv_tep_mm_s": -5.130326201823754e-08,
           "scale_vs_exponential": 1.0,
           "fit": {
             "beta_fitted": null,
@@ -850,9 +850,9 @@
           }
         },
         "powerlaw": {
-          "S": 0.9947672729696438,
-          "dv_tep_mm_s": -6.996633450089987e-08,
-          "scale_vs_exponential": 1.0124727109895335,
+          "S": 0.9995826134207749,
+          "dv_tep_mm_s": -5.135331089273031e-08,
+          "scale_vs_exponential": 1.0009755495561856,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -864,8 +864,8 @@
         },
         "none": {
           "S": 1.0,
-          "dv_tep_mm_s": -7.033437508657861e-08,
-          "scale_vs_exponential": 1.0177985730944226,
+          "dv_tep_mm_s": -5.137475402557157e-08,
+          "scale_vs_exponential": 1.0013935177710263,
           "fit": {
             "beta_fitted": null,
             "excluded": true,
@@ -876,9 +876,9 @@
           }
         },
         "saturating": {
-          "S": 0.9996888555048661,
-          "dv_tep_mm_s": -7.031249093295173e-08,
-          "scale_vs_exponential": 1.017481890671249,
+          "S": 0.9999980608145908,
+          "dv_tep_mm_s": -5.137465440039816e-08,
+          "scale_vs_exponential": 1.0013915758833276,
           "fit": {
             "beta_fitted": null,
             "excluded": true,

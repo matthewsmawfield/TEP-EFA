@@ -77,16 +77,17 @@ def parse_datetime(dt_str: str) -> datetime:
     raise ValueError(f"Cannot parse datetime: {dt_str}")
 
 
-def geodetic_lat_lon_deg(ra_deg: float, dec_deg: float) -> tuple[float, float]:
-    """Sub-satellite geodetic latitude/longitude from JPL Horizons RA/Dec."""
-    lat_deg = float(dec_deg)
-    lon_deg = float(ra_deg)
-    if lon_deg > 180.0:
-        lon_deg -= 360.0
-    return lat_deg, lon_deg
+def geodetic_coordinates(epochs, ra_deg, dec_deg, range_km):
+    """Apparent equator/equinox of date to Earth-fixed WGS84, UT1 approximated by UTC."""
+    import erfa
+    jd = np.array([(dt - datetime(2000, 1, 1, 12)).total_seconds()/86400 for dt in epochs])
+    gast = erfa.gst94(2451545., jd)
+    xyz = erfa.s2c(np.deg2rad(ra_deg)-gast, np.deg2rad(dec_deg))*np.asarray(range_km)[:,None]*1000
+    lon, lat, height = erfa.gc2gd(1, xyz)
+    return np.rad2deg(lat), np.rad2deg(lon), height/1000
 
 
-def horizons_geometry_by_timestamp(mission: str) -> dict[str, tuple[float, float]]:
+def horizons_geometry_by_timestamp(mission: str):
     """Map trajectory timestamps to geodetic coordinates from cached Horizons data."""
     raw_path = PROJECT_ROOT / "data" / "raw" / "jpl_horizons" / mission / f"{mission}_raw_response.txt"
     if not raw_path.exists():
@@ -96,10 +97,12 @@ def horizons_geometry_by_timestamp(mission: str) -> dict[str, tuple[float, float
     if not parsed or not parsed.get("timestamps"):
         raise RuntimeError(f"Could not parse JPL Horizons geometry for {mission}")
 
-    geometry: dict[str, tuple[float, float]] = {}
-    for dt, ra_deg, dec_deg in zip(parsed["timestamps"], parsed["ra_deg"], parsed["dec_deg"]):
-        geometry[dt.strftime("%Y-%m-%d %H:%M:%S")] = geodetic_lat_lon_deg(ra_deg, dec_deg)
-    return geometry
+    if "R.A.__(a-app)" not in raw_path.read_text():
+        raise ValueError("Expected apparent equinox-of-date sky positions")
+    lat, lon, alt = geodetic_coordinates(parsed["timestamps"], parsed["ra_deg"],
+                                         parsed["dec_deg"], parsed["range_km"])
+    return {dt.strftime("%Y-%m-%d %H:%M:%S"): (float(a), float(b), float(c))
+            for dt,a,b,c in zip(parsed["timestamps"], lat, lon, alt)}
 
 
 def fetch_iri_data(
@@ -118,7 +121,7 @@ def fetch_iri_data(
     if not IRI_AVAILABLE:
         raise RuntimeError("PyIRI library not available. Install with: pip install PyIRI")
 
-    ahr = np.array([hour + minute / 60.0])
+    ahr = np.array([hour + minute / 60.0 + second / 3600.])
     alon = np.array([longitude_deg])
     alat = np.array([latitude_deg])
     aalt = np.array([altitude_km])
@@ -173,13 +176,12 @@ def _mission_worker(payload: tuple[str, str, int, int]) -> tuple[str, dict]:
         traj_data = json.load(f)
 
     timestamps = traj_data["timestamp"]
-    range_m = np.asarray(traj_data["range_m"], dtype=np.float64)
-    altitude_km_all = (range_m - 6371000.0) / 1000.0
+    geometry_by_timestamp = horizons_geometry_by_timestamp(mission)
+    altitude_km_all = np.array([geometry_by_timestamp[t][2] for t in timestamps])
     n_points = len(timestamps)
     perigee_index = int(np.argmin(altitude_km_all))
     perigee_altitude_km = float(altitude_km_all[perigee_index])
 
-    geometry_by_timestamp = horizons_geometry_by_timestamp(mission)
     f107_by_date: dict[str, float] = {}
 
     def f107_for_date(date_key: str) -> float:
@@ -201,7 +203,7 @@ def _mission_worker(payload: tuple[str, str, int, int]) -> tuple[str, dict]:
         altitude_km = float(altitude_km_all[i])
         if timestamp_str not in geometry_by_timestamp:
             raise RuntimeError(f"No JPL Horizons geometry for {mission} at {timestamp_str}")
-        lat_deg, lon_deg = geometry_by_timestamp[timestamp_str]
+        lat_deg, lon_deg, _ = geometry_by_timestamp[timestamp_str]
         dt = parse_datetime(timestamp_str)
         date_key = dt.strftime("%Y-%m-%d")
         f107_actual = f107_for_date(date_key)
@@ -228,7 +230,7 @@ def _mission_worker(payload: tuple[str, str, int, int]) -> tuple[str, dict]:
         longitude_profile.append(lon_deg)
 
     perigee_timestamp = timestamps[perigee_index]
-    perigee_lat, perigee_lon = geometry_by_timestamp[perigee_timestamp]
+    perigee_lat, perigee_lon, _ = geometry_by_timestamp[perigee_timestamp]
     perigee_dt = parse_datetime(perigee_timestamp)
     perigee_sw = lookup_space_weather(perigee_dt.strftime("%Y-%m-%d"))
     f107_perigee = float(perigee_sw["f10_7"])
@@ -292,7 +294,7 @@ def _mission_worker(payload: tuple[str, str, int, int]) -> tuple[str, dict]:
         "f107_sfu": f107_perigee,
         "f10_7_source": perigee_sw["data_source"],
         "f10_7_field": perigee_sw["f10_7_field"],
-        "geometry_source": "JPL_Horizons_RA_Dec",
+        "geometry_source": "Horizons apparent of date, GAST (UT1 approximated by UTC), WGS84",
         "iri_mean_cm3": float(np.mean(iri_profile)),
         "chapman_mean_cm3": float(np.mean(chapman_profile)),
         "iri_perigee_cm3": iri_perigee,

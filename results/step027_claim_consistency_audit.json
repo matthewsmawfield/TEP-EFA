@@ -1,9 +1,9 @@
 {
   "metadata": {
     "step": "027_claim_consistency_audit",
-    "timestamp": "2026-12-27T15:31:00.476674+00:00",
+    "timestamp": "2026-12-31T16:13:32.230838+00:00",
     "status": "PASS",
-    "duration_seconds": 0.19366884231567383
+    "duration_seconds": 0.14684486389160156
   },
   "synced_files": [],
   "audits": [
@@ -63,7 +63,12 @@
       "violations": []
     },
     {
-      "name": "Discussion Table 8 (mechanisms)",
+      "name": "Discussion mechanism table (Table 12)",
+      "status": "PASS",
+      "violations": []
+    },
+    {
+      "name": "Cross-section numeric & table sequence parity",
       "status": "PASS",
       "violations": []
     },
@@ -91,13 +96,13 @@
   "violations": [],
   "evidence_frame": {
     "comparison_frame": "full_catalog_n9_fractional_misspecification_floor",
-    "tep_restricted_vs_null_log10_bf": 3624.0879036343113,
-    "tep_restricted_vs_anderson_log10_bf": -0.012789541315777874,
-    "gated_n6_tep_restricted_vs_null_log10_bf": 3626.4247830976806,
-    "gated_n6_tep_restricted_vs_anderson_log10_bf": -4.692781716420332,
-    "step039_delta_log_likelihood_tep_minus_null": 43.034480720844876,
+    "tep_restricted_vs_null_log10_bf": 3624.7857120896574,
+    "tep_restricted_vs_anderson_log10_bf": -0.09581302134420408,
+    "gated_n6_tep_restricted_vs_null_log10_bf": 3627.4379939886308,
+    "gated_n6_tep_restricted_vs_anderson_log10_bf": -3.8992470957895438,
+    "step039_delta_log_likelihood_tep_minus_null": 98.31405938916065,
     "step039_deterministic_raw_tensions": 1,
     "step039_uncertainty_aware_raw_tensions": 1,
-    "prediction_uncertainty_model": "random_effects_uncertainty"
+    "prediction_uncertainty_model": "inflated_uncertainty"
   }
 }

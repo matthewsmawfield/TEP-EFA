@@ -1,67 +1,67 @@
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] LOGGER INITIALIZED: step_039_flyby_prediction_table (Step 039)
-[2026-09-26 18:21:42 UTC] [DEBUG   ] [STEP 039] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_039_flyby_prediction_table.log
-[2026-09-26 18:21:42 UTC] [DEBUG   ] [STEP 039] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] STEP 039: PER-FLYBY POST-OD PREDICTION AND CLASSIFICATION TABLE
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Step 008 pooled beta = 4.740427e-03; prediction uncertainty uses random_effects_uncertainty = 1.284638e-03
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Scale factor (linear in beta) = 47.4043
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Relative uncertainty on raw prediction = 0.2710
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] NEAR                 | obs=   13.46 | raw=  14.394 | raw_cls= true_positive | raw_unc= true_positive | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Galileo 1990         | obs=    3.92 | raw=   1.294 | raw_cls= true_positive | raw_unc= true_positive | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Rosetta 2005         | obs=     1.8 | raw=   1.657 | raw_cls= true_positive | raw_unc= true_positive | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Cassini              | obs=    -2.0 | raw=  -0.001 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Galileo 1992         | obs=    -4.6 | raw=  -0.328 | raw_cls=   raw_surplus | raw_unc=observed_detection_prediction_uncertain | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] MESSENGER            | obs=    0.02 | raw=     0.0 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Rosetta 2009         | obs=     0.0 | raw=   0.011 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Juno                 | obs=     0.0 | raw=   0.124 | raw_cls=   raw_tension | raw_unc=   raw_tension | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Rosetta 2007         | obs=    0.02 | raw=   0.001 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Stardust             | obs=    None | raw=  -0.003 | raw_cls=uncertainty_unavailable | raw_unc=uncertainty_unavailable | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] OSIRIS-REx           | obs=    None | raw=     0.0 | raw_cls=uncertainty_unavailable | raw_unc=uncertainty_unavailable | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] BepiColombo          | obs=    None | raw=    -0.0 | raw_cls=uncertainty_unavailable | raw_unc=uncertainty_unavailable | FOD=  None | post=    None | f_od_unavailable
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] 
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Raw pooled-amplitude classification summary:
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   true_positive            : 3
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   true_null                : 4
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   raw_tension              : 1
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   raw_surplus              : 1
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] 
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Uncertainty-aware raw classification summary:
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   true_positive            : 3
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   true_null                : 4
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   raw_tension              : 1
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   raw_surplus              : 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   observed_detection_prediction_uncertain: 1
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] 
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Post-OD classification summary:
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   true_positive            : 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   true_null                : 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   suppressed_positive      : 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   false_positive           : 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039]   false_negative           : 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] 
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Output written to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step039_flyby_prediction_table.json
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] 
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] STEP SUMMARY: step_039_flyby_prediction_table
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Step Number: 039
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Status: SUCCESS
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Duration: 12.00s
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Calculations Logged: 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Output Files: 0
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_039_flyby_prediction_table.log
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] No output files generated
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] STEP 039 COMPLETE: SUCCESS
-[2026-09-26 18:21:42 UTC] [INFO    ] [STEP 039] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/provenance/step_039_flyby_prediction_table_provenance.json
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] 
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] EXECUTIVE SUMMARY
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] Step: step_039_flyby_prediction_table (Step 039)
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] Status: SUCCESS
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] Duration: 12.00s
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] Calculations: 0
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] Output Files: 0
-[2026-09-26 17:21:42 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] LOGGER INITIALIZED: step_039_flyby_prediction_table (Step 039)
+[2026-12-31 13:18:17 UTC] [DEBUG   ] [STEP 039] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_039_flyby_prediction_table.log
+[2026-12-31 13:18:17 UTC] [DEBUG   ] [STEP 039] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] STEP 039: PER-FLYBY POST-OD PREDICTION AND CLASSIFICATION TABLE
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Step 008 pooled beta = 7.800622e-03; prediction uncertainty uses inflated_uncertainty = 1.044568e-03
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Scale factor (linear in beta) = 78.0062
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Relative uncertainty on raw prediction = 0.1339
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] NEAR                 | obs=   13.46 | raw=11.458600044220356 | raw_cls= true_positive | raw_unc= true_positive | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Galileo 1990         | obs=    3.92 | raw=2.0160389213925187 | raw_cls= true_positive | raw_unc= true_positive | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Rosetta 2005         | obs=     1.8 | raw=2.5041474070230993 | raw_cls= true_positive | raw_unc= true_positive | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Cassini              | obs=    -2.0 | raw=-0.0008672338565928915 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Galileo 1992         | obs=    -4.6 | raw=-0.6151674083316324 | raw_cls=   raw_surplus | raw_unc=observed_detection_prediction_uncertain | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] MESSENGER            | obs=    0.02 | raw=4.778996691775438e-06 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Rosetta 2009         | obs=     0.0 | raw=0.00854243821555433 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Juno                 | obs=     0.0 | raw=3.017611361817542 | raw_cls=   raw_tension | raw_unc=   raw_tension | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Rosetta 2007         | obs=    0.02 | raw=0.0010166523421281035 | raw_cls=     true_null | raw_unc=     true_null | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Stardust             | obs=    None | raw=-0.003405255826015622 | raw_cls=uncertainty_unavailable | raw_unc=uncertainty_unavailable | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] OSIRIS-REx           | obs=    None | raw=2.952773404919213e-05 | raw_cls=uncertainty_unavailable | raw_unc=uncertainty_unavailable | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] BepiColombo          | obs=    None | raw=-4.001973639664411e-06 | raw_cls=uncertainty_unavailable | raw_unc=uncertainty_unavailable | FOD=  None | post=    None | f_od_unavailable
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] 
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Raw pooled-amplitude classification summary:
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   true_positive            : 3
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   true_null                : 4
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   raw_tension              : 1
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   raw_surplus              : 1
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] 
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Uncertainty-aware raw classification summary:
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   true_positive            : 3
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   true_null                : 4
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   raw_tension              : 1
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   raw_surplus              : 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   observed_detection_prediction_uncertain: 1
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] 
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Post-OD classification summary:
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   true_positive            : 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   true_null                : 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   suppressed_positive      : 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   false_positive           : 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039]   false_negative           : 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] 
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Output written to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step039_flyby_prediction_table.json
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] 
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] STEP SUMMARY: step_039_flyby_prediction_table
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Step Number: 039
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Status: SUCCESS
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Duration: 12.00s
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Calculations Logged: 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Output Files: 0
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_039_flyby_prediction_table.log
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] No output files generated
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] STEP 039 COMPLETE: SUCCESS
+[2026-12-31 13:18:17 UTC] [INFO    ] [STEP 039] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/provenance/step_039_flyby_prediction_table_provenance.json
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] 
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] EXECUTIVE SUMMARY
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] ================================================================================
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] Step: step_039_flyby_prediction_table (Step 039)
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] Status: SUCCESS
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] Duration: 12.00s
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] Calculations: 0
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] Output Files: 0
+[2026-12-31 10:18:17 UTC] [INFO    ] [STEP 039] ================================================================================

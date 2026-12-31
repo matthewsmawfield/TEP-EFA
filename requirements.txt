@@ -6,6 +6,7 @@
 numpy==1.26.4
 pandas==2.2.3
 astropy==7.1.1
+pyerfa==2.0.1.5
 astroquery==0.4.11
 matplotlib==3.10.7
 scipy==1.16.2

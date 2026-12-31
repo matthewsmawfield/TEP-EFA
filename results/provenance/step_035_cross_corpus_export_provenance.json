@@ -1,14 +1,14 @@
 {
   "step_name": "step_035_cross_corpus_export",
   "step_number": "035",
-  "timestamp": "2026-09-26T17:25:57.022970+00:00",
+  "timestamp": "2026-12-31T08:56:56.746792+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/tep_universal_constants_manifest.json",
       "description": "Cross-corpus universal constants manifest",
-      "size_bytes": 8964,
-      "hash": "f3f80c0d830f4cb902898a0bd88988db0b0afa2cf2961c36e7fec99451d76c3b"
+      "size_bytes": 8969,
+      "hash": "daf38d111d85c677f49597bcec8064efe2ddf12973c1a097cf8e62b9fa4a4f17"
     }
   ],
   "parameters": {},

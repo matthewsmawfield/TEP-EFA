@@ -213,7 +213,9 @@ class PlasmaModulationModel:
         solar = lookup_space_weather(flyby_date)
         solar_activity = solar["f10_7"] / 100.0
         
-        n_plasma = self.total_plasma_density(altitude_km, solar_activity, mission=mission_name)
+        # Use the closest sampled point, avoiding extrapolation across the two arcs.
+        profile = self.iri_profiles[resolve_iri_mission(mission_name)]
+        n_plasma = float(profile['iri_perigee_cm3']) + self.magnetospheric_density(altitude_km)
         if n_plasma is None:
             raise RuntimeError(f"No IRI trajectory profile available for {mission_name}")
         

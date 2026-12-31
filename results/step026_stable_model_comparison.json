@@ -1,72 +1,72 @@
 {
   "systematic_uncertainty_model": "fractional_misspecification_floor_cv_times_abs_prediction",
   "amplitude_heterogeneity": {
-    "cv_amp": 0.46971659448128955,
-    "tau_scale": 22.266573888577323,
-    "x_bar_scale": 47.40427344953911,
+    "cv_amp": 0.40770674204237,
+    "tau_scale": 31.803662577771412,
+    "x_bar_scale": 78.00622187029296,
     "n_informative": 6,
-    "cochran_Q": 1178.390548531851
+    "cochran_Q": 1378.2232889060406
   },
   "n_data": 6,
   "per_flyby_floor_mm_s": {
     "TEP_restricted": {
-      "NEAR": 13.815586337476523,
-      "Galileo_1990": 1.2415907231721313,
-      "Cassini": 0.0004818594557550364,
-      "Galileo_1992": 0.31495204604010224,
-      "Rosetta_2005": 1.5904953154548536,
-      "MESSENGER_2005": 2.693173941871463e-06
+      "NEAR": 7.819899466342103,
+      "Galileo_1990": 1.3758418676524227,
+      "Cassini": 0.0005918420702523074,
+      "Galileo_1992": 0.4198198095368549,
+      "Rosetta_2005": 1.7089505608234423,
+      "MESSENGER_2005": 3.261417061023546e-06
     },
     "Anderson": {
-      "NEAR": 5.417873643242176,
-      "Galileo_1990": 1.6891659854412915,
-      "Cassini": 0.4445922030831369,
-      "Galileo_1992": 1.9054046606560682,
-      "Rosetta_2005": 0.846321738508738,
-      "MESSENGER_2005": 0.025339842034759866
+      "NEAR": 4.317736318046255,
+      "Galileo_1990": 1.3452150885194736,
+      "Cassini": 0.3552294846811753,
+      "Galileo_1992": 1.522478300108287,
+      "Rosetta_2005": 0.6746562568713134,
+      "MESSENGER_2005": 0.020436865317871814
     },
     "TEP_flexible": {
-      "NEAR": 8.710673708499963,
-      "Galileo_1990": 0.4916587281937874,
-      "Cassini": 0.010221990503146783,
-      "Galileo_1992": 0.25837142916318634,
-      "Rosetta_2005": 0.42502808584788726,
-      "MESSENGER_2005": 0.010325439073966908
+      "NEAR": 4.66543596205387,
+      "Galileo_1990": 1.1891945186177093,
+      "Cassini": 0.006295975857223514,
+      "Galileo_1992": 1.5149911412295862,
+      "Rosetta_2005": 1.639215750980029,
+      "MESSENGER_2005": 0.006941029183691919
     }
   },
   "log_likelihoods": {
     "Null": -8368.022462518826,
-    "Anderson": -6.169407134421857,
-    "TEP_restricted": -16.974936359326325,
-    "TEP_flexible": -35.41622403956479
+    "Anderson": -5.66358382909889,
+    "TEP_restricted": -14.64193206576422,
+    "TEP_flexible": -7.45607089703306
   },
   "fitted_parameters": {
     "Anderson": {
-      "A": 2.713974326916321,
+      "A": 2.474027550612319,
       "B": 0.0,
       "n_fitted": 1,
       "formula": "A * vinf_km_s * cos_asymmetry",
       "vinf_km_s": {
-        "NEAR": 6.799970880948371,
-        "Galileo_1990": 8.892917375411121,
-        "Cassini": 15.852485312418242,
-        "Galileo_1992": 8.792178568446289,
-        "Rosetta_2005": 3.837492956070451,
-        "MESSENGER_2005": 3.9755031057969714
+        "NEAR": 6.848944934603058,
+        "Galileo_1990": 8.950618293491608,
+        "Cassini": 16.00788295409546,
+        "Galileo_1992": 8.878707833604732,
+        "Rosetta_2005": 3.8661974004870117,
+        "MESSENGER_2005": 4.052209157984749
       }
     },
     "TEP_restricted": {
-      "beta": 0.009686647384232909,
+      "beta": 0.013057227155267163,
       "fit_diagnostics": {
-        "optimal_scale_factor_x": 96.86647384232909,
+        "optimal_scale_factor_x": 130.57227155267162,
         "positive_beta_scale_feasible": true,
-        "log_likelihood_evaluated_at_beta": 0.009686647384232909
+        "log_likelihood_evaluated_at_beta": 0.013057227155267163
       }
     },
     "TEP_flexible": {
-      "beta": 0.0024787397316698165,
-      "b_disf": 4.518095036365389,
-      "offset": 0.02198078515076933
+      "beta": 0.012643787531932177,
+      "b_disf": -1.5330154391845388,
+      "offset": 0.01701682011881891
     }
   },
   "information_criteria": {
@@ -76,37 +76,37 @@
       "BIC": 16736.04492503765
     },
     "Anderson": {
-      "AIC": 14.338814268843715,
-      "AICc": 15.338814268843715,
-      "BIC": 14.130573738071769
+      "AIC": 13.32716765819778,
+      "AICc": 14.32716765819778,
+      "BIC": 13.118927127425835
     },
     "TEP_restricted": {
-      "AIC": 35.94987271865265,
-      "AICc": 36.94987271865265,
-      "BIC": 35.741632187880704
+      "AIC": 31.28386413152844,
+      "AICc": 32.28386413152844,
+      "BIC": 31.075623600756494
     },
     "TEP_flexible": {
-      "AIC": 76.83244807912958,
-      "AICc": 88.83244807912958,
-      "BIC": 76.20772648681374
+      "AIC": 20.91214179406612,
+      "AICc": 32.912141794066116,
+      "BIC": 20.287420201750287
     }
   },
   "bayes_factors": {
     "Anderson_vs_Null": Infinity,
     "TEP_restricted_vs_Null": Infinity,
     "TEP_flexible_vs_Null": Infinity,
-    "TEP_restricted_vs_Anderson": 2.0287021225094427e-05,
-    "TEP_flexible_vs_Anderson": 3.3122076391754706e-14,
-    "delta_BIC_Anderson_vs_Null": 16721.91435129958,
-    "delta_BIC_TEP_restricted_vs_Null": 16700.30329284977,
-    "delta_BIC_TEP_flexible_vs_Null": 16659.83719855084,
-    "delta_BIC_TEP_restricted_vs_Anderson": -21.611058449808937,
-    "delta_BIC_TEP_flexible_vs_Anderson": -62.07715274874197,
-    "log10_BF_Anderson_vs_Null": 3631.1175648141007,
-    "log10_BF_TEP_restricted_vs_Null": 3626.4247830976806,
-    "log10_BF_TEP_restricted_vs_Anderson": -4.692781716420332,
-    "log10_BF_TEP_flexible_vs_Null": 3617.637682368579,
-    "log10_BF_TEP_flexible_vs_Anderson": -13.479882445521959,
+    "TEP_restricted_vs_Anderson": 0.00012611098105526873,
+    "TEP_flexible_vs_Anderson": 0.027757574053600992,
+    "delta_BIC_Anderson_vs_Null": 16722.925997910224,
+    "delta_BIC_TEP_restricted_vs_Null": 16704.969301436893,
+    "delta_BIC_TEP_flexible_vs_Null": 16715.7575048359,
+    "delta_BIC_TEP_restricted_vs_Anderson": -17.95669647333066,
+    "delta_BIC_TEP_flexible_vs_Anderson": -7.168493074324452,
+    "log10_BF_Anderson_vs_Null": 3631.3372410844204,
+    "log10_BF_TEP_restricted_vs_Null": 3627.4379939886308,
+    "log10_BF_TEP_restricted_vs_Anderson": -3.8992470957895438,
+    "log10_BF_TEP_flexible_vs_Null": 3629.7806225915497,
+    "log10_BF_TEP_flexible_vs_Anderson": -1.5566184928703932,
     "bic_approximation_valid": {
       "Anderson_vs_Null": false,
       "TEP_restricted_vs_Null": false,
@@ -119,15 +119,15 @@
   "model_selection": {
     "best_model_BIC": "Anderson",
     "akaike_weights": {
-      "TEP_restricted": 2.0286609670213462e-05,
+      "TEP_restricted": 0.00012608346653324577,
       "Null": 0.0,
-      "Anderson": 0.9999797133903298,
-      "TEP_flexible": 1.0991358673546579e-16
+      "Anderson": 0.9997818229483847,
+      "TEP_flexible": 9.209358508201673e-05
     },
     "interpretation": "BIC selects Anderson model"
   },
-  "geometry_prediction_spread_mm_s": 0.12061348483643154,
-  "reference_scale_spread_mm_s_anchor_dependent": 0.12061348483643154,
+  "geometry_prediction_spread_mm_s": 0.05809291695395276,
+  "reference_scale_spread_mm_s_anchor_dependent": 0.05809291695395276,
   "shared_heterogeneity_model_comparison": {
     "systematic_uncertainty_model": "shared_model_independent_dersimonian_laird_tau_obs",
     "shared_tau_obs_mm_s": 2.5549223982200693,
@@ -135,9 +135,9 @@
     "n_data": 6,
     "log_likelihoods": {
       "Null": -28.222837898291445,
-      "Anderson": -11.352850021580474,
-      "TEP_restricted": -13.333347132398613,
-      "TEP_flexible": -13.813857576591133
+      "Anderson": -11.352606270567044,
+      "TEP_restricted": -12.831327362068086,
+      "TEP_flexible": -11.83872079933737
     },
     "information_criteria": {
       "Null": {
@@ -146,34 +146,34 @@
         "BIC": 56.44567579658289
       },
       "Anderson": {
-        "AIC": 24.70570004316095,
-        "AICc": 25.70570004316095,
-        "BIC": 24.497459512389003
+        "AIC": 24.705212541134088,
+        "AICc": 25.705212541134088,
+        "BIC": 24.496972010362143
       },
       "TEP_restricted": {
-        "AIC": 28.666694264797226,
-        "AICc": 29.666694264797226,
-        "BIC": 28.45845373402528
+        "AIC": 27.66265472413617,
+        "AICc": 28.66265472413617,
+        "BIC": 27.454414193364226
       },
       "TEP_flexible": {
-        "AIC": 33.627715153182265,
-        "AICc": 45.627715153182265,
-        "BIC": 33.00299356086643
+        "AIC": 29.67744159867474,
+        "AICc": 41.67744159867474,
+        "BIC": 29.052720006358904
       }
     },
     "bayes_factors": {
-      "Anderson_vs_Null": 8658985.640506502,
-      "TEP_restricted_vs_Null": 1194945.3753261259,
-      "TEP_flexible_vs_Null": 123172.50332299761,
-      "TEP_restricted_vs_Anderson": 0.1380006186563243,
-      "delta_BIC_Anderson_vs_Null": 31.948216284193887,
-      "delta_BIC_TEP_restricted_vs_Null": 27.98722206255761,
-      "delta_BIC_TEP_flexible_vs_Null": 23.44268223571646,
-      "delta_BIC_TEP_restricted_vs_Anderson": -3.960994221636277,
-      "log10_BF_Anderson_vs_Null": 6.9374670194385075,
-      "log10_BF_TEP_restricted_vs_Null": 6.077348052784857,
-      "log10_BF_TEP_flexible_vs_Null": 5.090513767991522,
-      "log10_BF_TEP_restricted_vs_Anderson": -0.8601189666536505,
+      "Anderson_vs_Null": 8661096.534287453,
+      "TEP_restricted_vs_Null": 1974115.092754131,
+      "TEP_flexible_vs_Null": 887778.802900479,
+      "TEP_restricted_vs_Anderson": 0.22792900240044964,
+      "delta_BIC_Anderson_vs_Null": 31.948703786220747,
+      "delta_BIC_TEP_restricted_vs_Null": 28.991261603218664,
+      "delta_BIC_TEP_flexible_vs_Null": 27.392955790223986,
+      "delta_BIC_TEP_restricted_vs_Anderson": -2.957442183002083,
+      "log10_BF_Anderson_vs_Null": 6.937572879158599,
+      "log10_BF_TEP_restricted_vs_Null": 6.295372468845743,
+      "log10_BF_TEP_flexible_vs_Null": 5.948304771357003,
+      "log10_BF_TEP_restricted_vs_Anderson": -0.6422004103128558,
       "bic_approximation_valid": {
         "Anderson_vs_Null": false,
         "TEP_restricted_vs_Null": false,
@@ -185,9 +185,9 @@
     "model_selection": {
       "best_model_BIC": "Anderson",
       "akaike_weights": {
-        "TEP_restricted": 0.12126583305009132,
-        "Null": 1.8567631117928386e-07,
-        "Anderson": 0.8787339812735974
+        "TEP_restricted": 0.18562063665149459,
+        "Null": 1.7203621806070036e-07,
+        "Anderson": 0.8143791913122873
       },
       "interpretation": "BIC selects Anderson model"
     }
@@ -197,9 +197,9 @@
     "note": "Published per-flyby uncertainties without any additional systematic term. These produce extremely large BIC values because the tiny published uncertainties (~0.01\u20130.05 mm/s) are inconsistent with the ~1\u201310 mm/s residuals of the single-\u03b2 restricted scaling model. Reported for transparency and consistency checking only; the fractional-floor comparison is the scientifically meaningful one.",
     "log_likelihoods": {
       "Null": -8368.022462518826,
-      "Anderson": -36.62040849388256,
-      "TEP_restricted": -582.0312279090107,
-      "TEP_flexible": -1085.227691813598
+      "Anderson": -36.9974941493446,
+      "TEP_restricted": -681.9475980961054,
+      "TEP_flexible": -377.0110818975303
     },
     "information_criteria": {
       "Null": {
@@ -208,34 +208,34 @@
         "BIC": 16736.04492503765
       },
       "Anderson": {
-        "AIC": 75.24081698776511,
-        "AICc": 76.24081698776511,
-        "BIC": 75.03257645699317
+        "AIC": 75.9949882986892,
+        "AICc": 76.9949882986892,
+        "BIC": 75.78674776791725
       },
       "TEP_restricted": {
-        "AIC": 1166.0624558180214,
-        "AICc": 1167.0624558180214,
-        "BIC": 1165.8542152872494
+        "AIC": 1365.8951961922107,
+        "AICc": 1366.8951961922107,
+        "BIC": 1365.6869556614388
       },
       "TEP_flexible": {
-        "AIC": 2176.455383627196,
-        "AICc": 2188.455383627196,
-        "BIC": 2175.8306620348803
+        "AIC": 760.0221637950606,
+        "AICc": 772.0221637950606,
+        "BIC": 759.3974422027447
       }
     },
     "bayes_factors": {
       "Anderson_vs_Null": Infinity,
       "TEP_restricted_vs_Null": Infinity,
       "TEP_flexible_vs_Null": Infinity,
-      "TEP_restricted_vs_Anderson": 1.352355145164432e-237,
-      "delta_BIC_Anderson_vs_Null": 16661.012348580658,
-      "delta_BIC_TEP_restricted_vs_Null": 15570.190709750403,
-      "delta_BIC_TEP_flexible_vs_Null": 14560.21426300277,
-      "delta_BIC_TEP_restricted_vs_Anderson": -1090.8216388302562,
-      "log10_BF_Anderson_vs_Null": 3617.8928629552584,
-      "log10_BF_TEP_restricted_vs_Null": 3381.023953712938,
-      "log10_BF_TEP_flexible_vs_Null": 3161.7103548755626,
-      "log10_BF_TEP_restricted_vs_Anderson": -236.86890924232108,
+      "TEP_restricted_vs_Anderson": 7.974964398843075e-281,
+      "delta_BIC_Anderson_vs_Null": 16660.258177269734,
+      "delta_BIC_TEP_restricted_vs_Null": 15370.357969376213,
+      "delta_BIC_TEP_flexible_vs_Null": 15976.647482834907,
+      "delta_BIC_TEP_restricted_vs_Anderson": -1289.9002078935216,
+      "log10_BF_Anderson_vs_Null": 3617.7290967358867,
+      "log10_BF_TEP_restricted_vs_Null": 3337.63082548888,
+      "log10_BF_TEP_flexible_vs_Null": 3469.284920554339,
+      "log10_BF_TEP_restricted_vs_Anderson": -280.0982712470069,
       "bic_approximation_valid": {
         "Anderson_vs_Null": false,
         "TEP_restricted_vs_Null": false,
@@ -255,8 +255,8 @@
         "dv_obs_mm_s": 0.02,
         "sigma_mm_s": 0.05,
         "snr": 0.39999999999999997,
-        "dv_tep_mm_s_reference": 1.3222638172343492e-05,
-        "sign_product": 2.6445276344686984e-07,
+        "dv_tep_mm_s_reference": 1.3032964778355386e-05,
+        "sign_product": 2.606592955671077e-07,
         "archival_anomaly_reference": "Muller et al. (2008)",
         "archival_anomaly_reference_doi": null,
         "archival_usability_notes": "Consistent with zero; expected for higher altitude",
@@ -268,7 +268,7 @@
         "dv_obs_mm_s": 0.0,
         "sigma_mm_s": 0.05,
         "snr": 0.0,
-        "dv_tep_mm_s_reference": 0.0002386336577242688,
+        "dv_tep_mm_s_reference": 0.00010950970333826077,
         "sign_product": 0.0,
         "archival_anomaly_reference": "Muller et al. (2010)",
         "archival_anomaly_reference_doi": null,
@@ -281,10 +281,10 @@
         "dv_obs_mm_s": 0.0,
         "sigma_mm_s": 0.02,
         "snr": 0.0,
-        "dv_tep_mm_s_reference": 0.002618348479487422,
+        "dv_tep_mm_s_reference": 0.03868423940381526,
         "sign_product": 0.0,
-        "archival_anomaly_reference": "Aksenov & Tuchin (2020)",
-        "archival_anomaly_reference_doi": "10.1093/mnras/staa059",
+        "archival_anomaly_reference": "Thompson et al. (2014)",
+        "archival_anomaly_reference_doi": null,
         "archival_usability_notes": "High-precision tracking; strict upper bound",
         "archival_detection_significance": "null"
       },
@@ -294,7 +294,7 @@
         "dv_obs_mm_s": null,
         "sigma_mm_s": null,
         "snr": 0.0,
-        "dv_tep_mm_s_reference": -6.661795574435252e-05,
+        "dv_tep_mm_s_reference": -4.365364382956282e-05,
         "sign_product": null,
         "archival_anomaly_reference": "No peer-reviewed DSN-resolved \u0394v\u221e with formal \u03c3 in flyby-anomaly compendia (Anderson et al. 2008 and extensions); excluded from likelihood",
         "archival_anomaly_reference_doi": null,
@@ -307,7 +307,7 @@
         "dv_obs_mm_s": null,
         "sigma_mm_s": 0.02,
         "snr": 0.0,
-        "dv_tep_mm_s_reference": 4.2672655551157307e-07,
+        "dv_tep_mm_s_reference": 3.785304984811366e-07,
         "sign_product": null,
         "archival_anomaly_reference": "No published detection",
         "archival_anomaly_reference_doi": null,
@@ -320,7 +320,7 @@
         "dv_obs_mm_s": null,
         "sigma_mm_s": 0.03,
         "snr": 0.0,
-        "dv_tep_mm_s_reference": -6.910441510321587e-08,
+        "dv_tep_mm_s_reference": -5.130326201823754e-08,
         "sign_product": null,
         "archival_anomaly_reference": "No published detection",
         "archival_anomaly_reference_doi": null,
@@ -333,72 +333,72 @@
   "sign_agreement_model_comparison": {
     "systematic_uncertainty_model": "fractional_misspecification_floor_cv_times_abs_prediction",
     "amplitude_heterogeneity": {
-      "cv_amp": 0.46971659448128955,
-      "tau_scale": 22.266573888577323,
-      "x_bar_scale": 47.40427344953911,
+      "cv_amp": 0.40770674204237,
+      "tau_scale": 31.803662577771412,
+      "x_bar_scale": 78.00622187029296,
       "n_informative": 6,
-      "cochran_Q": 1178.390548531851
+      "cochran_Q": 1378.2232889060406
     },
     "n_data": 6,
     "per_flyby_floor_mm_s": {
       "TEP_restricted": {
-        "NEAR": 13.815586337476523,
-        "Galileo_1990": 1.2415907231721313,
-        "Cassini": 0.0004818594557550364,
-        "Galileo_1992": 0.31495204604010224,
-        "Rosetta_2005": 1.5904953154548536,
-        "MESSENGER_2005": 2.693173941871463e-06
+        "NEAR": 7.819899466342103,
+        "Galileo_1990": 1.3758418676524227,
+        "Cassini": 0.0005918420702523074,
+        "Galileo_1992": 0.4198198095368549,
+        "Rosetta_2005": 1.7089505608234423,
+        "MESSENGER_2005": 3.261417061023546e-06
       },
       "Anderson": {
-        "NEAR": 5.417873643242176,
-        "Galileo_1990": 1.6891659854412915,
-        "Cassini": 0.4445922030831369,
-        "Galileo_1992": 1.9054046606560682,
-        "Rosetta_2005": 0.846321738508738,
-        "MESSENGER_2005": 0.025339842034759866
+        "NEAR": 4.317736318046255,
+        "Galileo_1990": 1.3452150885194736,
+        "Cassini": 0.3552294846811753,
+        "Galileo_1992": 1.522478300108287,
+        "Rosetta_2005": 0.6746562568713134,
+        "MESSENGER_2005": 0.020436865317871814
       },
       "TEP_flexible": {
-        "NEAR": 8.710673708499963,
-        "Galileo_1990": 0.4916587281937874,
-        "Cassini": 0.010221990503146783,
-        "Galileo_1992": 0.25837142916318634,
-        "Rosetta_2005": 0.42502808584788726,
-        "MESSENGER_2005": 0.010325439073966908
+        "NEAR": 4.66543596205387,
+        "Galileo_1990": 1.1891945186177093,
+        "Cassini": 0.006295975857223514,
+        "Galileo_1992": 1.5149911412295862,
+        "Rosetta_2005": 1.639215750980029,
+        "MESSENGER_2005": 0.006941029183691919
       }
     },
     "log_likelihoods": {
       "Null": -8368.022462518826,
-      "Anderson": -6.169407134421857,
-      "TEP_restricted": -16.974936359326325,
-      "TEP_flexible": -35.41622403956479
+      "Anderson": -5.66358382909889,
+      "TEP_restricted": -14.64193206576422,
+      "TEP_flexible": -7.45607089703306
     },
     "fitted_parameters": {
       "Anderson": {
-        "A": 2.713974326916321,
+        "A": 2.474027550612319,
         "B": 0.0,
         "n_fitted": 1,
         "formula": "A * vinf_km_s * cos_asymmetry",
         "vinf_km_s": {
-          "NEAR": 6.799970880948371,
-          "Galileo_1990": 8.892917375411121,
-          "Cassini": 15.852485312418242,
-          "Galileo_1992": 8.792178568446289,
-          "Rosetta_2005": 3.837492956070451,
-          "MESSENGER_2005": 3.9755031057969714
+          "NEAR": 6.848944934603058,
+          "Galileo_1990": 8.950618293491608,
+          "Cassini": 16.00788295409546,
+          "Galileo_1992": 8.878707833604732,
+          "Rosetta_2005": 3.8661974004870117,
+          "MESSENGER_2005": 4.052209157984749
         }
       },
       "TEP_restricted": {
-        "beta": 0.009686647384232909,
+        "beta": 0.013057227155267163,
         "fit_diagnostics": {
-          "optimal_scale_factor_x": 96.86647384232909,
+          "optimal_scale_factor_x": 130.57227155267162,
           "positive_beta_scale_feasible": true,
-          "log_likelihood_evaluated_at_beta": 0.009686647384232909
+          "log_likelihood_evaluated_at_beta": 0.013057227155267163
         }
       },
       "TEP_flexible": {
-        "beta": 0.0024787397316698165,
-        "b_disf": 4.518095036365389,
-        "offset": 0.02198078515076933
+        "beta": 0.012643787531932177,
+        "b_disf": -1.5330154391845388,
+        "offset": 0.01701682011881891
       }
     },
     "information_criteria": {
@@ -408,37 +408,37 @@
         "BIC": 16736.04492503765
       },
       "Anderson": {
-        "AIC": 14.338814268843715,
-        "AICc": 15.338814268843715,
-        "BIC": 14.130573738071769
+        "AIC": 13.32716765819778,
+        "AICc": 14.32716765819778,
+        "BIC": 13.118927127425835
       },
       "TEP_restricted": {
-        "AIC": 35.94987271865265,
-        "AICc": 36.94987271865265,
-        "BIC": 35.741632187880704
+        "AIC": 31.28386413152844,
+        "AICc": 32.28386413152844,
+        "BIC": 31.075623600756494
       },
       "TEP_flexible": {
-        "AIC": 76.83244807912958,
-        "AICc": 88.83244807912958,
-        "BIC": 76.20772648681374
+        "AIC": 20.91214179406612,
+        "AICc": 32.912141794066116,
+        "BIC": 20.287420201750287
       }
     },
     "bayes_factors": {
       "Anderson_vs_Null": Infinity,
       "TEP_restricted_vs_Null": Infinity,
       "TEP_flexible_vs_Null": Infinity,
-      "TEP_restricted_vs_Anderson": 2.0287021225094427e-05,
-      "TEP_flexible_vs_Anderson": 3.3122076391754706e-14,
-      "delta_BIC_Anderson_vs_Null": 16721.91435129958,
-      "delta_BIC_TEP_restricted_vs_Null": 16700.30329284977,
-      "delta_BIC_TEP_flexible_vs_Null": 16659.83719855084,
-      "delta_BIC_TEP_restricted_vs_Anderson": -21.611058449808937,
-      "delta_BIC_TEP_flexible_vs_Anderson": -62.07715274874197,
-      "log10_BF_Anderson_vs_Null": 3631.1175648141007,
-      "log10_BF_TEP_restricted_vs_Null": 3626.4247830976806,
-      "log10_BF_TEP_restricted_vs_Anderson": -4.692781716420332,
-      "log10_BF_TEP_flexible_vs_Null": 3617.637682368579,
-      "log10_BF_TEP_flexible_vs_Anderson": -13.479882445521959,
+      "TEP_restricted_vs_Anderson": 0.00012611098105526873,
+      "TEP_flexible_vs_Anderson": 0.027757574053600992,
+      "delta_BIC_Anderson_vs_Null": 16722.925997910224,
+      "delta_BIC_TEP_restricted_vs_Null": 16704.969301436893,
+      "delta_BIC_TEP_flexible_vs_Null": 16715.7575048359,
+      "delta_BIC_TEP_restricted_vs_Anderson": -17.95669647333066,
+      "delta_BIC_TEP_flexible_vs_Anderson": -7.168493074324452,
+      "log10_BF_Anderson_vs_Null": 3631.3372410844204,
+      "log10_BF_TEP_restricted_vs_Null": 3627.4379939886308,
+      "log10_BF_TEP_restricted_vs_Anderson": -3.8992470957895438,
+      "log10_BF_TEP_flexible_vs_Null": 3629.7806225915497,
+      "log10_BF_TEP_flexible_vs_Anderson": -1.5566184928703932,
       "bic_approximation_valid": {
         "Anderson_vs_Null": false,
         "TEP_restricted_vs_Null": false,
@@ -451,10 +451,10 @@
     "model_selection": {
       "best_model_BIC": "Anderson",
       "akaike_weights": {
-        "TEP_restricted": 2.0286609670213462e-05,
+        "TEP_restricted": 0.00012608346653324577,
         "Null": 0.0,
-        "Anderson": 0.9999797133903298,
-        "TEP_flexible": 1.0991358673546579e-16
+        "Anderson": 0.9997818229483847,
+        "TEP_flexible": 9.209358508201673e-05
       },
       "interpretation": "BIC selects Anderson model"
     },
@@ -475,84 +475,84 @@
   "full_catalog_model_comparison": {
     "systematic_uncertainty_model": "fractional_misspecification_floor_cv_times_abs_prediction",
     "amplitude_heterogeneity": {
-      "cv_amp": 0.47513208211378827,
-      "tau_scale": 22.46765389362204,
-      "x_bar_scale": 47.28717495494508,
+      "cv_amp": 1.7302771608947785,
+      "tau_scale": 54.40412162441243,
+      "x_bar_scale": 31.44243179877519,
       "n_informative": 9,
-      "cochran_Q": 1217.011608092359
+      "cochran_Q": 10554.385920900118
     },
     "n_data": 9,
     "per_flyby_floor_mm_s": {
       "TEP_restricted": {
-        "NEAR": 9.700113162609375,
-        "Galileo_1990": 0.8717379213755104,
-        "Cassini": 0.0003383201505257983,
-        "Galileo_1992": 0.22113216281650566,
-        "Rosetta_2005": 1.1167086338320524,
-        "Rosetta_2007": 0.00042240970797426,
-        "Rosetta_2009": 0.007623378357503114,
-        "MESSENGER_2005": 1.8909144617249478e-06,
-        "Juno": 0.0836456236780702
+        "NEAR": 24.17187793362962,
+        "Galileo_1990": 4.252827267666622,
+        "Cassini": 0.0018294268794247395,
+        "Galileo_1992": 1.297693561652823,
+        "Rosetta_2005": 5.282490462777642,
+        "Rosetta_2007": 0.002144624667937018,
+        "Rosetta_2009": 0.018020244445664434,
+        "MESSENGER_2005": 1.0081277314245895e-05,
+        "Juno": 6.365640934101599
       },
       "Anderson": {
-        "NEAR": 3.260110896926919,
-        "Galileo_1990": 1.0164261476869767,
-        "Cassini": 0.2675255979378498,
-        "Galileo_1992": 1.1465439960949122,
-        "Rosetta_2005": 0.5092593337720152,
-        "Rosetta_2007": 0.2411972550515038,
-        "Rosetta_2009": 0.2685609336090451,
-        "MESSENGER_2005": 0.015247807642573838,
-        "Juno": 0.5425106495806954
+        "NEAR": 7.493949481935088,
+        "Galileo_1990": 2.334782203713482,
+        "Cassini": 0.6165433960309856,
+        "Galileo_1992": 2.64244377792773,
+        "Rosetta_2005": 1.170946888427123,
+        "Rosetta_2007": 0.557017804317372,
+        "Rosetta_2009": 0.6135542199767133,
+        "MESSENGER_2005": 0.03547063205808344,
+        "Juno": 3.593702630163446
       },
       "TEP_flexible": {
-        "NEAR": 8.757550202514787,
-        "Galileo_1990": 0.4920576790713789,
-        "Cassini": 0.006649647832115646,
-        "Galileo_1992": 0.25448770008178556,
-        "Rosetta_2005": 0.42616395498390464,
-        "Rosetta_2007": 0.006929799003760101,
-        "Rosetta_2009": 0.009965387294160412,
-        "MESSENGER_2005": 0.006754487423112874,
-        "Juno": 0.03791459704162558
+        "NEAR": 8.752878618510097,
+        "Galileo_1990": 2.224745406939019,
+        "Cassini": 0.011110532020906835,
+        "Galileo_1992": 2.8229242887463184,
+        "Rosetta_2005": 3.065087189412756,
+        "Rosetta_2007": 0.013489445436643883,
+        "Rosetta_2009": 0.021943340365934334,
+        "MESSENGER_2005": 0.012316183410695333,
+        "Juno": 3.6598445665376396
       }
     },
     "log_likelihoods": {
       "Null": -8360.955790565904,
-      "Anderson": -15.056946661647308,
-      "TEP_restricted": -15.086395668827247,
-      "TEP_flexible": -30.880534542765368
+      "Anderson": -13.25901468712058,
+      "TEP_restricted": -13.479632321782464,
+      "TEP_flexible": -8.958759085779825
     },
     "fitted_parameters": {
       "Anderson": {
-        "A": 1.6144734446766884,
+        "A": 1.0117923559111395,
         "B": 0.0,
         "n_fitted": 1,
         "formula": "A * vinf_km_s * cos_asymmetry",
         "vinf_km_s": {
-          "NEAR": 6.799970880948371,
-          "Galileo_1990": 8.892917375411121,
-          "Cassini": 15.852485312418242,
-          "Galileo_1992": 8.792178568446289,
-          "Rosetta_2005": 3.837492956070451,
-          "Rosetta_2007": 9.248006809397461,
-          "Rosetta_2009": 9.34548027043418,
-          "MESSENGER_2005": 3.9755031057969714,
-          "Juno": 10.300346195772796
+          "NEAR": 6.848944934603058,
+          "Galileo_1990": 8.950618293491608,
+          "Cassini": 16.00788295409546,
+          "Galileo_1992": 8.878707833604732,
+          "Rosetta_2005": 3.8661974004870117,
+          "Rosetta_2007": 9.358001074536428,
+          "Rosetta_2009": 9.380269325580148,
+          "MESSENGER_2005": 4.052209157984749,
+          "Juno": 10.389863803364163
         }
       },
       "TEP_restricted": {
-        "beta": 0.006723597571701741,
+        "beta": 0.009510260217911364,
         "fit_diagnostics": {
-          "optimal_scale_factor_x": 67.23597571701741,
+          "optimal_scale_factor_x": 95.10260217911363,
           "positive_beta_scale_feasible": true,
-          "log_likelihood_evaluated_at_beta": 0.006723597571701741
+          "log_likelihood_evaluated_at_beta": 0.009510260217911364
         }
       },
       "TEP_flexible": {
-        "beta": 0.0024787397316698165,
-        "b_disf": 4.484502512901249,
-        "offset": 0.014214522938854841
+        "beta": 0.005571586222407962,
+        "b_disf": -1.5197122717026208,
+        "offset": 0.007114628747327298
       }
     },
     "information_criteria": {
@@ -562,37 +562,37 @@
         "BIC": 16721.911581131808
       },
       "Anderson": {
-        "AIC": 32.11389332329462,
-        "AICc": 32.68532189472319,
-        "BIC": 32.31111790063083
+        "AIC": 28.51802937424116,
+        "AICc": 29.089457945669732,
+        "BIC": 28.715253951577377
       },
       "TEP_restricted": {
-        "AIC": 32.172791337654495,
-        "AICc": 32.744219909083064,
-        "BIC": 32.37001591499072
+        "AIC": 28.95926464356493,
+        "AICc": 29.5306932149935,
+        "BIC": 29.156489220901147
       },
       "TEP_flexible": {
-        "AIC": 67.76106908553074,
-        "AICc": 72.56106908553073,
-        "BIC": 68.3527428175394
+        "AIC": 23.91751817155965,
+        "AICc": 28.71751817155965,
+        "BIC": 24.509191903568308
       }
     },
     "bayes_factors": {
       "Anderson_vs_Null": Infinity,
       "TEP_restricted_vs_Null": Infinity,
       "TEP_flexible_vs_Null": Infinity,
-      "TEP_restricted_vs_Anderson": 0.9709803894070885,
-      "TEP_flexible_vs_Anderson": 1.4916282156343254e-08,
-      "delta_BIC_Anderson_vs_Null": 16689.600463231178,
-      "delta_BIC_TEP_restricted_vs_Null": 16689.541565216816,
-      "delta_BIC_TEP_flexible_vs_Null": 16653.558838314268,
-      "delta_BIC_TEP_restricted_vs_Anderson": -0.05889801435988318,
-      "delta_BIC_TEP_flexible_vs_Anderson": -36.04162491690856,
-      "log10_BF_Anderson_vs_Null": 3624.100693175628,
-      "log10_BF_TEP_restricted_vs_Null": 3624.0879036343113,
-      "log10_BF_TEP_restricted_vs_Anderson": -0.012789541315777874,
-      "log10_BF_TEP_flexible_vs_Null": 3616.2743537655074,
-      "log10_BF_TEP_flexible_vs_Anderson": -7.826339410120067,
+      "TEP_restricted_vs_Anderson": 0.8020232875739904,
+      "TEP_flexible_vs_Anderson": 8.190959319262555,
+      "delta_BIC_Anderson_vs_Null": 16693.19632718023,
+      "delta_BIC_TEP_restricted_vs_Null": 16692.755091910905,
+      "delta_BIC_TEP_flexible_vs_Null": 16697.40238922824,
+      "delta_BIC_TEP_restricted_vs_Anderson": -0.44123526932376933,
+      "delta_BIC_TEP_flexible_vs_Anderson": 4.20606204800907,
+      "log10_BF_Anderson_vs_Null": 3624.881525111002,
+      "log10_BF_TEP_restricted_vs_Null": 3624.7857120896574,
+      "log10_BF_TEP_restricted_vs_Anderson": -0.09581302134420408,
+      "log10_BF_TEP_flexible_vs_Null": 3625.794859879998,
+      "log10_BF_TEP_flexible_vs_Anderson": 0.9133347689965146,
       "bic_approximation_valid": {
         "Anderson_vs_Null": false,
         "TEP_restricted_vs_Null": false,
@@ -603,14 +603,692 @@
       "bic_approximation_note": "The BIC approximation BF \u2248 exp(\u0394BIC/2) is a large-sample result. For n < 10 and extreme S/N it is unreliable.  When log10(BF) > 100 the value is driven by formal uncertainties and should not be reported as a literal probability ratio."
     },
     "model_selection": {
-      "best_model_BIC": "Anderson",
+      "best_model_BIC": "TEP_flexible",
       "akaike_weights": {
-        "TEP_restricted": 0.49263827968308394,
+        "TEP_restricted": 0.2667711588584137,
         "Null": 0.0,
-        "Anderson": 0.5073617192041363,
-        "TEP_flexible": 1.1127797474989637e-09
+        "Anderson": 0.33262270932974974,
+        "TEP_flexible": 0.40060613181183646
       },
-      "interpretation": "BIC selects Anderson model"
+      "interpretation": "BIC selects TEP_flexible model"
+    },
+    "leave_one_out": {
+      "folds": {
+        "NEAR": {
+          "training_cv": 3.095468650363367,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0025680900990551745,
+            "b_disf": -114.46764331187535,
+            "offset": 0.00502031271424862
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 2.4267400933017376,
+            "TEP_restricted": 10.27091534984649,
+            "TEP_flexible": -62.39345600873589
+          },
+          "log_score": {
+            "Anderson": -4.013897999334622,
+            "TEP_restricted": -4.383233003198001,
+            "TEP_flexible": -6.259462492659989
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.747079840539679,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.001590746486684255,
+            "b_disf": 19.993927955526487,
+            "offset": 0.0071960520435273454
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.2605195071420905,
+            "TEP_restricted": 2.800492086714483,
+            "TEP_flexible": 0.76545823806222
+          },
+          "log_score": {
+            "Anderson": -2.4372936948774457,
+            "TEP_restricted": -2.5329836924290405,
+            "TEP_flexible": -3.983577704853314
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.7300313580346278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005571380811395252,
+            "b_disf": -1.5196880846633785,
+            "offset": 0.007176637506385335
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.3433817479067784,
+            "TEP_restricted": -0.0010570258620204588,
+            "TEP_flexible": 0.006483279138311252
+          },
+          "log_score": {
+            "Anderson": -2.0843201953497914,
+            "TEP_restricted": -2.916820031070661,
+            "TEP_flexible": -2.9317357946563525
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.7291275950337495,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004394259969064152,
+            "b_disf": -114.4469859300536,
+            "offset": 0.008227431847686439
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.454331435836895,
+            "TEP_restricted": -0.3353320361444703,
+            "TEP_flexible": -43.67312376163543
+          },
+          "log_score": {
+            "Anderson": -2.5900552766441822,
+            "TEP_restricted": -7.8694699820178435,
+            "TEP_flexible": -5.377210428654656
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 2.6391594407735153,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009103724162586313,
+            "b_disf": -115.65644258826303,
+            "offset": 0.005299716272054002
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.46058736279727885,
+            "TEP_restricted": 2.6016517434961473,
+            "TEP_flexible": 0.11405151125158597
+          },
+          "log_score": {
+            "Anderson": -1.7211577940499017,
+            "TEP_restricted": -2.8523706728684934,
+            "TEP_flexible": -15.25541629494058
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 1.7303475188809934,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.00557216384170872,
+            "b_disf": -1.519923258537691,
+            "offset": 0.007236293939693373
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.34178799743597876,
+            "TEP_restricted": 0.001237791874050764,
+            "TEP_flexible": 0.007917850403706753
+          },
+          "log_score": {
+            "Anderson": -0.5442298275285598,
+            "TEP_restricted": 2.005601970900292,
+            "TEP_flexible": 2.013438170724965
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 1.7303591446262938,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005610995202335301,
+            "b_disf": -1.5178963347639212,
+            "offset": 0.007682541077724563
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.3760724615601022,
+            "TEP_restricted": 0.01069581542584287,
+            "TEP_flexible": 0.013289658992520145
+          },
+          "log_score": {
+            "Anderson": -0.6582498686560965,
+            "TEP_restricted": 1.9924686299965777,
+            "TEP_flexible": 1.951698260217907
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.7300312189009388,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005608008600192585,
+            "b_disf": -1.5026020768316466,
+            "offset": -0.0013957148988373643
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.021690609478069525,
+            "TEP_restricted": 5.825825755105447e-06,
+            "TEP_flexible": -0.0013922805410146388
+          },
+          "log_score": {
+            "Anderson": 2.3285470159263233,
+            "TEP_restricted": 1.6873981707993784,
+            "TEP_flexible": 1.4953583961998436
+          }
+        },
+        "Juno": {
+          "training_cv": 0.4074349871194649,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.012582672724123426,
+            "b_disf": -1.53196441662477,
+            "offset": 0.015723686186556195
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 4.7787849454459765,
+            "TEP_restricted": 5.001694795628786,
+            "TEP_flexible": 4.775980736501083
+          },
+          "log_score": {
+            "Anderson": -4.596974817115544,
+            "TEP_restricted": -4.642588405799127,
+            "TEP_flexible": -4.596387529859791
+          }
+        }
+      },
+      "sum_log_score": {
+        "Anderson": -16.31763245762982,
+        "TEP_restricted": -19.51199701568692,
+        "TEP_flexible": -32.94329541848197
+      }
+    },
+    "leave_mission_out": {
+      "folds": {
+        "NEAR": {
+          "training_cv": 3.095468650363367,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0025680900990551745,
+            "b_disf": -114.46764331187535,
+            "offset": 0.00502031271424862
+          },
+          "training_names": [
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 2.4267400933017376,
+            "TEP_restricted": 10.27091534984649,
+            "TEP_flexible": -62.39345600873589
+          },
+          "log_score": {
+            "Anderson": -4.013897999334622,
+            "TEP_restricted": -4.383233003198001,
+            "TEP_flexible": -6.259462492659989
+          }
+        },
+        "Galileo_1990": {
+          "training_cv": 1.7456814132039278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004719781115156422,
+            "b_disf": -114.41560430467348,
+            "offset": 0.0082293837344768
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 1.1630139789174443,
+            "TEP_restricted": 0.7317083927664464,
+            "TEP_flexible": -5.030539642385283
+          },
+          "log_score": {
+            "Anderson": -2.548462523281666,
+            "TEP_restricted": -4.268653617676025,
+            "TEP_flexible": -3.6110179790569994
+          }
+        },
+        "Cassini": {
+          "training_cv": 1.7300313580346278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005571380811395252,
+            "b_disf": -1.5196880846633785,
+            "offset": 0.007176637506385335
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -0.3433817479067784,
+            "TEP_restricted": -0.0010570258620204588,
+            "TEP_flexible": 0.006483279138311252
+          },
+          "log_score": {
+            "Anderson": -2.0843201953497914,
+            "TEP_restricted": -2.916820031070661,
+            "TEP_flexible": -2.9317357946563525
+          }
+        },
+        "Galileo_1992": {
+          "training_cv": 1.7456814132039278,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.004719781115156422,
+            "b_disf": -114.41560430467348,
+            "offset": 0.0082293837344768
+          },
+          "training_names": [
+            "NEAR",
+            "Cassini",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": -1.3162679788056608,
+            "TEP_restricted": -0.2232710642916208,
+            "TEP_flexible": -46.89632812166773
+          },
+          "log_score": {
+            "Anderson": -2.6961449797291404,
+            "TEP_restricted": -9.304408963439352,
+            "TEP_flexible": -5.457542664959007
+          }
+        },
+        "Rosetta_2005": {
+          "training_cv": 2.63941460996897,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009057086978103357,
+            "b_disf": -115.76341428466263,
+            "offset": 0.005598548696952547
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.5444525217076873,
+            "TEP_restricted": 2.6942151371152114,
+            "TEP_flexible": 0.11362582313454082
+          },
+          "log_score": {
+            "Anderson": -1.6632541659063447,
+            "TEP_restricted": -2.8885176955539684,
+            "TEP_flexible": -15.372157655375885
+          }
+        },
+        "Rosetta_2007": {
+          "training_cv": 2.63941460996897,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009057086978103357,
+            "b_disf": -115.76341428466263,
+            "offset": 0.005598548696952547
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2589953064430105,
+            "TEP_restricted": 0.0010938174492696319,
+            "TEP_flexible": 0.00538021784467082
+          },
+          "log_score": {
+            "Anderson": -0.6020081911342433,
+            "TEP_restricted": 2.0038783190582,
+            "TEP_flexible": 1.9984494907959762
+          }
+        },
+        "Rosetta_2009": {
+          "training_cv": 2.63941460996897,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.0009057086978103357,
+            "b_disf": -115.76341428466263,
+            "offset": 0.005598548696952547
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "MESSENGER_2005",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.2852829155380648,
+            "TEP_restricted": 0.00919081931186235,
+            "TEP_flexible": 0.0025672136788043743
+          },
+          "log_score": {
+            "Anderson": -0.7088784809179205,
+            "TEP_restricted": 1.9574260875641762,
+            "TEP_flexible": 2.066400021339303
+          }
+        },
+        "MESSENGER_2005": {
+          "training_cv": 1.7300312189009388,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.005608008600192585,
+            "b_disf": -1.5026020768316466,
+            "offset": -0.0013957148988373643
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "Juno"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 0.021690609478069525,
+            "TEP_restricted": 5.825825755105447e-06,
+            "TEP_flexible": -0.0013922805410146388
+          },
+          "log_score": {
+            "Anderson": 2.3285470159263233,
+            "TEP_restricted": 1.6873981707993784,
+            "TEP_flexible": 1.4953583961998436
+          }
+        },
+        "Juno": {
+          "training_cv": 0.4074349871194649,
+          "training_tau_mm_s": 0.0,
+          "flexible_parameters": {
+            "beta": 0.012582672724123426,
+            "b_disf": -1.53196441662477,
+            "offset": 0.015723686186556195
+          },
+          "training_names": [
+            "NEAR",
+            "Galileo_1990",
+            "Cassini",
+            "Galileo_1992",
+            "Rosetta_2005",
+            "Rosetta_2007",
+            "Rosetta_2009",
+            "MESSENGER_2005"
+          ],
+          "prediction_mm_s": {
+            "Anderson": 4.7787849454459765,
+            "TEP_restricted": 5.001694795628786,
+            "TEP_flexible": 4.775980736501083
+          },
+          "log_score": {
+            "Anderson": -4.596974817115544,
+            "TEP_restricted": -4.642588405799127,
+            "TEP_flexible": -4.596387529859791
+          }
+        }
+      },
+      "sum_log_score": {
+        "Anderson": -16.58539433684295,
+        "TEP_restricted": -22.75551913931538,
+        "TEP_flexible": -32.6680962082329
+      }
+    },
+    "component_sensitivity": {
+      "nominal": {
+        "coefficients": [
+          95.10260217911363
+        ],
+        "log_likelihood": -13.479632321782466,
+        "contributions": {
+          "NEAR": -4.104365411730026,
+          "Galileo_1990": -2.4257769453336837,
+          "Cassini": -2.9168194734488324,
+          "Galileo_1992": -4.173867768344314,
+          "Rosetta_2005": -2.6114818483259965,
+          "Rosetta_2007": 2.005612462885952,
+          "Rosetta_2009": 1.9965336512635858,
+          "MESSENGER_2005": 1.6873982852431568,
+          "Juno": -2.936865273992309
+        }
+      },
+      "nominal_offset": {
+        "coefficients": [
+          95.32925446690781,
+          0.0068275339385009196
+        ],
+        "log_likelihood": -12.444338612655791,
+        "contributions": {
+          "NEAR": -4.107268095132667,
+          "Galileo_1990": -2.4293077889268644,
+          "Cassini": -2.930340063276118,
+          "Galileo_1992": -4.200347376129709,
+          "Rosetta_2005": -2.6164635361065205,
+          "Rosetta_2007": 2.012839251557874,
+          "Rosetta_2009": 1.8801971793886136,
+          "MESSENGER_2005": 2.8874471689841448,
+          "Juno": -2.9410953530145445
+        }
+      },
+      "gradient": {
+        "coefficients": [
+          63.09584391067578
+        ],
+        "log_likelihood": -10.925243970357005,
+        "contributions": {
+          "NEAR": -3.6138488895736596,
+          "Galileo_1990": -2.294543192874387,
+          "Cassini": -2.917466961347672,
+          "Galileo_1992": -3.144144491575096,
+          "Rosetta_2005": -2.1695698102926277,
+          "Rosetta_2007": 2.0027546113368744,
+          "Rosetta_2009": 2.042396986510927,
+          "MESSENGER_2005": 1.687005231787646,
+          "Juno": -2.5178274543290096
+        }
+      },
+      "gradient_offset": {
+        "coefficients": [
+          62.982202420332854,
+          0.006998775834932022
+        ],
+        "log_likelihood": -9.842006932267335,
+        "contributions": {
+          "NEAR": -3.6133096243472917,
+          "Galileo_1990": -2.293822519722225,
+          "Cassini": -2.9313112019806438,
+          "Galileo_1992": -3.165026935161331,
+          "Rosetta_2005": -2.1712946948643066,
+          "Rosetta_2007": 2.0138855038958297,
+          "Rosetta_2009": 1.9455131100754117,
+          "MESSENGER_2005": 2.892277745458668,
+          "Juno": -2.5189183156214474
+        }
+      },
+      "nonnegative": {
+        "coefficients": [
+          22.120415701090472,
+          470.9696992020292
+        ],
+        "log_likelihood": -10.657058142991666,
+        "contributions": {
+          "NEAR": -4.052430905199838,
+          "Galileo_1990": -2.683160768120923,
+          "Cassini": -2.9189196405109996,
+          "Galileo_1992": -3.606918257016741,
+          "Rosetta_2005": -1.504515950841153,
+          "Rosetta_2007": 2.0001108530261744,
+          "Rosetta_2009": 2.063340672667936,
+          "MESSENGER_2005": 1.6865036280566434,
+          "Juno": -1.6410677750527656
+        }
+      },
+      "nonnegative_offset": {
+        "coefficients": [
+          21.778738028747355,
+          468.6025695960633,
+          0.007208774393705716
+        ],
+        "log_likelihood": -9.520426938324785,
+        "contributions": {
+          "NEAR": -4.045802580848263,
+          "Galileo_1990": -2.690954841006677,
+          "Cassini": -2.9331334534547864,
+          "Galileo_1992": -3.606735652397078,
+          "Rosetta_2005": -1.5044528589238464,
+          "Rosetta_2007": 2.014471443703706,
+          "Rosetta_2009": 1.9835932407439858,
+          "MESSENGER_2005": 2.896988616830933,
+          "Juno": -1.6344008529727616
+        }
+      },
+      "signed": {
+        "coefficients": [
+          56.008245881158594,
+          -84.32053392650927
+        ],
+        "log_likelihood": -10.070869100831914,
+        "contributions": {
+          "NEAR": -3.545595075216518,
+          "Galileo_1990": -2.4188886730062626,
+          "Cassini": -2.917543390581278,
+          "Galileo_1992": -2.5042669711851726,
+          "Rosetta_2005": -2.040386164379048,
+          "Rosetta_2007": 2.001943159402994,
+          "Rosetta_2009": 2.0523187417586732,
+          "MESSENGER_2005": 1.686918113393018,
+          "Juno": -2.3853688410183205
+        }
+      },
+      "signed_offset": {
+        "coefficients": [
+          55.715862224079615,
+          -84.67207955042626,
+          0.007114628747327298
+        ],
+        "log_likelihood": -8.958759085779825,
+        "contributions": {
+          "NEAR": -3.548974077703818,
+          "Galileo_1990": -2.4193176886387446,
+          "Cassini": -2.931614910709343,
+          "Galileo_1992": -2.5070771097050586,
+          "Rosetta_2005": -2.039105843855212,
+          "Rosetta_2007": 2.013898242851032,
+          "Rosetta_2009": 1.9617524633509351,
+          "MESSENGER_2005": 2.8950575244156287,
+          "Juno": -2.383377685785246
+        }
+      }
     },
     "included_flybys": [
       "NEAR",
@@ -634,9 +1312,9 @@
       "n_data": 9,
       "log_likelihoods": {
         "Null": -61.52310597421922,
-        "Anderson": -13.906415690129625,
-        "TEP_restricted": -17.360370430956078,
-        "TEP_flexible": -18.737861462272203
+        "Anderson": -20.565912332744343,
+        "TEP_restricted": -18.763679527801102,
+        "TEP_flexible": -17.219566451610888
       },
       "information_criteria": {
         "Null": {
@@ -645,34 +1323,34 @@
           "BIC": 123.04621194843844
         },
         "Anderson": {
-          "AIC": 29.81283138025925,
-          "AICc": 30.384259951687824,
-          "BIC": 30.01005595759547
+          "AIC": 43.131824665488686,
+          "AICc": 43.703253236917256,
+          "BIC": 43.32904924282491
         },
         "TEP_restricted": {
-          "AIC": 36.720740861912155,
-          "AICc": 37.292169433340725,
-          "BIC": 36.91796543924838
+          "AIC": 39.527359055602204,
+          "AICc": 40.098787627030774,
+          "BIC": 39.724583632938426
         },
         "TEP_flexible": {
-          "AIC": 43.47572292454441,
-          "AICc": 48.275722924544404,
-          "BIC": 44.067396656553065
+          "AIC": 40.439132903221775,
+          "AICc": 45.23913290322177,
+          "BIC": 41.030806635230434
         }
       },
       "bayes_factors": {
-        "Anderson_vs_Null": 1.594206524322901e+20,
-        "TEP_restricted_vs_Null": 5.040934999757318e+18,
-        "TEP_flexible_vs_Null": 1.4126410889661427e+17,
-        "TEP_restricted_vs_Anderson": 0.031620338537369425,
-        "delta_BIC_Anderson_vs_Null": 93.03615599084297,
-        "delta_BIC_TEP_restricted_vs_Null": 86.12824650919006,
-        "delta_BIC_TEP_flexible_vs_Null": 78.97881529188538,
-        "delta_BIC_TEP_restricted_vs_Anderson": -6.907909481652908,
-        "log10_BF_Anderson_vs_Null": 20.20254458215663,
-        "log10_BF_TEP_restricted_vs_Null": 18.702511097472126,
-        "log10_BF_TEP_flexible_vs_Null": 17.15003183426099,
-        "log10_BF_TEP_restricted_vs_Anderson": -1.5000334846845051,
+        "Anderson_vs_Null": 2.0434402241789098e+17,
+        "TEP_restricted_vs_Null": 1.238972595122499e+18,
+        "TEP_flexible_vs_Null": 6.447910183215352e+17,
+        "TEP_restricted_vs_Anderson": 6.0631702384166175,
+        "delta_BIC_Anderson_vs_Null": 79.71716270561353,
+        "delta_BIC_TEP_restricted_vs_Null": 83.32162831550002,
+        "delta_BIC_TEP_flexible_vs_Null": 82.015405313208,
+        "delta_BIC_TEP_restricted_vs_Anderson": 3.604465609886482,
+        "log10_BF_Anderson_vs_Null": 17.310361938015827,
+        "log10_BF_TEP_restricted_vs_Null": 18.093061700307697,
+        "log10_BF_TEP_flexible_vs_Null": 17.809418979292438,
+        "log10_BF_TEP_restricted_vs_Anderson": 0.7826997622918691,
         "bic_approximation_valid": {
           "Anderson_vs_Null": false,
           "TEP_restricted_vs_Null": false,
@@ -682,53 +1360,53 @@
         "bic_approximation_note": "The BIC approximation BF \u2248 exp(\u0394BIC/2) is a large-sample result. For n < 10 and extreme S/N it is unreliable.  When log10(BF) > 100 the value is driven by formal uncertainties and should not be reported as a literal probability ratio."
       },
       "model_selection": {
-        "best_model_BIC": "Anderson",
+        "best_model_BIC": "TEP_restricted",
         "akaike_weights": {
-          "TEP_restricted": 0.030651139141169733,
-          "Null": 7.331500811650067e-21,
-          "Anderson": 0.9693488608588303
+          "TEP_restricted": 0.8584205156827461,
+          "Null": 8.354024661602506e-19,
+          "Anderson": 0.1415794843172539
         },
-        "interpretation": "BIC selects Anderson model"
+        "interpretation": "BIC selects TEP_restricted model"
       }
     },
     "sensitivity_constant_floor_reference_spread": {
-      "systematic_uncertainty_mm_s": 0.09979559748040913,
+      "systematic_uncertainty_mm_s": 0.048295327162793195,
       "note": "Constant floor sigma_sys = std(reference-scale predictions). Anchor-dependent: it rescales with the arbitrary beta_ref anchor, so it is retained as a sensitivity diagnostic only.",
       "information_criteria": {
         "Null": {
-          "AIC": 7994.276241995999,
-          "AICc": 7994.276241995999,
-          "BIC": 7994.276241995999
+          "AIC": 12187.018004916888,
+          "AICc": 12187.018004916888,
+          "BIC": 12187.018004916888
         },
         "Anderson": {
-          "AIC": 591.8018775904286,
-          "AICc": 592.3733061618572,
-          "BIC": 591.9991021677648
+          "AIC": 6710.95237017075,
+          "AICc": 6711.523798742179,
+          "BIC": 6711.149594748086
         },
         "TEP_restricted": {
-          "AIC": 458.87971772570756,
-          "AICc": 459.4511462971361,
-          "BIC": 459.0769423030438
+          "AIC": 3710.3388834876605,
+          "AICc": 3710.910312059089,
+          "BIC": 3710.536108064997
         },
         "TEP_flexible": {
-          "AIC": 539.2135957517792,
-          "AICc": 544.0135957517791,
-          "BIC": 539.8052694837878
+          "AIC": 1613.632292915705,
+          "AICc": 1618.432292915705,
+          "BIC": 1614.2239666477137
         }
       },
       "bayes_factors": {
         "Anderson_vs_Null": Infinity,
         "TEP_restricted_vs_Null": Infinity,
         "TEP_flexible_vs_Null": Infinity,
-        "TEP_restricted_vs_Anderson": 7.306010229533377e+28,
-        "delta_BIC_Anderson_vs_Null": 7402.277139828234,
-        "delta_BIC_TEP_restricted_vs_Null": 7535.199299692955,
-        "delta_BIC_TEP_flexible_vs_Null": 7454.470972512211,
-        "delta_BIC_TEP_restricted_vs_Anderson": 132.92215986472104,
-        "log10_BF_Anderson_vs_Null": 1607.3840576729935,
-        "log10_BF_TEP_restricted_vs_Null": 1636.2477379489487,
-        "log10_BF_TEP_flexible_vs_Null": 1618.71780443501,
-        "log10_BF_TEP_restricted_vs_Anderson": 28.863680275955115,
+        "TEP_restricted_vs_Anderson": Infinity,
+        "delta_BIC_Anderson_vs_Null": 5475.868410168802,
+        "delta_BIC_TEP_restricted_vs_Null": 8476.481896851892,
+        "delta_BIC_TEP_flexible_vs_Null": 10572.794038269174,
+        "delta_BIC_TEP_restricted_vs_Anderson": 3000.6134866830894,
+        "log10_BF_Anderson_vs_Null": 1189.0697170823214,
+        "log10_BF_TEP_restricted_vs_Null": 1840.6446568777926,
+        "log10_BF_TEP_flexible_vs_Null": 2295.85305455995,
+        "log10_BF_TEP_restricted_vs_Anderson": 651.5749397954711,
         "bic_approximation_valid": {
           "Anderson_vs_Null": false,
           "TEP_restricted_vs_Null": false,
@@ -738,84 +1416,84 @@
         "bic_approximation_note": "The BIC approximation BF \u2248 exp(\u0394BIC/2) is a large-sample result. For n < 10 and extreme S/N it is unreliable.  When log10(BF) > 100 the value is driven by formal uncertainties and should not be reported as a literal probability ratio."
       },
       "log_likelihoods": {
-        "Null": -3997.1381209979995,
-        "Anderson": -294.9009387952143,
-        "TEP_restricted": -228.43985886285378,
-        "TEP_flexible": -266.6067978758896
+        "Null": -6093.509002458444,
+        "Anderson": -3354.476185085375,
+        "TEP_restricted": -1854.1694417438302,
+        "TEP_flexible": -803.8161464578525
       }
     },
     "sensitivity_constant_floor_sweep": [
       {
         "sigma_sys_const_mm_s": 0.0,
         "BIC_Null": 16721.911581131808,
-        "BIC_Anderson": 7072.923876757877,
-        "BIC_TEP_restricted": 1190.5873960500223,
-        "BIC_TEP_flexible": 2265.158964513517,
-        "delta_BIC_TEP_restricted_vs_Null": 15531.324185081785,
-        "delta_BIC_TEP_restricted_vs_Anderson": 5882.336480707855
+        "BIC_Anderson": 14232.866490002998,
+        "BIC_TEP_restricted": 10527.961708857782,
+        "BIC_TEP_flexible": 4413.467085363066,
+        "delta_BIC_TEP_restricted_vs_Null": 6193.949872274026,
+        "delta_BIC_TEP_restricted_vs_Anderson": 3704.9047811452165
       },
       {
-        "sigma_sys_const_mm_s": 0.09979559748040913,
-        "BIC_Null": 7994.276241995999,
-        "BIC_Anderson": 591.9991021677648,
-        "BIC_TEP_restricted": 459.0769423030438,
-        "BIC_TEP_flexible": 539.8052694837878,
-        "delta_BIC_TEP_restricted_vs_Null": 7535.199299692955,
-        "delta_BIC_TEP_restricted_vs_Anderson": 132.92215986472104
+        "sigma_sys_const_mm_s": 0.048295327162793195,
+        "BIC_Null": 12187.018004916888,
+        "BIC_Anderson": 6711.149594748086,
+        "BIC_TEP_restricted": 3710.536108064997,
+        "BIC_TEP_flexible": 1614.2239666477137,
+        "delta_BIC_TEP_restricted_vs_Null": 8476.481896851892,
+        "delta_BIC_TEP_restricted_vs_Anderson": 3000.6134866830894
       },
       {
         "sigma_sys_const_mm_s": 0.25,
         "BIC_Null": 2577.2710646843993,
-        "BIC_Anderson": 109.40308889595447,
-        "BIC_TEP_restricted": 127.55609356418233,
-        "BIC_TEP_flexible": 151.19703011759037,
-        "delta_BIC_TEP_restricted_vs_Null": 2449.714971120217,
-        "delta_BIC_TEP_restricted_vs_Anderson": -18.153004668227865
+        "BIC_Anderson": 542.0542034945183,
+        "BIC_TEP_restricted": 258.7385515611855,
+        "BIC_TEP_flexible": 191.3800391673879,
+        "delta_BIC_TEP_restricted_vs_Null": 2318.532513123214,
+        "delta_BIC_TEP_restricted_vs_Anderson": 283.31565193333284
       },
       {
         "sigma_sys_const_mm_s": 0.5,
         "BIC_Null": 779.1749064822823,
-        "BIC_Anderson": 38.045048147173254,
-        "BIC_TEP_restricted": 56.159437606443575,
-        "BIC_TEP_flexible": 71.60326064096947,
-        "delta_BIC_TEP_restricted_vs_Null": 723.0154688758387,
-        "delta_BIC_TEP_restricted_vs_Anderson": -18.11438945927032
+        "BIC_Anderson": 151.43593918594854,
+        "BIC_TEP_restricted": 86.77897814693554,
+        "BIC_TEP_flexible": 80.82083436708827,
+        "delta_BIC_TEP_restricted_vs_Null": 692.3959283353468,
+        "delta_BIC_TEP_restricted_vs_Anderson": 64.656961039013
       },
       {
         "sigma_sys_const_mm_s": 1.0,
         "BIC_Null": 227.2039700830146,
-        "BIC_Anderson": 27.568991442250898,
-        "BIC_TEP_restricted": 38.64384744887392,
-        "BIC_TEP_flexible": 48.18058050260093,
-        "delta_BIC_TEP_restricted_vs_Null": 188.5601226341407,
-        "delta_BIC_TEP_restricted_vs_Anderson": -11.074856006623023
+        "BIC_Anderson": 56.46560241057848,
+        "BIC_TEP_restricted": 45.34945962684309,
+        "BIC_TEP_flexible": 45.37841517885877,
+        "delta_BIC_TEP_restricted_vs_Null": 181.8545104561715,
+        "delta_BIC_TEP_restricted_vs_Anderson": 11.116142783735384
       },
       {
         "sigma_sys_const_mm_s": 2.0,
         "BIC_Null": 84.25106793774628,
-        "BIC_Anderson": 33.590707490043464,
-        "BIC_TEP_restricted": 37.97719579050465,
-        "BIC_TEP_flexible": 43.961563436233405,
-        "delta_BIC_TEP_restricted_vs_Null": 46.27387214724163,
-        "delta_BIC_TEP_restricted_vs_Anderson": -4.386488300461188
+        "BIC_Anderson": 40.88983060354996,
+        "BIC_TEP_restricted": 39.42174366284859,
+        "BIC_TEP_flexible": 41.713719041276306,
+        "delta_BIC_TEP_restricted_vs_Null": 44.829324274897694,
+        "delta_BIC_TEP_restricted_vs_Anderson": 1.4680869407013688
       },
       {
         "sigma_sys_const_mm_s": 5.0,
         "BIC_Null": 54.54419193414765,
-        "BIC_Anderson": 48.100970779215594,
-        "BIC_TEP_restricted": 48.94191328193702,
-        "BIC_TEP_flexible": 53.6011140979497,
-        "delta_BIC_TEP_restricted_vs_Null": 5.602278652210629,
-        "delta_BIC_TEP_restricted_vs_Anderson": -0.8409425027214255
+        "BIC_Anderson": 49.27427213463158,
+        "BIC_TEP_restricted": 49.15307926295179,
+        "BIC_TEP_flexible": 53.110269859311,
+        "delta_BIC_TEP_restricted_vs_Null": 5.391112671195856,
+        "delta_BIC_TEP_restricted_vs_Anderson": 0.12119287167978854
       },
       {
         "sigma_sys_const_mm_s": 10.0,
         "BIC_Null": 60.25420357333724,
-        "BIC_Anderson": 60.28343711889163,
-        "BIC_TEP_restricted": 60.49981866230291,
-        "BIC_TEP_flexible": 64.96065891783184,
-        "delta_BIC_TEP_restricted_vs_Null": -0.24561508896566409,
-        "delta_BIC_TEP_restricted_vs_Anderson": -0.21638154341128057
+        "BIC_Anderson": 60.5769920577001,
+        "BIC_TEP_restricted": 60.55172720565665,
+        "BIC_TEP_flexible": 64.83225303292659,
+        "delta_BIC_TEP_restricted_vs_Null": -0.29752363231940393,
+        "delta_BIC_TEP_restricted_vs_Anderson": 0.025264852043456187
       }
     ]
   },

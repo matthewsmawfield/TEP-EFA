@@ -90,11 +90,11 @@
     },
     {
       "mission": "Juno",
-      "perigee_altitude_km": 817.4,
-      "perigee_velocity_km_s": 14.79,
-      "atmospheric_density_kg_m3": 1.0175539864817279e-14,
-      "drag_acceleration_m_s2": 2.448423240717935e-08,
-      "integrated_dv_mm_s": 0.005208105678666664,
+      "perigee_altitude_km": 559.0,
+      "perigee_velocity_km_s": 14.93,
+      "atmospheric_density_kg_m3": 2.7375921762577e-13,
+      "drag_acceleration_m_s2": 6.712449813184555e-07,
+      "integrated_dv_mm_s": 0.0912531467827877,
       "observed_anomaly_mm_s": null,
       "drag_fraction_of_anomaly": null,
       "excluded": null

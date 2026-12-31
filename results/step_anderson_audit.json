@@ -2,19 +2,19 @@
   "metadata": {
     "step": "anderson_audit",
     "description": "Anderson empirical formula best-fit and geometry audit",
-    "timestamp": "2026-05-16T16:00:00Z"
+    "scope": "Auxiliary asymmetry plus intercept regression. Step 026 uses speed times asymmetry without intercept."
   },
   "anderson_fit": {
-    "A_fit_mm_s": 16.129975883783512,
-    "B_fit_mm_s": -0.12661501912962866,
-    "A_uncertainty_mm_s": 0.13858070236534445,
-    "B_uncertainty_mm_s": 0.009959604893230558,
-    "chi2": 2091.5866700332767,
-    "dof": 5,
-    "reduced_chi2": 418.31733400665536,
-    "rms_residual_mm_s": 1.7404148913088109,
-    "r2_weighted": 0.8662597631957358,
-    "n_data_points": 7,
+    "A_fit_mm_s": 6.536871883628062,
+    "B_fit_mm_s": -0.12175214219784836,
+    "A_uncertainty_mm_s": 0.09439720214357501,
+    "B_uncertainty_mm_s": 0.009832866144938463,
+    "chi2": 11064.12648050624,
+    "dof": 7,
+    "reduced_chi2": 1580.589497215177,
+    "rms_residual_mm_s": 3.5895076705036373,
+    "r2_weighted": 0.30236563751082834,
+    "n_data_points": 9,
     "fit_mission_names": [
       "NEAR",
       "Galileo_1990",
@@ -22,31 +22,33 @@
       "Galileo_1992",
       "Rosetta_2005",
       "Rosetta_2007",
-      "MESSENGER_2005"
+      "Rosetta_2009",
+      "MESSENGER_2005",
+      "Juno"
     ]
   },
   "anderson_fit_n4_primary_detections_only": {
-    "A_fit_mm_s": 24.284170475728406,
-    "B_fit_mm_s": -2.0518683354270673,
-    "A_uncertainty_mm_s": 0.29079824591706055,
-    "B_uncertainty_mm_s": 0.0617385973766059,
-    "chi2": 1007.999395723921,
+    "A_fit_mm_s": 24.24683498969508,
+    "B_fit_mm_s": -2.044023415878498,
+    "A_uncertainty_mm_s": 0.28976248566680357,
+    "B_uncertainty_mm_s": 0.0615333032861456,
+    "chi2": 1010.1354730115274,
     "dof": 2,
-    "reduced_chi2": 503.9996978619605,
-    "rms_residual_mm_s": 1.2365640338383068,
-    "r2_weighted": 0.873711109238378,
+    "reduced_chi2": 505.0677365057637,
+    "rms_residual_mm_s": 1.4340471709567577,
+    "r2_weighted": 0.8739252506379033,
     "n_data_points": 4,
     "fit_mission_names": [
       "NEAR",
       "Galileo_1990",
-      "Cassini",
+      "Galileo_1992",
       "Rosetta_2005"
     ]
   },
   "cassini_sign_analysis": {
     "published_cos_asymmetry": -0.022,
     "observed_anomaly_mm_s": -2.0,
-    "anderson_prediction_mm_s": -0.4815,
+    "anderson_prediction_mm_s": -0.2656,
     "tep_prediction_mm_s": -0.0,
     "conclusion": "Both Anderson empirical formula and TEP model predict a negative anomaly for Cassini because the published geometry factor cos_asymmetry = -0.022 is negative. The sign is inherited from the literature geometry (and confirmed by the independent Horizons reconstruction), not a TEP-specific failure."
   },
@@ -56,8 +58,8 @@
       "cos_asymmetry": 0.625,
       "observed_dv_mm_s": 13.46,
       "observed_uncertainty_mm_s": 0.13,
-      "anderson_prediction_mm_s": 9.9546,
-      "tep_prediction_beta_ref_mm_s": 0.3036,
+      "anderson_prediction_mm_s": 3.9638,
+      "tep_prediction_beta_ref_mm_s": 0.1469,
       "tep_prediction_fitted_beta_mm_s": 13.46
     },
     {
@@ -65,8 +67,8 @@
       "cos_asymmetry": 0.149,
       "observed_dv_mm_s": 3.92,
       "observed_uncertainty_mm_s": 0.08,
-      "anderson_prediction_mm_s": 2.2768,
-      "tep_prediction_beta_ref_mm_s": 0.0273,
+      "anderson_prediction_mm_s": 0.8522,
+      "tep_prediction_beta_ref_mm_s": 0.0258,
       "tep_prediction_fitted_beta_mm_s": 3.92
     },
     {
@@ -74,7 +76,7 @@
       "cos_asymmetry": -0.022,
       "observed_dv_mm_s": -2.0,
       "observed_uncertainty_mm_s": 1.0,
-      "anderson_prediction_mm_s": -0.4815,
+      "anderson_prediction_mm_s": -0.2656,
       "tep_prediction_beta_ref_mm_s": -0.0,
       "tep_prediction_fitted_beta_mm_s": -2.0
     },
@@ -83,8 +85,8 @@
       "cos_asymmetry": -0.17,
       "observed_dv_mm_s": -4.6,
       "observed_uncertainty_mm_s": 1.0,
-      "anderson_prediction_mm_s": -2.8687,
-      "tep_prediction_beta_ref_mm_s": -0.0069,
+      "anderson_prediction_mm_s": -1.233,
+      "tep_prediction_beta_ref_mm_s": -0.0079,
       "tep_prediction_fitted_beta_mm_s": -4.6
     },
     {
@@ -92,8 +94,8 @@
       "cos_asymmetry": 0.173,
       "observed_dv_mm_s": 1.8,
       "observed_uncertainty_mm_s": 0.03,
-      "anderson_prediction_mm_s": 2.6639,
-      "tep_prediction_beta_ref_mm_s": 0.035,
+      "anderson_prediction_mm_s": 1.0091,
+      "tep_prediction_beta_ref_mm_s": 0.0321,
       "tep_prediction_fitted_beta_mm_s": 1.8
     },
     {
@@ -101,81 +103,63 @@
       "cos_asymmetry": 0.034,
       "observed_dv_mm_s": 0.02,
       "observed_uncertainty_mm_s": 0.05,
-      "anderson_prediction_mm_s": 0.4218,
+      "anderson_prediction_mm_s": 0.1005,
       "tep_prediction_beta_ref_mm_s": 0.0,
-      "tep_prediction_fitted_beta_mm_s": 0.0001
+      "tep_prediction_fitted_beta_mm_s": 0.001
     },
     {
       "mission_name": "Rosetta_2009",
-      "cos_asymmetry": null,
+      "cos_asymmetry": 0.0373620390694388,
       "observed_dv_mm_s": 0.0,
       "observed_uncertainty_mm_s": 0.05,
-      "anderson_prediction_mm_s": null,
-      "tep_prediction_beta_ref_mm_s": 0.0002,
-      "tep_prediction_fitted_beta_mm_s": 0.0013
+      "anderson_prediction_mm_s": 0.1225,
+      "tep_prediction_beta_ref_mm_s": 0.0001,
+      "tep_prediction_fitted_beta_mm_s": 0.0085
     },
     {
       "mission_name": "MESSENGER_2005",
       "cos_asymmetry": 0.005,
       "observed_dv_mm_s": 0.02,
       "observed_uncertainty_mm_s": 0.01,
-      "anderson_prediction_mm_s": -0.046,
+      "anderson_prediction_mm_s": -0.0891,
       "tep_prediction_beta_ref_mm_s": 0.0,
       "tep_prediction_fitted_beta_mm_s": 0.02
     },
     {
       "mission_name": "Juno",
-      "cos_asymmetry": null,
+      "cos_asymmetry": 0.1975719169474418,
       "observed_dv_mm_s": 0.0,
       "observed_uncertainty_mm_s": 0.02,
-      "anderson_prediction_mm_s": null,
-      "tep_prediction_beta_ref_mm_s": 0.0026,
-      "tep_prediction_fitted_beta_mm_s": 0.0148
+      "anderson_prediction_mm_s": 1.1698,
+      "tep_prediction_beta_ref_mm_s": 0.0387,
+      "tep_prediction_fitted_beta_mm_s": 3.0176
     },
     {
       "mission_name": "Stardust",
-      "cos_asymmetry": null,
+      "cos_asymmetry": -0.05341940255015876,
       "observed_dv_mm_s": null,
       "observed_uncertainty_mm_s": null,
-      "anderson_prediction_mm_s": null,
-      "tep_prediction_beta_ref_mm_s": -0.0001,
-      "tep_prediction_fitted_beta_mm_s": -0.0004
+      "anderson_prediction_mm_s": -0.4709,
+      "tep_prediction_beta_ref_mm_s": -0.0,
+      "tep_prediction_fitted_beta_mm_s": -0.0034
     },
     {
       "mission_name": "OSIRIS-REx",
-      "cos_asymmetry": null,
+      "cos_asymmetry": 0.14981241963322212,
       "observed_dv_mm_s": null,
       "observed_uncertainty_mm_s": 0.02,
-      "anderson_prediction_mm_s": null,
+      "anderson_prediction_mm_s": 0.8576,
       "tep_prediction_beta_ref_mm_s": 0.0,
       "tep_prediction_fitted_beta_mm_s": 0.0
     },
     {
       "mission_name": "BepiColombo",
-      "cos_asymmetry": null,
+      "cos_asymmetry": -0.03352219267734624,
       "observed_dv_mm_s": null,
       "observed_uncertainty_mm_s": 0.03,
-      "anderson_prediction_mm_s": null,
+      "anderson_prediction_mm_s": -0.3409,
       "tep_prediction_beta_ref_mm_s": -0.0,
       "tep_prediction_fitted_beta_mm_s": -0.0
-    },
-    {
-      "mission_name": "JUICE",
-      "cos_asymmetry": null,
-      "observed_dv_mm_s": null,
-      "observed_uncertainty_mm_s": null,
-      "anderson_prediction_mm_s": null,
-      "tep_prediction_beta_ref_mm_s": null,
-      "tep_prediction_fitted_beta_mm_s": null
-    },
-    {
-      "mission_name": "Europa_Clipper",
-      "cos_asymmetry": null,
-      "observed_dv_mm_s": null,
-      "observed_uncertainty_mm_s": null,
-      "anderson_prediction_mm_s": null,
-      "tep_prediction_beta_ref_mm_s": null,
-      "tep_prediction_fitted_beta_mm_s": null
     }
   ],
   "geometry_audit_table": [
@@ -185,9 +169,9 @@
       "declination_out_deg_anderson": -71.96,
       "cos_asymmetry_published": 0.625,
       "cos_asymmetry_computed_from_anderson_decs": 0.6254,
-      "declination_in_deg_horizons": -20.76,
-      "declination_out_deg_horizons": -71.96,
-      "cos_asymmetry_horizons": 0.625
+      "declination_in_deg_horizons": -20.56961017543313,
+      "declination_out_deg_horizons": -71.97653148628214,
+      "cos_asymmetry_horizons": 0.6268394978633259
     },
     {
       "mission_name": "Galileo_1990",
@@ -195,9 +179,9 @@
       "declination_out_deg_anderson": -34.15,
       "cos_asymmetry_published": 0.149,
       "cos_asymmetry_computed_from_anderson_decs": 0.1486,
-      "declination_in_deg_horizons": -12.52,
-      "declination_out_deg_horizons": -34.15,
-      "cos_asymmetry_horizons": 0.149
+      "declination_in_deg_horizons": -12.476804131344592,
+      "declination_out_deg_horizons": -34.170751825173,
+      "cos_asymmetry_horizons": 0.14901615434259563
     },
     {
       "mission_name": "Cassini",
@@ -205,9 +189,9 @@
       "declination_out_deg_anderson": -4.99,
       "cos_asymmetry_published": -0.022,
       "cos_asymmetry_computed_from_anderson_decs": -0.0215,
-      "declination_in_deg_horizons": -12.92,
-      "declination_out_deg_horizons": -4.99,
-      "cos_asymmetry_horizons": -0.022
+      "declination_in_deg_horizons": -12.921386935492615,
+      "declination_out_deg_horizons": -4.9909319246332755,
+      "cos_asymmetry_horizons": -0.021530686390745846
     },
     {
       "mission_name": "Galileo_1992",
@@ -215,9 +199,9 @@
       "declination_out_deg_anderson": -4.87,
       "cos_asymmetry_published": -0.17,
       "cos_asymmetry_computed_from_anderson_decs": -0.1699,
-      "declination_in_deg_horizons": -34.26,
-      "declination_out_deg_horizons": -4.87,
-      "cos_asymmetry_horizons": -0.17
+      "declination_in_deg_horizons": -34.295424188651296,
+      "declination_out_deg_horizons": -4.820248232401669,
+      "cos_asymmetry_horizons": -0.17031992868698576
     },
     {
       "mission_name": "Rosetta_2005",
@@ -225,9 +209,9 @@
       "declination_out_deg_anderson": -34.29,
       "cos_asymmetry_published": 0.173,
       "cos_asymmetry_computed_from_anderson_decs": 0.1726,
-      "declination_in_deg_horizons": -2.81,
-      "declination_out_deg_horizons": -34.29,
-      "cos_asymmetry_horizons": 0.173
+      "declination_in_deg_horizons": -1.9393526209593892,
+      "declination_out_deg_horizons": -34.072941148489996,
+      "cos_asymmetry_horizons": 0.1711021951062588
     },
     {
       "mission_name": "Rosetta_2007",
@@ -235,9 +219,9 @@
       "declination_out_deg_anderson": 18.6,
       "cos_asymmetry_published": 0.034,
       "cos_asymmetry_computed_from_anderson_decs": 0.0345,
-      "declination_in_deg_horizons": -10.8,
-      "declination_out_deg_horizons": 18.6,
-      "cos_asymmetry_horizons": 0.034
+      "declination_in_deg_horizons": -10.804941658366923,
+      "declination_out_deg_horizons": 18.588202211063066,
+      "cos_asymmetry_horizons": 0.03443701886078365
     },
     {
       "mission_name": "Rosetta_2009",
@@ -245,9 +229,9 @@
       "declination_out_deg_anderson": null,
       "cos_asymmetry_published": null,
       "cos_asymmetry_computed_from_anderson_decs": null,
-      "declination_in_deg_horizons": 18.3817335819716,
-      "declination_out_deg_horizons": 24.284555786347568,
-      "cos_asymmetry_horizons": 0.037462427020661826
+      "declination_in_deg_horizons": 18.476000567784617,
+      "declination_out_deg_horizons": 24.370451187063217,
+      "cos_asymmetry_horizons": 0.037559893540112355
     },
     {
       "mission_name": "MESSENGER_2005",
@@ -255,19 +239,19 @@
       "declination_out_deg_anderson": -31.92,
       "cos_asymmetry_published": 0.005,
       "cos_asymmetry_computed_from_anderson_decs": 0.0044,
-      "declination_in_deg_horizons": 31.44,
-      "declination_out_deg_horizons": -31.92,
-      "cos_asymmetry_horizons": 0.005
+      "declination_in_deg_horizons": 32.24985269962375,
+      "declination_out_deg_horizons": -32.74072009919585,
+      "cos_asymmetry_horizons": 0.004602572790878945
     },
     {
       "mission_name": "Juno",
-      "declination_in_deg_anderson": -26.9,
-      "declination_out_deg_anderson": 34.6,
+      "declination_in_deg_anderson": null,
+      "declination_out_deg_anderson": null,
       "cos_asymmetry_published": null,
-      "cos_asymmetry_computed_from_anderson_decs": 0.0687,
-      "declination_in_deg_horizons": -26.9,
-      "declination_out_deg_horizons": 34.6,
-      "cos_asymmetry_horizons": 0.06866116107077225
+      "cos_asymmetry_computed_from_anderson_decs": null,
+      "declination_in_deg_horizons": 14.163320503312669,
+      "declination_out_deg_horizons": 39.48660490519828,
+      "cos_asymmetry_horizons": 0.1978289215425767
     },
     {
       "mission_name": "Stardust",
@@ -275,9 +259,9 @@
       "declination_out_deg_anderson": null,
       "cos_asymmetry_published": null,
       "cos_asymmetry_computed_from_anderson_decs": null,
-      "declination_in_deg_horizons": -21.9034312306491,
-      "declination_out_deg_horizons": 11.097389020833347,
-      "cos_asymmetry_horizons": -0.053487520847351866
+      "declination_in_deg_horizons": null,
+      "declination_out_deg_horizons": null,
+      "cos_asymmetry_horizons": null
     },
     {
       "mission_name": "OSIRIS-REx",
@@ -285,9 +269,9 @@
       "declination_out_deg_anderson": null,
       "cos_asymmetry_published": null,
       "cos_asymmetry_computed_from_anderson_decs": null,
-      "declination_in_deg_horizons": -3.2201266978011502,
-      "declination_out_deg_horizons": 31.920754447434483,
-      "cos_asymmetry_horizons": 0.14964087986363117
+      "declination_in_deg_horizons": null,
+      "declination_out_deg_horizons": null,
+      "cos_asymmetry_horizons": null
     },
     {
       "mission_name": "BepiColombo",
@@ -295,9 +279,9 @@
       "declination_out_deg_anderson": null,
       "cos_asymmetry_published": null,
       "cos_asymmetry_computed_from_anderson_decs": null,
-      "declination_in_deg_horizons": -16.059166157074074,
-      "declination_out_deg_horizons": 6.010344440836651,
-      "cos_asymmetry_horizons": -0.03352645897833417
+      "declination_in_deg_horizons": null,
+      "declination_out_deg_horizons": null,
+      "cos_asymmetry_horizons": null
     },
     {
       "mission_name": "JUICE",

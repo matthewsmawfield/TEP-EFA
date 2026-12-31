@@ -100,8 +100,8 @@
  <tr>
  <td>Juno</td>
  <td>2013-10-09</td>
- <td>817</td>
- <td>14.79</td>
+ <td>559</td>
+ <td>14.93</td>
  <td>0.00</td>
  <td>0.02</td>
  <td>Published null/bound</td>
@@ -136,7 +136,7 @@
  </tbody>
 </table>
 
-<p><em>Note:</em> $\Delta v_{\rm obs}$ values for the published anomaly and published null/bound classes are from Anderson et al. (2008) and companion papers. Stardust, OSIRIS-REx, and BepiColombo have no public anomaly report; em-dashes indicate that no published measurement or bound exists. These three flybys are not used in quantitative likelihood but are listed for geometry and predicted-null context. Rosetta 2009 is a published null (Müller et al. 2010); the archival catalogue assigns $\sigma = 0.05$ mm/s in the same null/bound precision class as Table&nbsp;1, so the automated gate classifies it as below the headline S/N threshold rather than as a missing-uncertainty row. Perigee values are altitudes above Earth's surface; $v_\infty$ is the hyperbolic excess velocity. The Galileo 1992, Cassini, and MESSENGER entries follow the Anderson et al. (2008) Table I primary-source values (−4.60 ± 1.00, −2 ± 1, and +0.02 ± 0.01 mm/s respectively), confirmed against the mission declination reconstruction in Table 1a.</p>
+<p><em>Note:</em> $\Delta v_{\rm obs}$ values for the published anomaly and published null/bound classes are from Anderson et al. (2008) and companion papers. Stardust, OSIRIS-REx, and BepiColombo have no public anomaly report; em-dashes indicate that no published measurement or bound exists. These three flybys are not used in quantitative likelihood but are listed for geometry and predicted-null context. Rosetta 2009 is a published null (Müller et al. 2010); the archival catalogue assigns $\sigma = 0.05$ mm/s in the same null/bound precision class as Table&nbsp;1, so the automated gate classifies it as below the headline S/N threshold rather than as a missing-uncertainty row. Perigee values are altitudes above Earth's surface; $v_\infty$ is the hyperbolic excess velocity. The Galileo 1992, Cassini, and MESSENGER entries follow the Anderson et al. (2008) Table I primary-source values (−4.60 ± 1.00, −2 ± 1, and +0.02 ± 0.01 mm/s respectively), confirmed against the mission declination reconstruction in Table 2.</p>
 
 <h2>2.2 Data Sources and Provenance</h2>
 
@@ -150,7 +150,7 @@
 <ul>
  <li>Primary reference: Anderson, J. D., et al. (2008). "Anomalous Orbital-Energy Changes Observed during Spacecraft Flybys of Earth." <em>Physical Review Letters</em>, 100(9), 091102.</li>
  <li>Rosetta analysis: Morley, T., &amp; Budnik, F. (2007). "Rosetta Navigation at its First Earth-Swingby." <em>Proceedings of the 20th International Symposium on Space Flight Dynamics</em>.</li>
- <li>Juno analysis: Aksenov, E. L., &amp; Tuchin, A. G. (2020). "Earth flyby anomalies and the general relativistic theory of the Kerr gravitational field." <em>MNRAS</em>, 492(3), 3703-3711.</li>
+ <li>Juno analysis: Thompson, P. F., Abrahamson, M., Ardalan, S., &amp; Bordi, J. (2014). "Reconstruction of Earth Flyby by the Juno Spacecraft." <em>AAS/AIAA Space Flight Mechanics Meeting</em>, AAS 14-435 (NASA NTRS 20160008163).</li>
 </ul>
 
 <h2>2.3 Data Quality Assessment</h2>
@@ -176,95 +176,28 @@
 <h3>2.4a Geometry Factor Audit: Published Declinations vs Horizons</h3>
 
 <p>
- The trajectory asymmetry factor used in both the Anderson et al. (2008) empirical formula and the TEP model is $\cos\delta_{\rm in} - \cos\delta_{\rm out}$. Table 1a audits the provenance of this factor by comparing three independent estimates for each flyby with published declinations: (i) the Anderson et al. (2008) published value transcribed directly into the catalog, (ii) the value computed from the published inbound and outbound declination angles, and (iii) the value derived independently from JPL Horizons state-vector reconstruction.
+The trajectory variable is $\cos\delta_{\rm in}-\cos\delta_{\rm out}$, using velocity in the direction of travel. The first two estimates in Table 2 share catalogue inputs. Step 026b independently reconstructs each asymptote from geocentric position and velocity two hours before or after perigee. Juno uses the archived trajectory because the earlier pair of angles could not be reproduced from those data.
 </p>
 
 <table class="data-table">
- <caption>
- Table 1a: Trajectory Asymmetry Factor Audit
- </caption>
- <thead>
- <tr>
- <th>Flyby</th>
- <th>$\delta_{\rm in}$ (deg)</th>
- <th>$\delta_{\rm out}$ (deg)</th>
- <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (published)</th>
- <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (computed from decs)</th>
- <th>$\cos\delta_{\rm in} - \cos\delta_{\rm out}$ (Horizons)</th>
- </tr>
- </thead>
- <tbody>
- <tr>
- <td>NEAR</td>
- <td>$-20.76$</td>
- <td>$-71.96$</td>
- <td>$\mathbf{0.625}$</td>
- <td>$0.625$</td>
- <td>$0.625$</td>
- </tr>
- <tr>
- <td>Galileo 1990</td>
- <td>$-12.52$</td>
- <td>$-34.15$</td>
- <td>$\mathbf{0.149}$</td>
- <td>$0.149$</td>
- <td>$0.149$</td>
- </tr>
- <tr>
- <td>Cassini</td>
- <td>$-12.92$</td>
- <td>$-4.99$</td>
- <td>$\mathbf{-0.022}$</td>
- <td>$-0.022$</td>
- <td>$-0.022$</td>
- </tr>
- <tr>
- <td>Galileo 1992</td>
- <td>$-34.26$</td>
- <td>$-4.87$</td>
- <td>$\mathbf{-0.170}$</td>
- <td>$-0.170$</td>
- <td>$-0.170$</td>
- </tr>
- <tr>
- <td>Rosetta 2005</td>
- <td>$-2.81$</td>
- <td>$-34.29$</td>
- <td>$\mathbf{0.173}$</td>
- <td>$0.173$</td>
- <td>$0.173$</td>
- </tr>
- <tr>
- <td>Rosetta 2007</td>
- <td>$-10.80$</td>
- <td>$+18.60$</td>
- <td>$\mathbf{0.034}$</td>
- <td>$0.034$</td>
- <td>$0.034$</td>
- </tr>
- <tr>
- <td>MESSENGER 2005</td>
- <td>$+31.44$</td>
- <td>$-31.92$</td>
- <td>$\mathbf{0.005}$</td>
- <td>$0.004$</td>
- <td>$0.005$</td>
- </tr>
- <tr>
- <td>Juno</td>
- <td>$-26.9$</td>
- <td>$+34.6$</td>
- <td>—</td>
- <td>$0.069$</td>
- <td>$0.069$</td>
- </tr>
- </tbody>
-</table>
+<caption>Table 2: Asymptotic Velocity Geometry</caption>
+<thead><tr><th>Flyby</th><th>In (°)</th><th>Out (°)</th><th>Catalogue</th><th>From angles</th><th>Separate arcs</th></tr></thead>
+<tbody>
+<tr><td>NEAR</td><td>-20.76</td><td>-71.96</td><td>+0.625</td><td>+0.6254</td><td>+0.6268</td></tr>
+<tr><td>Galileo 1990</td><td>-12.52</td><td>-34.15</td><td>+0.149</td><td>+0.1486</td><td>+0.1490</td></tr>
+<tr><td>Cassini</td><td>-12.92</td><td>-4.99</td><td>-0.022</td><td>-0.0215</td><td>-0.0215</td></tr>
+<tr><td>Galileo 1992</td><td>-34.26</td><td>-4.87</td><td>-0.170</td><td>-0.1699</td><td>-0.1703</td></tr>
+<tr><td>Rosetta 2005</td><td>-2.81</td><td>-34.29</td><td>+0.173</td><td>+0.1726</td><td>+0.1711</td></tr>
+<tr><td>Rosetta 2007</td><td>-10.80</td><td>+18.60</td><td>+0.034</td><td>+0.0345</td><td>+0.0344</td></tr>
+<tr><td>Rosetta 2009</td><td>+18.44</td><td>+24.32</td><td>—</td><td>+0.0374</td><td>+0.0376</td></tr>
+<tr><td>MESSENGER 2005</td><td>+31.44</td><td>-31.92</td><td>+0.005</td><td>+0.0044</td><td>+0.0046</td></tr>
+<tr><td>Juno</td><td>+14.23</td><td>+39.49</td><td>—</td><td>+0.1976</td><td>+0.1978</td></tr>
+</tbody></table>
 
 <p>
- Key finding: With the re-transcribed Anderson et al. (2008) Table I declinations, the computed $\cos\delta_{\rm in} - \cos\delta_{\rm out}$ agrees with the published asymmetry factor for every row, and both agree with the independent JPL Horizons state-vector reconstruction. An earlier version of this catalogue carried declination transcription errors (most consequentially NEAR's outbound leg, entered as $-19.7^\circ$ rather than $-71.96^\circ$, and both Galileo 1992 legs); those errors manufactured an apparent convention mismatch between the tabulated declinations and the published asymmetry factors that does not exist in the primary source. The three-way agreement now shown — published asymmetry, recomputed from the published declinations, and Horizons-derived — removes the declination-provenance question entirely and validates the adopted geometry factors used by both the Anderson empirical model and the TEP kernel. The TEP pipeline loads the published literature values when available (from Anderson et al. 2008 Table I) and computes from Horizons-derived declinations otherwise.
+All nine signs agree across the 0.5, 1, 2 and 4 hour reconstructions. Galileo 1990 gives −12.48° and −34.17° at two hours, and Galileo 1992 gives −34.30° and −4.82°. Reflecting both declinations across the equator preserves their cosines. Exchanging the incoming and outgoing branches reverses the difference.
 </p>
 
 <p>
- Provenance of the corrected values. The transcription errors were identified by auditing the catalogue against the Anderson et al. (2008) primary source and its companion trajectory paper (Anderson, Campbell &amp; Nieto 2006), cross-checked against independent reproductions. Corrections were confined to the published tabulated quantities: NEAR's outbound declination ($-71.96^\circ$, not $-19.7^\circ$) and uncertainty ($\pm 0.13$ mm/s, not $\pm 0.01$), Galileo 1992's two declinations ($-34.26^\circ/-4.87^\circ$, not $-30.3^\circ/-33.8^\circ$) and its anomaly ($-4.60 \pm 1.00$ mm/s, previously entered as a null), Cassini's anomaly ($-2 \pm 1$ mm/s, previously entered as $+0.11 \pm 0.05$), MESSENGER's anomaly ($+0.02 \pm 0.01$ mm/s, previously a null), Galileo 1990's inbound declination ($-12.52^\circ$, not $-25.1^\circ$) and uncertainty ($\pm 0.08$ mm/s, not $\pm 0.03$), and Rosetta 2005's anomaly ($+1.80 \pm 0.03$ mm/s) and inbound declination ($-2.81^\circ$, not $-3.4^\circ$). Perigee altitudes were likewise aligned to the primary-source tabulation (539, 960, 303, 1175, 1955, 2347 km). All downstream results in this paper use the corrected catalogue; the corrected geometry factors are corroborated independently by the Horizons column of Table 1a.
+The primary analysis retains catalogue asymmetries where supplied, including rounding. For Juno the closest-approach reconstruction yields +14.23° and +39.49°. The separate arcs give +14.16° and +39.49°. These are checks with the same underlying Horizons archive.
 </p>

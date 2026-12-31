@@ -1,14 +1,14 @@
 {
   "step_name": "step_026_stable_model_comparison",
   "step_number": "026",
-  "timestamp": "2026-12-13T19:36:39.986824+00:00",
+  "timestamp": "2026-12-31T08:57:53.324061+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step026_stable_model_comparison.json",
       "description": "Stable model comparison results",
-      "size_bytes": 32477,
-      "hash": "b5726a0d983db37ded57edcb8922de8879849abb2997b89c6601ed5361395f0e"
+      "size_bytes": 53825,
+      "hash": "9fab06fccb8a6dc5a610c5cede8acc3ee575f96d3d4181b5956804b7d224f269"
     }
   ],
   "parameters": {},

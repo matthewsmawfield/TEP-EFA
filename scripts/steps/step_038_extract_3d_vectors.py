@@ -203,7 +203,7 @@ def parse_raw_response(raw_path: Path) -> dict:
     }
 
 
-def compute_3d_state_vectors(data: dict) -> dict:
+def compute_3d_state_vectors(data: dict, *, j2000=False) -> dict:
     """
     Compute full 3D position and velocity vectors in geocentric equatorial frame.
 
@@ -237,6 +237,11 @@ def compute_3d_state_vectors(data: dict) -> dict:
     ddec[0] = (dec[1] - dec[0]) / dt[1]
     ddec[-1] = (dec[-1] - dec[-2]) / dt[-1]
 
+    # Fourth-order centred rates on regular grids reduce fast perigee bias.
+    if n >= 5 and np.all(dt == dt[1]) and dt[1] > 0:
+        for angles, rates in ((ra, dra), (dec, ddec)):
+            rates[2:-2] = (angles[:-4] - 8*angles[1:-3] + 8*angles[3:-1] - angles[4:]) / (12*dt[1])
+
     # Unit vectors in equatorial frame
     cos_dec = np.cos(dec)
     sin_dec = np.sin(dec)
@@ -260,6 +265,15 @@ def compute_3d_state_vectors(data: dict) -> dict:
     vx = rdot * cos_dec * cos_ra - r * cos_dec * dra * sin_ra - r * ddec * cos_ra * sin_dec
     vy = rdot * cos_dec * sin_ra + r * cos_dec * dra * cos_ra - r * ddec * sin_ra * sin_dec
     vz = rdot * sin_dec + r * ddec * cos_dec
+
+    if j2000:
+        # Apparent Horizons angles are true-of-date. Rotate instantaneous
+        # vectors only. Raw angular columns retain the original date axes.
+        import erfa
+        days = np.array([(t.replace(tzinfo=None)-datetime(2000,1,1,12)).total_seconds()/86400 for t in ts])
+        rot = erfa.pnm80(2451545., days)
+        rx, ry, rz = np.einsum("nji,nj->ni", rot, np.column_stack((rx,ry,rz))).T
+        vx, vy, vz = np.einsum("nji,nj->ni", rot, np.column_stack((vx,vy,vz))).T
 
     # Speed check
     speed = np.sqrt(vx**2 + vy**2 + vz**2)
@@ -439,7 +453,7 @@ def main():
 
         logger.info(f"  Parsed {len(data['timestamps'])} data points")
 
-        state = compute_3d_state_vectors(data)
+        state = compute_3d_state_vectors(data, j2000=True)
         if state is None:
             logger.warning("  Insufficient data for 3D state computation")
             fail_count += 1

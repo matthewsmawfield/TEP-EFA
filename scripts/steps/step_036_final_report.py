@@ -284,6 +284,9 @@ def generate_report(fitting_data: dict, project_root: Path) -> dict:
                 'per-flyby β scatter remains large relative to this pooled scale'
             )
 
+    rows = json.loads((project_root / "results/step039_flyby_prediction_table.json").read_text())["rows"]
+    nulls = [r["flyby"] for r in rows if r["data_class"] == "Published null/bound"]
+    unreported = [r["flyby"] for r in rows if r["observed_dv_mm_s"] is None]
     conclusion = {
         'tep_viable': tep_viable,
         'recommended_beta': weighted_mean,
@@ -295,7 +298,9 @@ def generate_report(fitting_data: dict, project_root: Path) -> dict:
         'ppn_worst_fit_safety_margin': gamma_margin_worst_fit,
         'ppn_compliant': overall.get('ppn_compliance', False),
         'n_supporting_flybys': len(fitted_names),
-        'n_null_results': 8,  # Galileo 1992, Rosetta 2007, Rosetta 2009, MESSENGER, Juno, Stardust, OSIRIS-REx, BepiColombo
+        'n_null_results': len(nulls),
+        'published_nulls_or_bounds': nulls,
+        'no_public_anomaly_report': unreported,
         'confidence': confidence,
         'confidence_rationale': confidence_rationale,
         'caveats': caveats,
@@ -304,8 +309,7 @@ def generate_report(fitting_data: dict, project_root: Path) -> dict:
             f'amplitude; Cassini compliance is evaluated on the solar source-charge '
             f'projection S_Σ^(⊙) ≲ 1e-8 (Jakarta radial solution), giving '
             f'|γ-1| = {gamma_deviation:.2e}, within the bound by a factor {gamma_margin:.1e}. '
-            'The Ambient Symmetry Restoration mechanism addresses both detections (NEAR, Galileo 1990, Rosetta 2005) '
-            'and non-detections (MESSENGER, Juno) across varying flyby geometries.'
+            'Juno remains a raw tension before mission-specific orbit determination.'
         ),
         'random_effects_beta_summary': random_effects,
         **literature_synthesis_metadata(chi2_consistency),
@@ -329,7 +333,7 @@ def generate_report(fitting_data: dict, project_root: Path) -> dict:
             'beta_min': beta_stats.get('min'),
             'beta_max': beta_stats.get('max'),
             'n_fits': overall.get('n_fits', 0),
-            'n_total_spacecraft': 12,
+            'n_total_spacecraft': len(rows),
             'chi2_consistency': chi2_consistency,
             'reduced_chi2': heterogeneity.get('reduced_chi_squared'),
             'I_squared_percent': heterogeneity.get('I_squared_percent'),
@@ -428,8 +432,9 @@ def main():
     logger.info(f"  Span:       {stats['beta_max']/stats['beta_min']:.0f}x variation (reflects anomaly amplitude range)")
     
     logger.info("Sample Size:")
-    logger.info(f"  Detections: {stats['n_fits']} significant anomalies")
-    logger.info("  Nulls:      8 non-detections (Galileo 1992, Rosetta 2007, Rosetta 2009, MESSENGER, Juno, Stardust, OSIRIS-REx, BepiColombo)")
+    logger.info(f"  Fitted rows: {stats['n_fits']}")
+    logger.info(f"  Published nulls or bounds: {report['conclusion']['published_nulls_or_bounds']}")
+    logger.info(f"  Unreported: {report['conclusion']['no_public_anomaly_report']}")
     logger.info(f"  Total:      {stats['n_total_spacecraft']} flyby events analyzed")
     
     # Display PPN analysis

@@ -2,7 +2,7 @@
   "integration_method": "full_3d_trajectory_with_geometry_dependent_beta",
   "model_version": "2.0",
   "physics": {
-    "beta_baseline": 0.004740427344114228,
+    "beta_baseline": 0.007800622187029295,
     "restoration_length_km": 4200.0,
     "characteristic_suppression": 0.3492387380317062,
     "modulation_equation": "\u03b2_eff = \u03b2\u2080 \u00d7 f_incl \u00d7 f_J2 \u00d7 f_plasma \u00d7 f_velocity \u00d7 f_screen"
@@ -97,38 +97,38 @@
       "min": 0.00020400005125355427,
       "max": 0.3909968560352343
     },
-    "f_total_variance": 0.017671707689004182,
+    "f_total_variance": 0.017406052989456782,
     "beta_eff_range": {
-      "min": 9.670474211630526e-07,
-      "max": 0.001853492187812119
+      "min": 1.5913273259635887e-06,
+      "max": 0.003050018750247148
     },
-    "beta_eff_variance": 3.9711245491528294e-07,
+    "beta_eff_variance": 1.0591532158149842e-06,
     "beta_eff_ratio": 1916.6507735297544
   },
   "individual_results": {
     "NEAR": {
-      "dv_integrated_mm_s": 5.65569512794261,
-      "dv_perigee_mm_s": 0.3036414271704807,
-      "difference_mm_s": 5.352053700772129,
-      "ratio_integrated_perigee": 18.626230223740837,
-      "path_length_km": 1809864.7636790727,
+      "dv_integrated_mm_s": 9.243926428307116,
+      "dv_perigee_mm_s": 0.14689341144189072,
+      "difference_mm_s": 9.097033016865225,
+      "ratio_integrated_perigee": 62.929482933030684,
+      "path_length_km": 1822032.7182420513,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 1.0576445686774845e-05,
-        "std": 0.00013121430852813148,
-        "min": 3.931423734762704e-226,
-        "max": 0.0030988926014963187
+        "mean": 1.7327760953369285e-05,
+        "std": 0.00021526755140060467,
+        "min": 6.4699933660825494e-226,
+        "max": 0.0050916407927675995
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 3.931423734762704e-226,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.1425537917116444,
-        "f_j2_altitude": 7.351919218511267e-224,
+        "beta_eff": 6.4699933660825494e-226,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.142664036653518,
+        "f_j2_altitude": 7.35192476694089e-224,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 8.293395192827937e-224,
+        "f_geometry_total": 8.294201681553958e-224,
         "f_screening": 1.0,
-        "f_total": 8.293395192827937e-224
+        "f_total": 8.294201681553958e-224
       },
       "modulation_factors": {
         "f_inclination": 1.080657062017727,
@@ -138,8 +138,8 @@
         "f_geometry_total": 0.19041690405710016,
         "f_screening": 1.0,
         "f_total": 0.19041690405710016,
-        "beta_eff": 0.000902657498773853,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.001485370326573244,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -152,28 +152,28 @@
       }
     },
     "Galileo_1990": {
-      "dv_integrated_mm_s": 0.39748216541102815,
-      "dv_perigee_mm_s": 0.027287902947916113,
-      "difference_mm_s": 0.37019426246311204,
-      "ratio_integrated_perigee": 14.566240805300964,
-      "path_length_km": 2335944.361348582,
+      "dv_integrated_mm_s": 0.6515447310972339,
+      "dv_perigee_mm_s": 0.025844591278177075,
+      "difference_mm_s": 0.6257001398190568,
+      "ratio_integrated_perigee": 25.210100019936938,
+      "path_length_km": 2350559.834064775,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 1.0080930633125467e-05,
-        "std": 0.00013714169781419783,
-        "min": 2.645267e-318,
-        "max": 0.0029887683062021163
+        "mean": 1.6519586020681148e-05,
+        "std": 0.00022517450578693715,
+        "min": 4.35489e-318,
+        "max": 0.004917395123211895
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 1.327415899371674e-197,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0855342684215643,
-        "f_j2_altitude": 2.6127087779168167e-195,
+        "beta_eff": 2.1846583479457742e-197,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0856954413008224,
+        "f_j2_altitude": 2.612710509054549e-195,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 2.8002030260411222e-195,
+        "f_geometry_total": 2.800620637131198e-195,
         "f_screening": 1.0,
-        "f_total": 2.8002030260411222e-195
+        "f_total": 2.800620637131198e-195
       },
       "modulation_factors": {
         "f_inclination": 1.0608223618522366,
@@ -183,8 +183,8 @@
         "f_geometry_total": 0.2802681836738649,
         "f_screening": 1.0,
         "f_total": 0.2802681836738649,
-        "beta_eff": 0.001328590961572818,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.0021862662118847524,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -197,22 +197,22 @@
       }
     },
     "Cassini": {
-      "dv_integrated_mm_s": -0.0021203398230333678,
-      "dv_perigee_mm_s": -1.0590393289654255e-05,
-      "difference_mm_s": -0.0021097494297437134,
-      "ratio_integrated_perigee": 200.21351096608714,
-      "path_length_km": 4119269.2273443,
+      "dv_integrated_mm_s": -0.003362856829876147,
+      "dv_perigee_mm_s": -1.1117495961218441e-05,
+      "difference_mm_s": -0.0033517393339149285,
+      "ratio_integrated_perigee": 302.4832967429825,
+      "path_length_km": 4159332.905628418,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 4.458820373915217e-06,
-        "std": 7.338813451997602e-05,
+        "mean": 7.074846479240683e-06,
+        "std": 0.00011699178519885691,
         "min": 0.0,
-        "max": 0.0017791668512025442
+        "max": 0.0028492912690502247
       },
       "modulation_factors_at_perigee": {
         "beta_eff": 0.0,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0167476533996924,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0170877217624057,
         "f_j2_altitude": 0.0,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
@@ -228,8 +228,8 @@
         "f_geometry_total": 0.3532530199917499,
         "f_screening": 1.0,
         "f_total": 0.3532530199917499,
-        "beta_eff": 0.001674570275359821,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.0027555933453827473,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -242,28 +242,28 @@
       }
     },
     "Galileo_1992": {
-      "dv_integrated_mm_s": 0.3039663421823869,
-      "dv_perigee_mm_s": -0.006922072390837614,
-      "difference_mm_s": 0.31088841457322447,
-      "ratio_integrated_perigee": -43.91262110820038,
-      "path_length_km": 2309900.3709474555,
+      "dv_integrated_mm_s": 0.4923984359746626,
+      "dv_perigee_mm_s": -0.007886132587661012,
+      "difference_mm_s": 0.5002845685623236,
+      "ratio_integrated_perigee": -62.43851856423144,
+      "path_length_km": 2331820.4373842934,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 8.83495328377195e-06,
-        "std": 0.00012011914506411723,
-        "min": 3.875385306881424e-278,
-        "max": 0.0031088889709144163
+        "mean": 1.4419816998885529e-05,
+        "std": 0.0001964540092562463,
+        "min": 6.377446989062984e-278,
+        "max": 0.005097270729097299
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 5.327443621638575e-234,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.016922399517847,
-        "f_j2_altitude": 1.1193311140298331e-231,
+        "beta_eff": 8.774028067172795e-234,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0177846789608915,
+        "f_j2_altitude": 1.1193319184215184e-231,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 1.1238319322103299e-231,
+        "f_geometry_total": 1.1247856718098793e-231,
         "f_screening": 1.0,
-        "f_total": 1.1238319322103299e-231
+        "f_total": 1.1247856718098793e-231
       },
       "modulation_factors": {
         "f_inclination": 1.0804254668676425,
@@ -273,8 +273,8 @@
         "f_geometry_total": 0.15059165452765963,
         "f_screening": 1.0,
         "f_total": 0.15059165452765963,
-        "beta_eff": 0.0007138687969183208,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.0011747086014899124,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -287,28 +287,28 @@
       }
     },
     "Rosetta_2005": {
-      "dv_integrated_mm_s": 0.21576605091131476,
-      "dv_perigee_mm_s": 0.03495619047181799,
-      "difference_mm_s": 0.18080986043949676,
-      "ratio_integrated_perigee": 6.172470397919,
-      "path_length_km": 1108396.4535648597,
+      "dv_integrated_mm_s": 0.3544368251473043,
+      "dv_perigee_mm_s": 0.03210189324624568,
+      "difference_mm_s": 0.3223349319010586,
+      "ratio_integrated_perigee": 11.040994449408547,
+      "path_length_km": 1114715.5773685994,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 1.0233848921861472e-05,
-        "std": 0.0001121491440988398,
-        "min": 4.144924205488223e-157,
-        "max": 0.00185093363119632
+        "mean": 1.680871689932884e-05,
+        "std": 0.00018437402379030456,
+        "min": 6.823930199471355e-157,
+        "max": 0.003045614434112702
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 7.355618493843219e-93,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0843026377743856,
-        "f_j2_altitude": 1.4494265386806024e-90,
+        "beta_eff": 1.2105071351682933e-92,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0843931446191055,
+        "f_j2_altitude": 1.4494270699974733e-90,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 1.5516783530025081e-90,
+        "f_geometry_total": 1.5518084405896472e-90,
         "f_screening": 1.0,
-        "f_total": 1.5516783530025081e-90
+        "f_total": 1.5518084405896472e-90
       },
       "modulation_factors": {
         "f_inclination": 1.0530436749333894,
@@ -318,8 +318,8 @@
         "f_geometry_total": 0.3909968560352343,
         "f_screening": 1.0,
         "f_total": 0.3909968560352343,
-        "beta_eff": 0.001853492187812119,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.003050018750247148,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -332,28 +332,28 @@
       }
     },
     "Rosetta_2007": {
-      "dv_integrated_mm_s": 9.937682079060452e-05,
-      "dv_perigee_mm_s": 1.3222638172343492e-05,
-      "difference_mm_s": 8.615418261826102e-05,
-      "ratio_integrated_perigee": 7.5156575787168824,
-      "path_length_km": 2427976.2941625714,
+      "dv_integrated_mm_s": 0.00016295436268590855,
+      "dv_perigee_mm_s": 1.3032964778355386e-05,
+      "difference_mm_s": 0.00014992139790755317,
+      "ratio_integrated_perigee": 12.503245842921059,
+      "path_length_km": 2455829.5544047225,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 1.6879062139073552e-06,
-        "std": 2.073278506174459e-05,
+        "mean": 2.753923588060612e-06,
+        "std": 3.397340948944869e-05,
         "min": 0.0,
-        "max": 0.0003735749680395097
+        "max": 0.000614714589253861
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 4.027062832112912e-203,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0452289226340212,
-        "f_j2_altitude": 8.231983935013326e-201,
+        "beta_eff": 6.623368042536264e-203,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.044697727477767,
+        "f_j2_altitude": 8.231974492849592e-201,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 8.495147251044702e-201,
+        "f_geometry_total": 8.490820198354763e-201,
         "f_screening": 1.0,
-        "f_total": 8.495147251044702e-201
+        "f_total": 8.490820198354763e-201
       },
       "modulation_factors": {
         "f_inclination": 1.1356634321612977,
@@ -363,8 +363,8 @@
         "f_geometry_total": 0.07917068578469329,
         "f_screening": 1.0,
         "f_total": 0.07917068578469329,
-        "beta_eff": 0.00037530288374603565,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.0006175806080944032,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -377,28 +377,28 @@
       }
     },
     "Rosetta_2009": {
-      "dv_integrated_mm_s": 0.00465955082739199,
-      "dv_perigee_mm_s": 0.00023863365772426885,
-      "difference_mm_s": 0.004420917169667722,
-      "ratio_integrated_perigee": 19.525958206515465,
-      "path_length_km": 2451561.841096756,
+      "dv_integrated_mm_s": 0.00762656183429599,
+      "dv_perigee_mm_s": 0.00010950970333826077,
+      "difference_mm_s": 0.00751705213095773,
+      "ratio_integrated_perigee": 69.64279512965682,
+      "path_length_km": 2460387.0821511005,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 5.350623916147611e-06,
-        "std": 7.04633949483488e-05,
-        "min": 1.326499199180961e-300,
-        "max": 0.001374864538853701
+        "mean": 8.783207088921619e-06,
+        "std": 0.00011581241280618547,
+        "min": 2.1832574574652586e-300,
+        "max": 0.0022624200687991554
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 1.326499199180961e-300,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.061669498828719,
-        "f_j2_altitude": 2.6695937614553905e-298,
+        "beta_eff": 2.1832574574652586e-300,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0618796074907617,
+        "f_j2_altitude": 2.6695954253848412e-298,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 2.798269233738934e-298,
+        "f_geometry_total": 2.798824766946836e-298,
         "f_screening": 1.0,
-        "f_total": 2.798269233738934e-298
+        "f_total": 2.798824766946836e-298
       },
       "modulation_factors": {
         "f_inclination": 1.0194214516948295,
@@ -408,13 +408,13 @@
         "f_geometry_total": 0.2780195871089687,
         "f_screening": 1.0,
         "f_total": 0.2780195871089687,
-        "beta_eff": 0.0013179316529307026,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.0021687257596309448,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
         "altitude_km": 2572,
-        "latitude_deg": -7.439333333333338,
+        "latitude_deg": -7.4393333333333365,
         "velocity_km_s": 13.31,
         "plasma_density_cm3": 100.0,
         "source": "magnetospheric_baseline_100cm3",
@@ -422,28 +422,28 @@
       }
     },
     "MESSENGER_2005": {
-      "dv_integrated_mm_s": 0.00014363298348031683,
-      "dv_perigee_mm_s": 5.8900043155992084e-08,
-      "difference_mm_s": 0.00014357408343716084,
-      "ratio_integrated_perigee": 2438.588764696085,
-      "path_length_km": 1140539.8706600338,
+      "dv_integrated_mm_s": 0.0002354985145670499,
+      "dv_perigee_mm_s": 6.126430145177202e-08,
+      "difference_mm_s": 0.00023543725026559814,
+      "ratio_integrated_perigee": 3843.9761653438118,
+      "path_length_km": 1157604.9356886658,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 9.003434769886024e-06,
-        "std": 9.841353936711539e-05,
-        "min": 1.807555357864183e-153,
-        "max": 0.0016087020325599051
+        "mean": 1.4739127946301463e-05,
+        "std": 0.0001615358517739224,
+        "min": 2.972147091298615e-153,
+        "max": 0.002647033267921053
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 7.99520617236619e-106,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0812855905665506,
-        "f_j2_altitude": 1.5798533629299996e-103,
+        "beta_eff": 1.3145951123241094e-105,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.080419644709949,
+        "f_j2_altitude": 1.579848051536008e-103,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 1.6866002982395954e-103,
+        "f_geometry_total": 1.6852439213246215e-103,
         "f_screening": 1.0,
-        "f_total": 1.6866002982395954e-103
+        "f_total": 1.6852439213246215e-103
       },
       "modulation_factors": {
         "f_inclination": 1.1096100664743906,
@@ -453,8 +453,8 @@
         "f_geometry_total": 0.33874390178751174,
         "f_screening": 1.0,
         "f_total": 0.33874390178751174,
-        "beta_eff": 0.0016057908546854651,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.0026424131960045365,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -467,73 +467,73 @@
       }
     },
     "Juno": {
-      "dv_integrated_mm_s": 0.07702757658275063,
-      "dv_perigee_mm_s": 0.002618348479487422,
-      "difference_mm_s": 0.0744092281032632,
-      "ratio_integrated_perigee": 29.418382307090706,
-      "path_length_km": 2693525.409391039,
+      "dv_integrated_mm_s": 0.8440669522332128,
+      "dv_perigee_mm_s": 0.03868423940381526,
+      "difference_mm_s": 0.8053827128293976,
+      "ratio_integrated_perigee": 21.81940152479684,
+      "path_length_km": 2716364.392875679,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 8.362817647969194e-06,
-        "std": 0.00011842184673297312,
+        "mean": 1.3659074947141306e-05,
+        "std": 0.00019387701901129643,
         "min": 0.0,
-        "max": 0.003051795587227456
+        "max": 0.00500904305087824
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 1.5870969194408365e-237,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0923475307135555,
-        "f_j2_altitude": 3.104346173159331e-235,
+        "beta_eff": 2.611496736042106e-237,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0922831762213387,
+        "f_j2_altitude": 3.1043452876159496e-235,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 3.3480038912765854e-235,
+        "f_geometry_total": 3.347805692197792e-235,
         "f_screening": 1.0,
-        "f_total": 3.3480038912765854e-235
+        "f_total": 3.347805692197792e-235
       },
       "modulation_factors": {
         "f_inclination": 1.0878484300876328,
-        "f_j2_altitude": 0.6642777979240975,
-        "f_plasma": 0.3480578831894511,
+        "f_j2_altitude": 0.7558934539747388,
+        "f_plasma": 0.23776737108976898,
         "f_velocity": 1.0,
-        "f_geometry_total": 0.25151830708083694,
+        "f_geometry_total": 0.19551551654535498,
         "f_screening": 1.0,
-        "f_total": 0.25151830708083694,
-        "beta_eff": 0.0011923042604313186,
-        "beta_0": 0.004740427344114228
+        "f_total": 0.19551551654535498,
+        "beta_eff": 0.0015251426762721892,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
-        "altitude_km": 817.4,
-        "latitude_deg": -35.849361111111115,
-        "velocity_km_s": 14.79,
-        "plasma_density_cm3": 75245.43813360688,
+        "altitude_km": 559.0,
+        "latitude_deg": -35.84936111111111,
+        "velocity_km_s": 14.93,
+        "plasma_density_cm3": 273897.8643314456,
         "source": "Chapman_layer_model",
         "note": "Simplified Chapman layer for day-side ionosphere; 100 cm^-3 baseline for magnetospheric altitudes > 1000 km"
       }
     },
     "Stardust": {
-      "dv_integrated_mm_s": 5.2691631123379965e-05,
-      "dv_perigee_mm_s": -6.661795574435252e-05,
-      "difference_mm_s": 0.00011930958686773248,
-      "ratio_integrated_perigee": -0.790952387154973,
-      "path_length_km": 1733288.2439553256,
+      "dv_integrated_mm_s": 8.624251069413035e-05,
+      "dv_perigee_mm_s": -4.365364382956282e-05,
+      "difference_mm_s": 0.00012989615452369316,
+      "ratio_integrated_perigee": -1.975608520352791,
+      "path_length_km": 1737730.5966245257,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 1.5082928079582006e-06,
-        "std": 1.6157963538318222e-05,
-        "min": 8.662663079721549e-195,
-        "max": 0.00025470204148804964
+        "mean": 2.4779948984891566e-06,
+        "std": 2.65678748902658e-05,
+        "min": 1.4252751481117867e-194,
+        "max": 0.0004191252535999254
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 8.662663079721549e-195,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.026616842881901,
-        "f_j2_altitude": 1.8028955449166844e-192,
+        "beta_eff": 1.4252751481117867e-194,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0264646774006303,
+        "f_j2_altitude": 1.802895195238635e-192,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 1.8274012975807374e-192,
+        "f_geometry_total": 1.8271300851894906e-192,
         "f_screening": 1.0,
-        "f_total": 1.8274012975807374e-192
+        "f_total": 1.8271300851894906e-192
       },
       "modulation_factors": {
         "f_inclination": 1.097043034711868,
@@ -543,8 +543,8 @@
         "f_geometry_total": 0.05366933372098292,
         "f_screening": 1.0,
         "f_total": 0.05366933372098292,
-        "beta_eff": 0.0002544155771113392,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 0.00041865419538697886,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -557,28 +557,28 @@
       }
     },
     "OSIRIS-REx": {
-      "dv_integrated_mm_s": 2.6717549184455907e-10,
-      "dv_perigee_mm_s": 4.2672655551157307e-07,
-      "difference_mm_s": -4.264593800197285e-07,
-      "ratio_integrated_perigee": 0.0006261046761532353,
-      "path_length_km": 1683328.561982093,
+      "dv_integrated_mm_s": 4.4066837555365844e-10,
+      "dv_perigee_mm_s": 3.785304984811366e-07,
+      "difference_mm_s": -3.7808983010558296e-07,
+      "ratio_integrated_perigee": 0.0011641555365336522,
+      "path_length_km": 1682854.8566376392,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 8.923756236536608e-09,
-        "std": 7.730144924815878e-08,
-        "min": 1.3167858159242871e-207,
-        "max": 9.755676379361921e-07
+        "mean": 1.4686937427714198e-08,
+        "std": 1.272101755680583e-07,
+        "min": 2.1662902470234168e-207,
+        "max": 1.6052574794984974e-06
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 1.7570431968225262e-159,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0799164110844357,
-        "f_j2_altitude": 3.476320622775851e-157,
+        "beta_eff": 2.891988372205597e-159,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.080169903029854,
+        "f_j2_altitude": 3.476324009805833e-157,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 3.7065080197971866e-157,
+        "f_geometry_total": 3.707381671444532e-157,
         "f_screening": 1.0,
-        "f_total": 3.7065080197971866e-157
+        "f_total": 3.707381671444532e-157
       },
       "modulation_factors": {
         "f_inclination": 1.1444983941896427,
@@ -588,8 +588,8 @@
         "f_geometry_total": 0.00020400005125355427,
         "f_screening": 1.0,
         "f_total": 0.00020400005125355427,
-        "beta_eff": 9.670474211630526e-07,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 1.5913273259635887e-06,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -602,28 +602,28 @@
       }
     },
     "BepiColombo": {
-      "dv_integrated_mm_s": 3.795894373837119e-09,
-      "dv_perigee_mm_s": -6.910441510321669e-08,
-      "difference_mm_s": 7.290030947705381e-08,
-      "ratio_integrated_perigee": -0.054929838682050106,
-      "path_length_km": 1166758.3699100853,
+      "dv_integrated_mm_s": 6.241931304185235e-09,
+      "dv_perigee_mm_s": -5.130326201823754e-08,
+      "difference_mm_s": 5.7545193322422776e-08,
+      "ratio_integrated_perigee": -0.12166733768247176,
+      "path_length_km": 1167192.4301554605,
       "n_integration_points": 4320,
       "beta_eff_stats": {
-        "mean": 8.852358686712743e-08,
-        "std": 7.210985072851868e-07,
-        "min": 3.758734456459779e-161,
-        "max": 8.61921355776271e-06
+        "mean": 1.4563011097720668e-07,
+        "std": 1.1864119465337615e-06,
+        "min": 8.17988159972946e-161,
+        "max": 1.4182533919938339e-05
       },
       "modulation_factors_at_perigee": {
-        "beta_eff": 4.3965277254608445e-151,
-        "beta_0": 0.004740427344114228,
-        "f_inclination": 1.0157644171597968,
-        "f_j2_altitude": 9.247926048104407e-149,
+        "beta_eff": 7.236000745462676e-151,
+        "beta_0": 0.007800622187029295,
+        "f_inclination": 1.0159444752542321,
+        "f_j2_altitude": 9.247927315993609e-149,
         "f_plasma": 0.9873132793129012,
         "f_velocity": 1.0,
-        "f_geometry_total": 9.274538783765195e-149,
+        "f_geometry_total": 9.27618409400027e-149,
         "f_screening": 1.0,
-        "f_total": 9.274538783765195e-149
+        "f_total": 9.27618409400027e-149
       },
       "modulation_factors": {
         "f_inclination": 1.050282178035775,
@@ -633,8 +633,8 @@
         "f_geometry_total": 0.00181288015770383,
         "f_screening": 1.0,
         "f_total": 0.00181288015770383,
-        "beta_eff": 8.593826671181349e-06,
-        "beta_0": 0.004740427344114228
+        "beta_eff": 1.4141593180609663e-05,
+        "beta_0": 0.007800622187029295
       },
       "method": "full_3d_trajectory_integration",
       "geometry_at_perigee": {
@@ -651,62 +651,62 @@
     {
       "name": "NEAR",
       "f_total": 0.19041690405710016,
-      "beta_eff": 0.000902657498773853
+      "beta_eff": 0.001485370326573244
     },
     {
       "name": "Galileo_1990",
       "f_total": 0.2802681836738649,
-      "beta_eff": 0.001328590961572818
+      "beta_eff": 0.0021862662118847524
     },
     {
       "name": "Cassini",
       "f_total": 0.3532530199917499,
-      "beta_eff": 0.001674570275359821
+      "beta_eff": 0.0027555933453827473
     },
     {
       "name": "Galileo_1992",
       "f_total": 0.15059165452765963,
-      "beta_eff": 0.0007138687969183208
+      "beta_eff": 0.0011747086014899124
     },
     {
       "name": "Rosetta_2005",
       "f_total": 0.3909968560352343,
-      "beta_eff": 0.001853492187812119
+      "beta_eff": 0.003050018750247148
     },
     {
       "name": "Rosetta_2007",
       "f_total": 0.07917068578469329,
-      "beta_eff": 0.00037530288374603565
+      "beta_eff": 0.0006175806080944032
     },
     {
       "name": "Rosetta_2009",
       "f_total": 0.2780195871089687,
-      "beta_eff": 0.0013179316529307026
+      "beta_eff": 0.0021687257596309448
     },
     {
       "name": "MESSENGER_2005",
       "f_total": 0.33874390178751174,
-      "beta_eff": 0.0016057908546854651
+      "beta_eff": 0.0026424131960045365
     },
     {
       "name": "Juno",
-      "f_total": 0.25151830708083694,
-      "beta_eff": 0.0011923042604313186
+      "f_total": 0.19551551654535498,
+      "beta_eff": 0.0015251426762721892
     },
     {
       "name": "Stardust",
       "f_total": 0.05366933372098292,
-      "beta_eff": 0.0002544155771113392
+      "beta_eff": 0.00041865419538697886
     },
     {
       "name": "OSIRIS-REx",
       "f_total": 0.00020400005125355427,
-      "beta_eff": 9.670474211630526e-07
+      "beta_eff": 1.5913273259635887e-06
     },
     {
       "name": "BepiColombo",
       "f_total": 0.00181288015770383,
-      "beta_eff": 8.593826671181349e-06
+      "beta_eff": 1.4141593180609663e-05
     }
   ]
 }

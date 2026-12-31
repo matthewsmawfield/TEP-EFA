@@ -1,4 +1,6 @@
-v0.6 (Yogyakarta) — 27 December 2026 — Canonical sigma = 1 reciprocal-metric closure and Cassini PPN alignment
+v0.7 (Yogyakarta) — 31 December 2026 — Full trajectory refit, updated response scale, and revised Juno geometry
 
-- Upgraded the matter-metric and Cassini PPN analysis throughout the manuscript to Paper 0's canonical sigma = 1 Causal Area Reciprocity closure (gamma_PPN - 1 = 0 identically at B_eff = 0 and delta gamma_disf = +4.62e-8 at 1.6 R_sun for B_0 = +1), positioning isotropic and lapse-only forms as explicit diagnostic comparators.
-- Aligned cross-paper handoffs with Paper 0 (Jakarta) and Paper 17 (Lucknow) and standardized equation boxing, sequential numbering, and print formatting.
+- Reconstructed Juno asymptotes and verified Galileo trajectory signs across unified coordinate and CMB velocity frames for all 12 flybys.
+- Refit the six-entry pooled trajectory response at 0.00780 (random-effects mean 0.01090), tightening the three-detection spread to a factor of 2.7.
+- Added heteroscedastic likelihood models, disformal sign bounds, plasma and velocity sensitivity checks, and per-spacecraft holdout tests.
+- Streamlined the results presentation and synchronized cross-paper references with Paper 0.

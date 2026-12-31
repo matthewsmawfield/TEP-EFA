@@ -87,11 +87,11 @@
       {
         "mission": "Juno_2013",
         "standard_od_dv_mm_s": 0.0,
-        "minimal_od_predicted_dv_mm_s": 9.353168583312945,
+        "minimal_od_predicted_dv_mm_s": 13.6767084078712,
         "tep_detected": true,
         "confidence": 1.0,
         "ppn_compliant": true,
-        "notes": "Standard OD: 0.00 mm/s. Minimal OD prediction: 9.35 mm/s. TEP signal likely filtered by OD."
+        "notes": "Standard OD: 0.00 mm/s. Minimal OD prediction: 13.68 mm/s. TEP signal likely filtered by OD."
       },
       {
         "mission": "Stardust_2001",
@@ -180,8 +180,8 @@
       "total_high_altitude": 3
     },
     "statistical_significance": {
-      "pearson_correlation": 0.06394752746390489,
-      "p_value": 0.8434840259014373,
+      "pearson_correlation": 0.04958545901148573,
+      "p_value": 0.8783724392763701,
       "interpretation": "WEAK correlation"
     },
     "altitude_anomaly_spearman": {

@@ -126,8 +126,8 @@
             "exhaustive_api_calls": 1,
             "exhaustive_unique_products": 0,
             "exhaustive_cap_hit": false,
-            "exhaustive_root_hits": 3924,
-            "exhaustive_skipped_due_to_hit_count": 3924
+            "exhaustive_root_hits": 7848,
+            "exhaustive_skipped_due_to_hit_count": 7848
           }
         ]
       },
