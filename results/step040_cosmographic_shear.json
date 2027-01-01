@@ -342,10 +342,10 @@
       "cmb_disformal_enhancement": 639.5965153287328,
       "observed_mm_s": 0.0,
       "predicted_mm_s": 0.03868423940381526,
-      "uncertainty_mm_s": 0.02,
+      "uncertainty_mm_s": 1.0,
       "ratio_obs_pred": 0.0,
       "difference_mm_s": -0.03868423940381526,
-      "sigma_difference": -1.934211970190763,
+      "sigma_difference": -0.03868423940381526,
       "has_3d_vector": true,
       "geometric_model_ratio": 4576.047537928767,
       "geometric_model_residual": -4576.047537928767,
@@ -843,78 +843,78 @@
         "correlations": [
           {
             "test": "sigma_z vs Heliocentric Distance",
-            "pearson_r": -0.4644076571219002,
-            "p_value": 0.20788516515690253,
+            "pearson_r": -0.46389654600388663,
+            "p_value": 0.20845285972858488,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs Heliocentric Modulation",
-            "pearson_r": 0.4675356990897999,
-            "p_value": 0.2044295357738187,
+            "pearson_r": 0.46692076818724715,
+            "p_value": 0.20510632526394393,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs Radial Velocity",
-            "pearson_r": 0.7893112246876484,
-            "p_value": 0.01142362592386771,
+            "pearson_r": 0.7858644245072424,
+            "p_value": 0.012047467389290162,
             "n": 9,
             "significant": true
           },
           {
             "test": "sigma_z vs CMB Modulation Factor",
-            "pearson_r": 0.14638709015668538,
-            "p_value": 0.7070569066915303,
+            "pearson_r": 0.14501395913291246,
+            "p_value": 0.7097081222936306,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs CMB Solar Modulation",
-            "pearson_r": 0.14638709015668466,
-            "p_value": 0.7070569066915322,
+            "pearson_r": 0.14501395913291174,
+            "p_value": 0.7097081222936323,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs Earth Orbital Speed",
-            "pearson_r": 0.4680430924413804,
-            "p_value": 0.20387203812238877,
+            "pearson_r": 0.4675766247177042,
+            "p_value": 0.2043845374028596,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs Earth CMB Projection",
-            "pearson_r": 0.2105563016208635,
-            "p_value": 0.5865909818880275,
+            "pearson_r": 0.21112966148630077,
+            "p_value": 0.5855484592499494,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs SC-Orbital Alignment",
-            "pearson_r": 0.22332794878026965,
-            "p_value": 0.5635275842931241,
+            "pearson_r": 0.22732254948627584,
+            "p_value": 0.5563837864145609,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs SC-CMB cos(theta)",
-            "pearson_r": -0.07802582498728029,
-            "p_value": 0.8418513118578335,
+            "pearson_r": -0.08363149543072064,
+            "p_value": 0.8306172147222223,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs SC-CMB Projection",
-            "pearson_r": -0.0025522896075186874,
-            "p_value": 0.9948005465325719,
+            "pearson_r": -0.007372392362965427,
+            "p_value": 0.9849817658488453,
             "n": 9,
             "significant": false
           },
           {
             "test": "sigma_z vs CMB Disformal Enhancement",
-            "pearson_r": 0.3550224736106394,
-            "p_value": 0.34847647892524125,
+            "pearson_r": 0.3507869971336223,
+            "p_value": 0.3546640458473713,
             "n": 9,
             "significant": false
           }

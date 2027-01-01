@@ -1,139 +1,139 @@
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] LOGGER INITIALIZED: step_036_final_report (Step 036)
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_036_final_report.log
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] STEP 036: FINAL REPORT GENERATION
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] SECTION: GENERATING COMPREHENSIVE REPORT
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] SECTION: KEY FINDINGS
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Published detections are retained in the catalog; Step 008 fits only sign-gated cases.
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   NEAR: Major anomaly (13.46 mm/s)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Galileo_1990: Moderate anomaly (3.92 mm/s)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Rosetta_2005: Moderate anomaly (1.82 mm/s)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Cassini: Minor anomaly (0.11 mm/s; catalog diagnostic, sign-gate stress case)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] NEAR (major anomaly)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Observed Δv: 13.46 ± 0.01 mm/s
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Fitted β: (9.16e-03 ± 8.85e-05)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Reference: Anderson et al. (2008), PRL 100, 091102
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Note: Eros mission; largest detected anomaly with highest signal-to-noise ratio; PPN constraints challenged due to large implied β
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Galileo_1990 (moderate anomaly)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Observed Δv: 3.92 ± 0.03 mm/s
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Fitted β: (1.52e-02 ± 3.10e-04)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Reference: Anderson et al. (2008), PRL 100, 091102
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Note: First Earth flyby en route to Jupiter
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Rosetta_2005 (moderate anomaly)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Observed Δv: 1.82 ± 0.05 mm/s
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Fitted β: (5.61e-03 ± 9.35e-05)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Reference: Morley & Budnik (2007)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Note: Rosetta first Earth flyby; previously excluded due to JPL Horizons data issues, now included via ESA SPICE kernels
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Cassini (minor anomaly)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Observed Δv: 0.11 ± 0.05 mm/s
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Fitted β: (1.80e+01 ± 8.99e+00)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Reference: Anderson et al. (2008), PRL 100, 091102
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Note: Marginal detection; tests sensitivity limit of TEP framework (S/N = 2.2)
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] SECTION: STATISTICAL SUMMARY
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] β Parameter Statistics:
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Mean:       8.45e+00
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Std Dev:    1.27e+01
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Weighted:   7.80e-03
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Random eff: 1.09e-02 ± 1.82e-03
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Between-flyby τ: 3.18e-03
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Range:      [5.61e-03, 3.26e+01]
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Span:       5822x variation (reflects anomaly amplitude range)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Sample Size:
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Fitted rows: 6
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Published nulls or bounds: ['Rosetta 2009', 'Juno', 'Rosetta 2007']
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Unreported: ['Stardust', 'OSIRIS-REx', 'BepiColombo']
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Total:      12 flyby events analyzed
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] SECTION: PPN CONSTRAINT ANALYSIS
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Implied |γ - 1|:    4.00e-08
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Cassini bound:       2.30e-05
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Margin to bound ratio: 6e+02x:1
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Status:              Full Compliance
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] SECTION: CONCLUSION
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] TEP Viability:        Viable
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Recommended β:        (7.80e-03 ± 1.04e-03)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] PPN Compliance:       Full
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Supporting Flybys:    4
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Confidence Level:     LIMITED
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Rationale: Four literature-reported detections satisfy PPN constraints in the current fit set, but the sample remains small and per-flyby β values span nearly an order of magnitude; per-flyby β consistency χ²≈1378 indicates weak ensemble agreement
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Physical Interpretation:
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   The fixed-effect pooled β = 7.80e-03 is a flyby-response amplitude; Cassini compliance is evaluated on the solar source-charge projection S_Σ^(⊙) ≲ 1e-8 (Jakarta radial solution), giving |γ-1| = 4.00e-08, within the bound by a factor 5.8e+02. Juno remains a raw tension before mission-specific orbit determination.
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Caveats and Limitations:
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • Analysis relies on literature anomaly values, not independent DSN data analysis
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • 4 flybys yielded successful fits: NEAR, Galileo_1990, Rosetta_2005, Cassini
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • Excluded or skipped flybys in current fit table: Rosetta_2007, Rosetta_2009, Juno, Stardust, OSIRIS-REx, BepiColombo
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • screening restoration phase-boundary factor derived from first-principles PREM integration (Step 015); GNSS cross-check must agree before elevating confidence
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • Null results at high altitude support restoration but do not independently constrain β
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • Extreme between-flyby heterogeneity requires reporting random-effects scatter alongside the formal inverse-variance mean
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • Hierarchical Bayesian pooled β₀ median (Step 015) is 9.03e-03; per-flyby β scatter remains large relative to this pooled scale
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] SECTION: DATA PROVENANCE
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Trajectory Data:    NASA JPL Horizons ephemeris system
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Anomaly Values:     Peer-reviewed literature (Anderson et al. 2008)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Measurement:        DSN Doppler tracking + JPL ODP
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Analysis Date:      2026-12-31
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] SECTION: SAVING FINAL REPORT
-[2026-12-31 11:56:56 UTC] [DEBUG   ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] ✓ Report complete
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Final output saved to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step036_final_report.json
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   Output: step036_final_report.json (Final comprehensive report)
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] STEP SUMMARY: step_036_final_report
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Step Number: 036
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Status: SUCCESS
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Duration: 0.00s
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Calculations Logged: 0
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Output Files: 1
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_036_final_report.log
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] 
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Generated 1 output file(s):
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036]   • step036_final_report.json: 54.14 KB - Final comprehensive report
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] STEP 036 COMPLETE: SUCCESS
-[2026-12-31 11:56:56 UTC] [INFO    ] [STEP 036] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/provenance/step_036_final_report_provenance.json
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] 
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] EXECUTIVE SUMMARY
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] Step: step_036_final_report (Step 036)
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] Status: SUCCESS
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] Duration: 0.00s
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] Calculations: 0
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] Output Files: 1
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] Key Outputs:
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036]   - step036_final_report.json (54.14 KB)
-[2026-12-31 08:56:56 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] LOGGER INITIALIZED: step_036_final_report (Step 036)
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_036_final_report.log
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] STEP 036: FINAL REPORT GENERATION
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] SECTION: GENERATING COMPREHENSIVE REPORT
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] SECTION: KEY FINDINGS
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Published detections are retained in the catalog; Step 008 fits only sign-gated cases.
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   NEAR: Major anomaly (13.46 mm/s)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Galileo_1990: Moderate anomaly (3.92 mm/s)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Rosetta_2005: Moderate anomaly (1.82 mm/s)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Cassini: Minor anomaly (0.11 mm/s; catalog diagnostic, sign-gate stress case)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] NEAR (major anomaly)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Observed Δv: 13.46 ± 0.01 mm/s
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Fitted β: (9.16e-03 ± 8.85e-05)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Reference: Anderson et al. (2008), PRL 100, 091102
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Note: Eros mission; largest detected anomaly with highest signal-to-noise ratio; PPN constraints challenged due to large implied β
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Galileo_1990 (moderate anomaly)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Observed Δv: 3.92 ± 0.03 mm/s
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Fitted β: (1.52e-02 ± 3.10e-04)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Reference: Anderson et al. (2008), PRL 100, 091102
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Note: First Earth flyby en route to Jupiter
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Rosetta_2005 (moderate anomaly)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Observed Δv: 1.82 ± 0.05 mm/s
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Fitted β: (5.61e-03 ± 9.35e-05)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Reference: Morley & Budnik (2007)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Note: Rosetta first Earth flyby; previously excluded due to JPL Horizons data issues, now included via ESA SPICE kernels
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Cassini (minor anomaly)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] --------------------------------------------------------------------------------
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Observed Δv: 0.11 ± 0.05 mm/s
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Fitted β: (1.80e+01 ± 8.99e+00)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] PPN |γ-1|: 4.00e-08 (bound: 2.3×10⁻⁵)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Reference: Anderson et al. (2008), PRL 100, 091102
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Note: Marginal detection; tests sensitivity limit of TEP framework (S/N = 2.2)
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] SECTION: STATISTICAL SUMMARY
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] β Parameter Statistics:
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Mean:       8.45e+00
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Std Dev:    1.27e+01
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Weighted:   7.80e-03
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Random eff: 1.09e-02 ± 1.82e-03
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Between-flyby τ: 3.18e-03
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Range:      [5.61e-03, 3.26e+01]
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Span:       5822x variation (reflects anomaly amplitude range)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Sample Size:
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Fitted rows: 6
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Published nulls or bounds: ['Rosetta 2009', 'Juno', 'Rosetta 2007']
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Unreported: ['Stardust', 'OSIRIS-REx', 'BepiColombo']
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Total:      12 flyby events analyzed
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] SECTION: PPN CONSTRAINT ANALYSIS
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Implied |γ - 1|:    4.00e-08
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Cassini bound:       2.30e-05
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Margin to bound ratio: 6e+02x:1
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Status:              Full Compliance
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] SECTION: CONCLUSION
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] TEP Viability:        Viable
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Recommended β:        (7.80e-03 ± 1.04e-03)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] PPN Compliance:       Full
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Supporting Flybys:    4
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Confidence Level:     LIMITED
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Rationale: Four literature-reported detections satisfy PPN constraints in the current fit set, but the sample remains small and per-flyby β values span nearly an order of magnitude; per-flyby β consistency χ²≈1378 indicates weak ensemble agreement
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Physical Interpretation:
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   The fixed-effect pooled β = 7.80e-03 is a flyby-response amplitude; Cassini compliance is evaluated on the solar source-charge projection S_Σ^(⊙) ≲ 1e-8 (Jakarta radial solution), giving |γ-1| = 4.00e-08, within the bound by a factor 5.8e+02. Juno is a deterministic fixed-amplitude warning case against its 0.0 ± 1.0 mm/s safe-mode-limited trajectory-reconstruction bound (Thompson et al. 2014), dropping below 3σ once pooled Birge-scaled or random-effects prediction uncertainty is propagated before mission-specific orbit determination.
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Caveats and Limitations:
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • Analysis relies on literature anomaly values, not independent DSN data analysis
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • 4 flybys yielded successful fits: NEAR, Galileo_1990, Rosetta_2005, Cassini
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • Excluded or skipped flybys in current fit table: Rosetta_2007, Rosetta_2009, Juno, Stardust, OSIRIS-REx, BepiColombo
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • screening restoration phase-boundary factor derived from first-principles PREM integration (Step 015); GNSS cross-check must agree before elevating confidence
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • Null results at high altitude support restoration but do not independently constrain β
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • Extreme between-flyby heterogeneity requires reporting random-effects scatter alongside the formal inverse-variance mean
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • Hierarchical Bayesian pooled β₀ median (Step 015) is 9.03e-03; per-flyby β scatter remains large relative to this pooled scale
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] SECTION: DATA PROVENANCE
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Trajectory Data:    NASA JPL Horizons ephemeris system
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Anomaly Values:     Peer-reviewed literature (Anderson et al. 2008)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Measurement:        DSN Doppler tracking + JPL ODP
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Analysis Date:      2027-01-01
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] SECTION: SAVING FINAL REPORT
+[2027-01-01 17:22:50 UTC] [DEBUG   ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] ✓ Report complete
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Final output saved to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step036_final_report.json
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   Output: step036_final_report.json (Final comprehensive report)
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] STEP SUMMARY: step_036_final_report
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Step Number: 036
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Status: SUCCESS
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Duration: 0.00s
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Calculations Logged: 0
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Output Files: 1
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_036_final_report.log
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] 
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Generated 1 output file(s):
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036]   • step036_final_report.json: 54.37 KB - Final comprehensive report
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] STEP 036 COMPLETE: SUCCESS
+[2027-01-01 17:22:50 UTC] [INFO    ] [STEP 036] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/provenance/step_036_final_report_provenance.json
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] 
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] EXECUTIVE SUMMARY
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] ================================================================================
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] Step: step_036_final_report (Step 036)
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] Status: SUCCESS
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] Duration: 0.00s
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] Calculations: 0
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] Output Files: 1
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] Key Outputs:
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036]   - step036_final_report.json (54.37 KB)
+[2027-01-01 14:22:50 UTC] [INFO    ] [STEP 036] ================================================================================

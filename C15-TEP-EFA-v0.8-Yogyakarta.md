@@ -1,23 +1,23 @@
 # Temporal Equivalence Principle: Clock-Sector Response in the Earth Flyby Anomaly
 **Matthew Lukin Smawfield**
-Version: v0.7 (Yogyakarta)
+Version: v0.8 (Yogyakarta)
 First published: 17 May 2026
-Last updated: 31 December 2026
+Last updated: 1 January 2027
 DOI: 10.5281/zenodo.19454862
 
 ---
 
 ## Abstract
 
-Twelve Earth gravity assist flybys spanning nine spacecraft are analyzed within the Temporal Equivalence Principle (TEP) framework. TEP posits that proper time is governed by a dynamical scalar field $\phi$; all non-gravitational matter couples universally to Paper 0's canonical $\sigma = 1$ reciprocal matter metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(\phi,X)[\nabla_\mu\phi\nabla_\nu\phi - (U\cdot\nabla\phi)^2 U_\mu U_\nu]$ through the conformal factor $A(\phi) = \exp(\beta_A\phi/M_{\rm Pl})$ with $\beta_A = -1$. Under Paper 0's amplitude–shear split, the Earth-vicinity Temporal Shear is strongly screened by the two-body kinetic operator, so the flyby anomaly cannot be a shear-force effect. The candidate mechanism is instead the clock sector: highly asymmetric, fast hyperbolic flybys accumulate rapid proper-time offsets at perigee through the unsuppressed amplitude channel $S_A$, which orbit-determination codes — reconstructing velocities under an assumed GR time standard — misread as $\Delta V$ discontinuities wherever the tracking link references the spacecraft's own time standard. The channel analysis performed here shows the term survives only in clock-carrying observables (one-way, non-coherent, or regenerative-ranging links and onboard-clock telemetry); in the coherent-transponder class assigned to the published catalogue from the literature, the transponder endpoint cancels it identically, so on that classification the catalogue anomalies are not produced by the clock sector in the measured observable (encounter-specific tracking modes remain to be checked) — the mechanism's claim is instead a falsifiable clock-carrying prediction whose m/s-scale raw amplitude is conditional on the adopted profile and the Juno null and Galileo eccentric-orbit clock constraints in Sections 5.7a and 5.10. The fitted response profile $S_\oplus(r)$ is accordingly reinterpreted as the clock-sector amplitude calibration, with the characteristic terrestrial field scale $R_{\rm sol} = R_T(M_\oplus) = (3M_\oplus/4\pi\rho_T)^{1/3} \approx 4146\text{ km}$ for $\rho_T \approx 20\text{ g cm}^{-3}$. Since the UCD calibration of $\rho_T$ descends from the GNSS coherence-length measurement, this terrestrial length scale is a single shared input rather than an independent validation.
+Twelve Earth gravity assist flybys spanning nine spacecraft are analyzed within the Temporal Equivalence Principle (TEP) framework. TEP posits that proper time is governed by a dynamical scalar field $\phi$; all non-gravitational matter couples universally to Paper 0's canonical $\sigma = 1$ reciprocal matter metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(\phi,X)[\nabla_\mu\phi\nabla_\nu\phi - (U\cdot\nabla\phi)^2 U_\mu U_\nu]$ through the conformal factor $A(\phi) = \exp(\beta_A\phi/M_{\rm Pl})$ with $\beta_A = -1$. Under Paper 0's amplitude–shear split, the Earth-vicinity Temporal Shear is strongly screened by the two-body kinetic operator, so the flyby anomaly cannot be a shear-force effect. The candidate mechanism is instead the clock sector: highly asymmetric, fast hyperbolic flybys accumulate rapid proper-time offsets at perigee through the unsuppressed amplitude channel $S_A$, which orbit-determination codes — reconstructing velocities under an assumed GR time standard — misread as $\Delta V$ discontinuities wherever the tracking link references the spacecraft's own time standard. The channel analysis performed here shows the term survives only in clock-carrying observables (one-way, non-coherent, or regenerative-ranging links and onboard-clock telemetry — including archived DSN `TRK-2-34` one-way `F1` USO-referenced Doppler passes during station acquisition and handover windows); in the coherent-transponder class assigned to the published catalogue from the literature, the transponder endpoint cancels it identically, so on that classification the catalogue anomalies are not produced by the clock sector in the measured observable (encounter-specific tracking modes remain to be checked) — the mechanism's claim is instead a falsifiable clock-carrying prediction whose m/s-scale raw amplitude is conditional on the adopted profile and the Juno null and Galileo eccentric-orbit clock constraints in Sections 5.7a and 5.10. The fitted response profile $S_\oplus(r)$ is accordingly reinterpreted as the clock-sector amplitude calibration, with the characteristic terrestrial field scale $R_{\rm sol} = R_T(M_\oplus) = (3M_\oplus/4\pi\rho_T)^{1/3} \approx 4146\text{ km}$ for $\rho_T \approx 20\text{ g cm}^{-3}$. Since the UCD calibration of $\rho_T$ descends from the GNSS coherence-length measurement, this terrestrial length scale is a single shared input rather than an independent validation.
 
 The accumulated proper-time offset manifests as an apparent velocity discontinuity in GR-based orbit reconstruction — a clock-sector artefact misread as ΔV without an unmodeled force — in the measurement classes that carry the spacecraft's own time standard. The non-radial component of the offset integral, modulated by Earth's oblateness (J2, J3, J4), trajectory asymmetry, the velocity-dependent response template, and the perigee plasma template layer, supplies the geometric template against which the observed flyby anomaly pattern is organized.
 
-Six published nonzero entries are retained in the re-transcribed catalogue — four firm detections (NEAR, Galileo 1990, Rosetta 2005, Galileo 1992) and two marginal ~2σ entries (Cassini, MESSENGER) — alongside three published nulls/bounds and three flybys without public anomaly reports; the re-transcription against the Anderson et al. (2008) primary source corrected several sign, uncertainty, and declination entries (Section 2.3). With prediction-dependent scatter across nine published measurements, flexible TEP has the lowest BIC (24.51), followed by Anderson (28.72) and restricted TEP (29.16). Allowing a negative disformal coefficient gains only 0.56 log likelihood units over a fit constrained to nonnegative values. With a shared additive scatter, restricted TEP has the lowest BIC and the best summed spacecraft holdout score, largely through NEAR. Anderson leads the fractional-scatter holdouts and predicts both Galileo encounters more accurately under both scatter rules.
+Six published nonzero entries are retained in the re-transcribed catalogue — four firm detections (NEAR, Galileo 1990, Rosetta 2005, Galileo 1992) and two marginal ~2σ entries (Cassini, MESSENGER) — alongside three published nulls/bounds and three flybys without public anomaly reports; the re-transcription against the Anderson et al. (2008) primary source corrected several sign, uncertainty, and declination entries (Section 2.3), while primary-source audit of the safe-mode-interrupted 2013 Juno encounter distinguishes raw 60-second X/Ka-band carrier Doppler point precision (0.02 mm/s) from the published asymptotic trajectory-reconstruction sensitivity ($0.0 \pm 1.0$ mm/s; Thompson et al. 2014). With prediction-dependent scatter across nine published measurements, flexible TEP has the lowest BIC (21.64), followed by restricted TEP (31.41) and Anderson (32.27); setting the heuristic IRI plasma factor to unity ($F_{\rm plasma} = 1$, removing two envelope knobs) sharpens the pure-geometry restricted TEP advantage to BIC 22.89 versus 40.17 for Anderson ($\Delta\mathrm{BIC} = -17.28$) and improves the held-out Galileo 1992 prediction more than threefold to $-2.15$ mm/s. Allowing a negative disformal coefficient gains 1.72 log likelihood units over a fit constrained to nonnegative values. With a shared additive scatter, restricted TEP has the lowest BIC (39.18 vs 39.72 for Anderson) and the best summed spacecraft holdout score, largely through NEAR and Juno. Anderson leads the fractional-scatter holdouts and predicts both Galileo encounters more accurately under both scatter rules.
 
 For the nine published measurements, the Spearman correlation of absolute asymmetry with absolute anomaly is 0.303 (p = 0.429). The seven numerically nonzero entries give 0.685 (p = 0.090), including the sub-threshold Rosetta 2007 value. The six calibration entries give 0.66 (p = 0.156). The inverse-variance mean is $\beta_{\rm fit}=7.80 \times 10^{-3}$ with formal uncertainty $6.29 \times 10^{-5}$ and Birge-scaled uncertainty $1.04 \times 10^{-3}$. The random-effects estimate is $1.09 \times 10^{-2} \pm 1.82 \times 10^{-3}$ with between-flyby dispersion $\tau=3.18 \times 10^{-3}$. The four informative amplitudes range from 0.00561 (Rosetta 2005) to 0.0583 (Galileo 1992). The fitted amplitudes are trajectory-response coefficients, not the Cassini source charge; Cassini PPN compliance is evaluated through Paper 0's canonical $\sigma=1$ reciprocal light-cone closure ($\gamma_{\rm PPN} - 1 \equiv 0$ identically at $B_{\rm eff}=0$, with kinetically dressed $B_0=+1$ disformal shift $\delta\gamma_{\rm disf}=+4.62\times 10^{-8}$ at $1.6\,R_\odot$) and the solar source-charge projection $\alpha_{\rm eff} = S_\Sigma \alpha_0$ (Section 4.6.1a). The re-transcribed catalogue resolves the historical Cassini sign question: the primary-source anomaly is negative (−2 ± 1 mm/s), so the kernel's predicted sign agrees and the residual tension is magnitude-only. The geometry envelope carries seven nominal deterministic coefficients plus one fitted amplitude against six retained nonzero entries, so the model-selection comparisons are read as organisational support under the adopted convention rather than calibrated evidence.
 
-This work shows that a restricted trajectory-geometry template quantitatively organizes the published Earth flyby anomaly catalogue under the adopted Anderson trajectory-geometry convention, while remaining consistent with precision solar system constraints and identifying specific stress tests—principally the Galileo 1992 amplitude shortfall and the Juno raw-tension null, together with raw DSN reanalysis—that are required to advance from model organisation to key confirmation. The catalogue's evidential status is conditional on one provenance question carried openly here: the orbit-determination filtering interpretation invoked for the published nulls is symmetric with the alternative that the early anomalies were artefacts of less sophisticated orbit-determination pipelines — the two readings are equally consistent with the present data, and only an independent minimal-OD reanalysis of anomaly and null flybys under identical force models can arbitrate between them.
+This work shows that a restricted trajectory-geometry template quantitatively organizes the published Earth flyby anomaly catalogue under the adopted Anderson trajectory-geometry convention, while remaining consistent with precision solar system constraints and identifying specific stress tests—principally the Galileo 1992 amplitude shortfall and the Juno fixed-amplitude warning bound ($0.0 \pm 1.0$ mm/s trajectory-reconstruction sensitivity, consistent at $2.80\sigma$ once pooled amplitude uncertainty is propagated), together with raw DSN reanalysis—that are required to advance from model organisation to key confirmation. The catalogue's evidential status is conditional on one provenance question carried openly here: the orbit-determination filtering interpretation invoked for the published nulls is symmetric with the alternative that the early anomalies were artefacts of less sophisticated orbit-determination pipelines — the two readings are equally consistent with the present data, and only an independent minimal-OD reanalysis of anomaly and null flybys under identical force models can arbitrate between them.
 
 The terrestrial response profile $S_\oplus(r)$ constitutes the Earth-vicinity geometric realization of the clock-sector amplitude response $S_A(\mathcal{E})$. Rather than a hard boundary, this radial profile traces the continuous amplitude structure of the temporal field within Earth's local potential well.
 
@@ -79,12 +79,12 @@ Table 1: Earth Flyby Spacecraft Parameters
 | Rosetta | 2007-11-13 | 5301 | 12.46 | 0.02 | 0.05 | Published null/bound |
 | Rosetta | 2009-11-13 | 2572 | 13.31 | 0.00 | 0.05 | Published null/bound |
 | MESSENGER | 2005-08-02 | 2347 | 10.39 | 0.02 | 0.01 | Published anomaly (marginal) |
-| Juno | 2013-10-09 | 559 | 14.93 | 0.00 | 0.02 | Published null/bound |
+| Juno | 2013-10-09 | 559 | 14.93 | 0.00 | 1.00 | Published null/bound |
 | Stardust | 2001-01-15 | 6009 | 10.31 | — | — | No public anomaly report |
 | OSIRIS-REx | 2017-09-22 | 17239 | 8.52 | — | — | No public anomaly report |
 | BepiColombo | 2020-04-10 | 12697 | 7.59 | — | — | No public anomaly report |
 
-*Note:* $\Delta v_{\rm obs}$ values for the published anomaly and published null/bound classes are from Anderson et al. (2008) and companion papers. Stardust, OSIRIS-REx, and BepiColombo have no public anomaly report; em-dashes indicate that no published measurement or bound exists. These three flybys are not used in quantitative likelihood but are listed for geometry and predicted-null context. Rosetta 2009 is a published null (Müller et al. 2010); the archival catalogue assigns $\sigma = 0.05$ mm/s in the same null/bound precision class as Table 1, so the automated gate classifies it as below the headline S/N threshold rather than as a missing-uncertainty row. Perigee values are altitudes above Earth's surface; $v_\infty$ is the hyperbolic excess velocity. The Galileo 1992, Cassini, and MESSENGER entries follow the Anderson et al. (2008) Table I primary-source values (−4.60 ± 1.00, −2 ± 1, and +0.02 ± 0.01 mm/s respectively), confirmed against the mission declination reconstruction in Table 2.
+*Note:* $\Delta v_{\rm obs}$ values for the published anomaly and published null/bound classes are from Anderson et al. (2008) and companion papers. Stardust, OSIRIS-REx, and BepiColombo have no public anomaly report; em-dashes indicate that no published measurement or bound exists. These three flybys are not used in quantitative likelihood but are listed for geometry and predicted-null context. Rosetta 2009 is a published null (Müller et al. 2010); the archival catalogue assigns $\sigma = 0.05$ mm/s in the same null/bound precision class as Table 1, so the automated gate classifies it as below the headline S/N threshold rather than as a missing-uncertainty row. For the 9 October 2013 Juno encounter (559.0 km perigee), the spacecraft entered fault-protection safe mode shortly after perigee upon eclipse entry, interrupting continuous coherent tracking and introducing attitude and thruster perturbations; Thompson et al. (2014) demonstrated consistency with standard orbital mechanics against $\sim 7$ mm/s empirical predictions at an approximately $\sigma(\Delta v_\infty) \approx 1.00$ mm/s sensitivity-limited trajectory-reconstruction nondetection ($0.00 \pm 1.00$ mm/s), distinct from raw 60-second X/Ka-band carrier Doppler point precision ($0.02$ mm/s). Perigee values are altitudes above Earth's surface; $v_\infty$ is the hyperbolic excess velocity. The Galileo 1992, Cassini, and MESSENGER entries follow the Anderson et al. (2008) Table I primary-source values (−4.60 ± 1.00, −2 ± 1, and +0.02 ± 0.01 mm/s respectively), confirmed against the mission declination reconstruction in Table 2.
 
 ## 2.2 Data Sources and Provenance
 
@@ -96,13 +96,13 @@ Literature sources:
 
 - Rosetta analysis: Morley, T., & Budnik, F. (2007). "Rosetta Navigation at its First Earth-Swingby." *Proceedings of the 20th International Symposium on Space Flight Dynamics*.
 
-- Juno analysis: Thompson, P. F., Abrahamson, M., Ardalan, S., & Bordi, J. (2014). "Reconstruction of Earth Flyby by the Juno Spacecraft." *AAS/AIAA Space Flight Mechanics Meeting*, AAS 14-435 (NASA NTRS 20160008163).
+- Juno analysis: Thompson, P. F., Abrahamson, M. J., Ardalan, S., & Bordi, J. J. (2014). "Reconstruction of Earth Flyby by the Juno Spacecraft." *Advances in the Astronautical Sciences*, 152, 3229–3242 (Paper AAS 14-435; NASA NTRS 20160008163).
 
 ## 2.3 Data Quality Assessment
 
 A rigorous analysis requires assessment of data quality for each flyby. All six published detections have complete DSN coverage spanning $\pm 12$ hours around perigee, enabling robust pre/post comparison (catalog-level statement; the inverse-variance $\beta_{\rm fit}$ ensemble in Steps 008 and 026 uses $n=6$ S/N-qualified primary fits when `strict_sign_gate` is false; with the corrected primary-source anomalies, all six detections agree in sign with the TEP prediction at the reference coupling, so the sign-agreement diagnostic coincides with the gated set). The reported uncertainties (0.01–1.00 mm/s) span the DSN Doppler precision range for the different missions and tracking configurations.
 
-Ensemble gates (Steps 008 and 026) are applied mechanically: a flyby enters the restricted likelihood only if it carries a published $(\Delta v, \sigma)$ pair, satisfies $|\Delta v|/\sigma > 2$, and shows sign agreement between $\Delta v_{\rm obs}$ and the TEP prediction at the pre-specified reference coupling. Rows that fail a gate are retained in the JSON audit trail with an explicit machine-readable reason (`missing_observation`, `snr_below_threshold`, `sign_mismatch`, etc.) and, where available, the Step 003 archival reference string, so exclusions are reviewable rather than tacit.
+Ensemble gates (Steps 008 and 026) are applied mechanically: a flyby enters the restricted likelihood only if it carries a published $(\Delta v, \sigma)$ pair, satisfies $|\Delta v|/\sigma \ge 2$, and shows sign agreement between $\Delta v_{\rm obs}$ and the TEP prediction at the pre-specified reference coupling. Rows that fail a gate are retained in the JSON audit trail with an explicit machine-readable reason (`missing_observation`, `snr_below_threshold`, `sign_mismatch`, etc.) and, where available, the Step 003 archival reference string, so exclusions are reviewable rather than tacit.
 
 Systematic error controls: Antenna phase center, tropospheric delay, and station positions are well-modeled in the JPL ODP software. Residual uncertainties are at the $\sim 0.1$ mm/s level, which is an order of magnitude below the larger anomalies (NEAR, Galileo).
 
@@ -150,7 +150,7 @@ Spacecraft trajectories are obtained from the NASA JPL Horizons ephemeris system
 
 - Spacecraft potential at perigee ($\Phi_{\rm sc}$)
 
-Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley & Budnik 2007; Müller et al. 2008, 2010) and Juno (Thompson et al. 2014). All values were measured by NASA/JPL using Deep Space Network Doppler tracking with the Orbit Determination Program. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040 / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.
+Flyby velocity anomalies ($\Delta v_{\rm obs}$) are taken from published literature. The primary source is Anderson et al. (2008), with supplementary references for Rosetta (Morley & Budnik 2007; Müller et al. 2008, 2010) and Juno (Thompson et al. 2014, where post-perigee eclipse safe-mode entry limits the asymptotic $\Delta v_\infty$ reconstruction bound to $0.0 \pm 1.0$ mm/s despite $0.02$ mm/s 60-second X/Ka-band carrier Doppler point precision). All values were measured by NASA/JPL or ESA/ESOC using Deep Space Network / ESTRACK Doppler tracking with operational orbit-determination software. Asymptotic $v_\infty$ declinations ($\delta_{\rm in}$, $\delta_{\rm out}$) tabulated in Anderson et al. (2008) are transcribed directly from that source; for additional catalogued flybys without published declinations, the same eccentricity-vector reconstruction applied to archived JPL Horizons state arcs (Step 040 / Step 007, geocentric perigee anchored to the archival flyby date) supplies $\delta_{\rm in}$ and $\delta_{\rm out}$ so that geometry is traceable to Horizons rather than hand-entered asymmetries.
 
 ## 3.2 TEP Temporal Topology Model
 
@@ -162,7 +162,7 @@ The TEP framework provides a quantitative model for the flyby anomaly through th
 
 Under the amplitude–shear split (Paper 0 §7), the Earth-vicinity Temporal Shear is screened by the two-body operator, so this kernel is not a physical force on the spacecraft — the shear-force channel is closed. It is the orbit-determination-equivalent kernel of the clock-sector artefact in a clock-carrying link: the spacecraft's matter-metric rate offset $\eta(t) = \exp(\beta_A\psi/M_{\rm Pl})-1$ carries the same radial gradient $\beta_A\nabla\phi/M_{\rm Pl}$, and a tracking filter that assumes the GR time standard reconstructs the accumulated rate-offset excursion exactly as if it were this impulse. The two signatures are observationally indistinguishable over a flyby arc *where the term is present in the observable* — one-way, non-coherent, or regenerative-ranging links; in the coherent two-way class of the published catalogue the transponder endpoint cancels it identically (Section 5.2). The mechanism-faithful forward model is the Step 043 OD rederivation (Table 9), which computes the artefact's signature on the clock-carrying link class over the real arcs. Here $\beta_{A,{\rm eff}} = \beta_A \times S_\oplus(r)$ is the effective artefact-response amplitude, where $S_\oplus(r)$ is the continuous clock-amplitude response profile. The characteristic surface ratio $S_\oplus \approx 0.35$ is fixed by the UCD saturation geometry as $S_\oplus = (R_\oplus - R_{\rm sol})/R_\oplus$ with $R_{\rm sol} \approx 4146$ km (distinct from the embedding factor $R_{\rm sol}/R_\oplus$ used in Paper 6). The radial component of the apparent impulse is indistinguishable from a small shift in GM and is absorbed by orbit determination. The non-radial component—modulated by Earth's oblateness (J2, J3, J4) and the spacecraft's trajectory geometry—produces the apparent net velocity change that reads as the flyby anomaly.
 
-Step 007 uses one perigee approximation for every encounter. Availability of published angles affects the source of the geometry only. We compare trajectory integration separately in Step 026b.
+Step 007 uses one perigee approximation for every encounter. Availability of published angles affects the source of the geometry only. Trajectory integration is compared separately in Step 026b.
 
 \begin{equation}
 \Delta \mathbf{v}_{\rm TEP} \approx \left. \frac{\beta_{A,\rm eff} \, c^2 \nabla\phi}{M_{\rm Pl}} \right|_{\rm peri} \Delta t_{\rm peri} + \left. \frac{b_{\rm disf}}{M_{\rm Pl}} (\nabla\phi \cdot \mathbf{v}) \mathbf{v} \right|_{\rm peri} \Delta t_{\rm peri}
@@ -188,9 +188,9 @@ where:
 
 ### 3.2b Full 3D Trajectory Integration
 
-We convert the archived apparent sky directions of date into Cartesian vectors using range and range rate, unwrapping right ascension and taking fourth-order central angular differences on the interior of regular grids. For CMB projections we rotate instantaneous vectors into J2000 axes using the IAU 1976/1980 precession and nutation matrices. The velocity direction is identical in the projection and speed calculations. We add the heliocentric Earth velocity from ERFA at the sampled perigee time. The archived apparent states remain approximations to geometric states.
+The archived apparent sky directions of date are converted into Cartesian vectors using range and range rate, unwrapping right ascension and taking fourth-order central angular differences on the interior of regular grids. For CMB projections, instantaneous vectors are rotated into J2000 axes using the IAU 1976/1980 precession and nutation matrices. The velocity direction is identical in the projection and speed calculations. The heliocentric Earth velocity from ERFA is added at the sampled perigee time. The archived apparent states remain approximations to geometric states.
 
-For ionospheric sampling we subtract Greenwich apparent sidereal time from right ascension and convert the Earth-fixed vector to WGS84 latitude and height. We approximate UT1 by UTC and neglect polar motion. We use the density at minimum sampled height to avoid extrapolating between two passages through the same altitude. The empirical plasma factor is $(1+n_e/5000)^{-0.3}$ with density in cm$^{-3}$. The separately recorded plasma sign and screening diagnostics do not multiply the primary template.
+For ionospheric sampling, Greenwich apparent sidereal time is subtracted from right ascension and the Earth-fixed vector is converted to WGS84 latitude and height, approximating UT1 by UTC and neglecting polar motion. The density at minimum sampled height is adopted to avoid extrapolating between two passages through the same altitude. The empirical plasma factor is $(1+n_e/5000)^{-0.3}$ with density in cm$^{-3}$. The separately recorded plasma sign and screening diagnostics do not multiply the primary template.
 
 The apparent velocity discontinuity is accumulated by integrating the TEP clock-sector response along the reconstructed path:
 
@@ -288,7 +288,7 @@ The gated ensemble for inverse-variance $\beta_{\rm fit}$ fitting and Bayesian m
 
 #### A Priori Ensemble Gates
 
-- Signal-to-noise gate: The published anomaly must satisfy $\mathrm{S/N} = |\Delta v_{\rm obs}| / \sigma > 2$. This ensures that the measurement is statistically distinguishable from zero.
+- Signal-to-noise gate: The published anomaly must satisfy $\mathrm{S/N} = |\Delta v_{\rm obs}| / \sigma \ge 2$. This ensures that the measurement is statistically distinguishable from zero.
 
 - Sign-agreement gate (configurable): When `parameters.analysis.tep_physics.strict_sign_gate` is true, the observed anomaly must have the same sign as the TEP prediction at $\beta_{A,{\rm ref}}$ = 10⁻⁴. The pipeline default is `false`: opposite-sign rows still receive an amplitude-only reference fit and remain in the primary pool; the sign-agreement-restricted subset is reported as `recommended_beta_sign_gated_diagnostic` and `sign_agreement_model_comparison` in Step 026.
 
@@ -312,7 +312,7 @@ Application to the current dataset:
 
 - *Rosetta 2009:* S/N = 0 (Δv = 0.00 mm/s bound). Fails the S/N gate. Excluded.
 
-- *Juno (2013):* Δv = 0.00 mm/s. Fails S/N gate (S/N = 0). Excluded.
+- *Juno (2013):* $\Delta v = 0.0 \pm 1.0$ mm/s (safe-mode-limited trajectory-reconstruction bound; Thompson et al. 2014). Fails S/N gate (S/N = 0). Excluded from calibration fit, retained in full $n = 9$ evaluation.
 
 Distinction between caveat and exclusion. The manuscript acknowledges that Galileo 1990's high-gain antenna failure and spin-rate changes introduce additional spacecraft-specific uncertainty (Section 5.13). This is a *caveat*—a flag for cautious interpretation—not an *exclusion criterion*. Galileo 1990 remains in the fitted ensemble because it satisfies the pre-specified objective gates. Conflating a stated caveat with an operational exclusion would be a methodological error.
 
@@ -514,7 +514,7 @@ Proposed minimal OD approach for validation: To test whether TEP signals can be 
 
 - Fit only initial state and solar radiation pressure coefficient
 
-This minimal approach would preserve TEP signals while still providing adequate orbit determination for anomaly extraction. Where the pipeline reports perigee-window statistics from sequential pairwise Doppler differences (Steps 006 and 030), those quantities are explicitly *not* commensurate with published post-OD $\Delta v$ anomalies unless a batch OD residual chain is bound; model comparison for the flyby ensemble (Step 026) uses a fractional misspecification floor as the headline likelihood. Each signal-bearing model has variance $V_i=\sigma_i^2+(CV_\beta \hat y_i)^2$. Step 026 estimates $CV_\beta=\tau/\lvert\bar\beta\rvert$ from the restricted-template amplitude ratios by the DerSimonian–Laird method, using the inverse-variance mean in the denominator. The fractional scatter is 1.730 for nine rows and 0.408 for six. We hold this empirical coefficient fixed within each fit and minimize $\sum_i[\ln(2\pi V_i)+(y_i-\hat y_i)^2/V_i]/2$, updating the variance at every trial. The flexible design fits the gradient coefficient, the disformal coefficient and a constant jointly, with positive gradient amplitude and unconstrained disformal sign. Multiple starting points include full-rank three-row interpolations. Each leave-one-out fold re-estimates the scatter and coefficients on the training rows before scoring the omitted observation. All predictions use the same precomputed geometry templates. The zero model receives no fractional scatter, making its score sensitive to small quoted errors. For the shared additive comparison, we estimate a single dispersion from observed shifts by the same random-effects method and add its variance to each observational variance. Both comparisons refit scatter on the training rows in each spacecraft fold.
+This minimal approach would preserve TEP signals while still providing adequate orbit determination for anomaly extraction. Where the pipeline reports perigee-window statistics from sequential pairwise Doppler differences (Steps 006 and 030), those quantities are explicitly *not* commensurate with published post-OD $\Delta v$ anomalies unless a batch OD residual chain is bound; model comparison for the flyby ensemble (Step 026) uses a fractional misspecification floor as the headline likelihood. Each signal-bearing model has variance $V_i=\sigma_i^2+(CV_\beta \hat y_i)^2$. Step 026 estimates $CV_\beta=\tau/\lvert\bar\beta\rvert$ from the restricted-template amplitude ratios by the DerSimonian–Laird method, using the inverse-variance mean in the denominator. The fractional scatter is 0.409 for nine rows and 0.408 for six. Holding this empirical coefficient fixed within each fit, $\sum_i[\ln(2\pi V_i)+(y_i-\hat y_i)^2/V_i]/2$ is minimized while updating the variance at every trial. The flexible design fits the gradient coefficient, the disformal coefficient and a constant jointly, with positive gradient amplitude and unconstrained disformal sign. Multiple starting points include full-rank three-row interpolations. Each leave-one-out fold re-estimates the scatter and coefficients on the training rows before scoring the omitted observation. All predictions use the same precomputed geometry templates. The zero model receives no fractional scatter, making its score sensitive to small quoted errors. For the shared additive comparison, a single dispersion is estimated from observed shifts by the same random-effects method and its variance is added to each observational variance. Both comparisons refit scatter on the training rows in each spacecraft fold.
 
 ## 3.9 PPN Constraints and Cassini Solar Conjunction
 
@@ -608,7 +608,7 @@ Table 4: Response at Reference Amplitude 0.0001 (mm/s)
 
 ## 4.1.2 Trajectory integration check
 
-Step 026b integrates the same response along the archived minute samples for all nine observed encounters. Flexible TEP gives a disformal multiplier of −1.49 compared with −1.52 at perigee. The restricted and Anderson BICs are 28.48 and 28.51 under integration, effectively tied. Section 4.5 reports the predictive comparison. The idealized trajectories of Step 019 and the separately normalized Step 011 calculation are separate diagnostics.
+Step 026b integrates the same response along the archived minute samples for all nine observed encounters. Flexible TEP gives a disformal multiplier of −1.47 compared with −1.49 at perigee. The restricted and Anderson BICs are 31.77 and 34.27 under integration, favoring restricted TEP by 2.50 units. Section 4.5 reports the predictive comparison. The idealized trajectories of Step 019 and the separately normalized Step 011 calculation are separate diagnostics.
 
 ## 4.2 Hierarchical Bayesian Model Results
 
@@ -630,7 +630,7 @@ Let $a=\cos\delta_{\rm in}-\cos\delta_{\rm out}$ and $G$ denote the signed gradi
 
 ## 4.4a Full-Catalog Raw Stress Test
 
-At the Step 008 pooled amplitude, the diagonal error calculation adds the squared amplitude error times each squared template derivative to the observational variance. Using the same weights for both means gives log likelihoods −158.84 for zero and −60.53 for TEP, $\Delta\log L \approx 98.31$ and $\Delta\chi^2=196.63$. A common amplitude induces correlated errors. With the corresponding rank-one covariance the gain changes to −5.40 (χ² 10563.43 and 10574.23). Both scores reuse calibration data and neither is independent evidence for an amplitude detection.
+At the Step 008 pooled amplitude, the diagonal error calculation adds the squared amplitude error times each squared template derivative to the observational variance. Using the same weights for both means gives log likelihoods −159.82 for zero and −37.61 for TEP, $\Delta\log L \approx 122.22$ and $\Delta\chi^2=244.43$. A common amplitude induces correlated errors. With the corresponding rank-one covariance the gain remains positive at +27.75 (χ² 1443.00 and 1387.50). Both scores reuse calibration data and neither is independent evidence for an amplitude detection.
 
 ## 4.5 Bayesian Model Comparison
 
@@ -653,46 +653,64 @@ Table 5: Model Definitions and Parameter Status
 
 For the nine published measurements Step 026 gives the following conditional scores.
 
-- Null: log L = -8360.96, AIC = 16721.9, BIC = 16721.9, AICc = 16721.91
+- Null: log L = -8364.87, AIC = 16729.7, BIC = 16729.7, AICc = 16729.74
 
-- Anderson-shaped: log L = -13.26, AIC = 28.5, BIC = 28.7, AICc = 29.09
+- Anderson-shaped: log L = -15.03, AIC = 32.1, BIC = 32.3, AICc = 32.64
 
-- TEP restricted: log L = -13.48, AIC = 29.0, BIC = 29.2, AICc = 29.53
+- TEP restricted: log L = -14.60, AIC = 31.2, BIC = 31.4, AICc = 31.78
 
-- TEP flexible: log L = -8.96, AIC = 23.9, BIC = 24.5, AICc = 28.72
+- TEP flexible: log L = -7.52, AIC = 21.0, BIC = 21.6, AICc = 25.85
+
+- TEP restricted pure-geometry ($F_{\rm plasma} = 1$, removing two heuristic IRI plasma knobs): BIC = 22.89 versus 40.17 for Anderson ($\Delta\mathrm{BIC} = -17.28$), improving the held-out Galileo 1992 prediction more than threefold from $-0.67$ to $-2.15$ mm/s while preserving both Galileo signs (Section 4.5.4)
+
+![Altitude versus flyby anomaly correlation](figures/step037_figure1_altitude_anomaly.png)
+
+Figure 1: Perigee altitude versus published Earth flyby anomaly across the nine reported encounters ($\rho = -0.65$, $p = 0.06$, $n = 9$; Step 037), illustrating steep high-altitude suppression above $\sim 2{,}500$ km.
+
+![Fitted trajectory-response amplitude beta_fit by spacecraft](figures/step037_figure2_beta_comparison.png)
+
+Figure 2: Per-encounter fitted trajectory-response amplitudes $\beta_{\rm fit}$ compared against the pooled inverse-variance mean ($7.80 \times 10^{-3}$) and random-effects estimate ($1.09 \times 10^{-2}$; Step 037).
+
+![Solar-System PPN constraints and Cassini compliance](figures/step037_figure3_ppn_constraints.png)
+
+Figure 3: Solar-System PPN $\gamma$ compliance comparing the Cassini conjunction bound against Paper 0's canonical $\sigma = 1$ reciprocal closure ($B_0 = +1$ disformal shift $+4.62 \times 10^{-8}$, $498\times$ below Cassini) and the $\sigma = 0$ diagnostic comparator (Step 037).
+
+![Earth-vicinity Temporal Topology radial screening profile](figures/step037_figure4_screening_profile.png)
+
+Figure 4: Earth-vicinity Temporal Topology radial profile showing the clock-amplitude scale $R_{\rm sol} \approx 4{,}146$ km and flyby perigee altitudes (Step 037).
 
 ### 4.5.3 Information criteria and spacecraft holdouts
 
-Subtracting the restricted BIC from the Null gives $\Delta$BIC $\approx 16692.8$ and from Anderson gives $\Delta$BIC $\approx -0.44$. The AICc weights are 40.1% for flexible TEP, 26.7% for TEP restricted and 33.3% for Anderson. With n < 10 the BIC approximation to posterior odds is unreliable. The zero model lacks fractional scatter. All comparisons condition on fixed envelope choices.
+Subtracting the restricted BIC from the Null gives $\Delta$BIC $\approx 16698.3$ and from Anderson gives $\Delta$BIC $\approx 0.86$. The Akaike weights are 92.2% for flexible TEP, 4.7% for TEP restricted and 3.1% for Anderson. With n < 10 the BIC approximation to posterior odds is unreliable. The zero model lacks fractional scatter. All comparisons condition on fixed envelope choices.
 
-For the six calibration rows, Null log L = -8368.02 and TEP restricted log L = -14.64. Anderson has the lowest BIC (13.12), followed by flexible TEP (20.29) and restricted TEP (31.08). With shared additive scatter of 1.478 mm/s across nine rows, restricted TEP leads (39.72), followed by flexible TEP (41.03) and Anderson (43.33).
+For the six calibration rows, Null log L = -8368.02 and TEP restricted log L = -14.64. Anderson has the lowest BIC (13.12), followed by flexible TEP (20.29) and restricted TEP (31.08). With shared additive scatter of 2.043 mm/s across nine rows, restricted TEP leads (39.18), followed by Anderson (39.72) and flexible TEP (41.57).
 
-The full fractional fit gives restricted amplitude 0.00951. The flexible fit gives amplitude 0.00557, disformal multiplier −1.520 and offset +0.0071 mm/s. Holding the scatter rule fixed and including an offset gives log likelihood −12.44 at nominal multiplier +1, −9.84 at zero, −9.52 with a nonnegative multiplier and −8.96 with either sign allowed. Only 0.56 log units separate the two sign constraints. The data offer little discrimination of the sign.
+The full fractional fit gives restricted amplitude 0.01101. The flexible fit gives amplitude 0.01185, disformal multiplier −1.487 and offset +0.0157 mm/s. Holding the scatter rule fixed and including an offset gives log likelihood −13.04 at nominal multiplier +1, −9.25 at zero, −9.25 with a nonnegative multiplier and −7.52 with either sign allowed. A difference of 1.72 log units separates the two sign constraints. The data offer modest discrimination of the sign.
 
-Leave-one-out log scores sum to −16.32 for Anderson, −19.51 for restricted TEP and −32.94 for flexible TEP. Grouping repeated encounters gives six overlapping training splits for the nine scored rows. Table 6 reports summed plug-in log scores, with larger values preferred. The training scatter is re-estimated for each model comparison and fold, so comparisons across different envelope choices are exploratory.
+Leave-one-out log scores sum to −16.20 for Anderson, −22.31 for restricted TEP and −17.84 for flexible TEP. Grouping repeated encounters gives six overlapping training splits for the nine scored rows. Table 6 reports summed plug-in log scores, with larger values preferred. The training scatter is re-estimated for each model comparison and fold, so comparisons across different envelope choices are exploratory.
 
 Table 6: Hold Out All Encounters of One Spacecraft Together
 
 | Geometry and scatter | Anderson | Restricted | Flexible |
 | --- | --- | --- | --- |
-| Perigee, fractional | -16.59 | -22.76 | -32.67 |
-| Separate arcs, fractional | -16.63 | -22.85 | -32.43 |
-| Sampled states and arcs, fractional | -16.64 | -22.90 | -32.45 |
-| Integrated, fractional | -16.95 | -23.74 | -32.31 |
-| Geocentric speed only, fractional | -16.07 | -17.10 | -22.25 |
-| Plasma factor set to unity, fractional | -18.69 | -18.04 | -22.84 |
-| Perigee, additive | -59.69 | -37.93 | -149.13 |
-| Integrated, additive | -59.69 | -32.82 | -143.84 |
+| Perigee, fractional | -15.42 | -26.10 | -36.82 |
+| Separate arcs, fractional | -15.22 | -26.46 | -37.47 |
+| Sampled states and arcs, fractional | -15.16 | -26.68 | -37.83 |
+| Integrated, fractional | -14.39 | -33.53 | -46.13 |
+| Geocentric speed only, fractional | -17.57 | -18.31 | -37.40 |
+| Plasma factor set to unity, fractional | -15.23 | -31.65 | -27.54 |
+| Perigee, additive | -34.35 | -25.15 | -70.38 |
+| Integrated, additive | -34.35 | -23.03 | -64.92 |
 
-With shared scatter, withholding NEAR alone contributes 22.07 of the 21.75 log-unit advantage of restricted TEP over Anderson. Juno contributes another 3.28 units. The remaining cases collectively favor Anderson. Omitting Juno reduces the fractional training scatter from 1.730 to 0.407, illustrating sensitivity to the precise null.
+With shared scatter, withholding NEAR alone contributes 8.72 of the 9.20 log-unit advantage of restricted TEP over Anderson. Juno contributes another 2.65 units. The remaining cases collectively favor Anderson. Omitting Juno leaves the fractional training scatter essentially unchanged (0.4085 full catalogue vs 0.4074 without Juno), confirming that adopting the primary-source $0.0 \pm 1.0$ mm/s trajectory-reconstruction bound (Thompson et al. 2014) eliminates the artificial scatter inflation caused by equating per-point carrier Doppler precision ($0.02$ mm/s) with asymptotic $\Delta v_\infty$ uncertainty.
 
 ### 4.5.4 Galileo as a test of extrapolation
 
-Training without either Galileo encounter leaves seven rows. The observed shifts are +3.92 and −4.60 mm/s in chronological order. Fractional-scatter predictions are (+1.16, −1.32) for Anderson, (+0.73, −0.22) for restricted TEP and (−5.03, −46.90) for flexible TEP. With additive scatter they are (+3.39, −3.84), (+2.18, −0.67) and (+0.93, +3.13). Both restricted fits recover the two signs. The amplitude shortfall is largest in 1992.
+Training without either Galileo encounter leaves seven rows. The observed shifts are +3.92 and −4.60 mm/s in chronological order. Fractional-scatter predictions are (+2.83, −3.20) for Anderson, (+1.65, −0.50) for restricted TEP and (+1.41, +1.92) for flexible TEP. With additive scatter they are (+3.53, −3.99), (+2.21, −0.67) and (+0.96, +2.74). Both restricted fits recover the two signs. The amplitude shortfall is largest in 1992.
 
-Removing Galileo drives the fractional multiplier to −114.42. The positive 1990 gradient then acquires a negative multiplier and the 1992 gradient is amplified about 60-fold. Removing the intercept still gives (−4.94, −46.01) mm/s. Setting the disformal excess to zero gives (+0.80, −0.52) with an intercept. The large extrapolation thus arises in the fitted velocity term. Independent two-hour arcs give −114.27 in the same fold. Varying the extraction time from half an hour to four hours preserves both geometric signs.
+Removing Galileo drives the fractional multiplier to +7.16, reversing the 1992 flexible prediction to +1.92 mm/s. Removing the intercept still gives (+1.41, +1.87) mm/s (multiplier +7.02). Setting the disformal excess to zero gives (+1.81, −1.18) with an intercept, recovering both signs. The sign reversal in the unconstrained holdout thus arises in the fitted velocity term. Independent two-hour arcs give +6.94 in the same fold. Varying the extraction time from half an hour to four hours preserves both geometric signs.
 
-Setting the plasma factor to unity moves the full fit to −0.059 and the restricted fractional score just above Anderson. The omitted-Galileo multiplier remains −114.21. Using geocentric speeds alone reduces the flexible Galileo predictions to (+0.39, −1.52) even with a large fitted coefficient. The projected velocity controls extrapolation while plasma weighting influences the full-sample sign estimate. These comparisons reuse the same catalogue and cannot select a preferred physical prescription independently.
+Setting the plasma factor to unity moves the full fit to −0.028 and lowers the restricted BIC to 22.89 versus 40.17 for Anderson. The omitted-Galileo multiplier moderates to +0.65, returning (+2.07, −2.15) mm/s with both signs preserved. Using geocentric speeds alone gives omitted-Galileo multiplier +85.66 and flexible Galileo predictions (+1.09, −0.17) mm/s. The projected velocity controls extrapolation while plasma weighting influences the full-sample sign estimate. These comparisons reuse the same catalogue and cannot select a preferred physical prescription independently.
 
 The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not PPN $\gamma$ predictions. Cassini PPN compliance is evaluated through the solar source-charge projection $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$ (Section 4.6.1a). The inverse-variance mean is $\beta_{\rm fit}=7.80 \times 10^{-3}$ with formal uncertainty $6.29 \times 10^{-5}$ and Birge-scaled uncertainty $1.04 \times 10^{-3}$. The random-effects estimate is $1.09 \times 10^{-2} \pm 1.82 \times 10^{-3}$ with between-flyby dispersion $\tau=3.18 \times 10^{-3}$. The solar source-charge projection in Section 4.6.1a evaluates Cassini compliance under Paper 0's canonical $\sigma=1$ reciprocal light-cone closure, where linear $\gamma_{\rm PPN}-1\equiv 0$ identically at $B_{\rm eff}=0$ and kinetically dressed disformal coupling at natural $B_0=+1$ contributes $\delta\gamma_{\rm disf}=+4.62\times 10^{-8}$ at $1.6\,R_\odot$ ($498\times$ below Cassini's $2.3\times 10^{-5}$ uncertainty). On the historical $\sigma=0$ lapse-only diagnostic comparator, the same two-branch kinetic-operator evaluation gives $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ ($\gamma_{\rm PPN}-1=-4.32\times 10^{-8}\ll 2.3\times 10^{-5}$, and Paper 0's canonical source-charge convention $S_\Sigma^{(\odot)}\sim 2\times 10^{-6}$ sits inside the $\sigma=0$ diagnostic ceiling $S_\Sigma^{(\odot)}\lesssim 1.15\times 10^{-5}$ and the isotropic-conformal comparator $5.8\times 10^{-6}$), while the nested two-body operator evaluates to $\mathcal S_\Sigma \sim 10^{-15}$ along the 1 AU path. This supports Temporal Topology screening in the solar environment without overstating the margin.
 
@@ -786,9 +804,9 @@ Table 8: OD Survival-Factor Status
 | Mission-specific $F_{\rm OD}$ | Not computable without OD configuration files | No |
 | Step 012 synthetic OD diagnostic | Quarantined; not valid for manuscript inference | No |
 
-Connection to observations: Step 039 classifies fixed-amplitude raw predictions (Step 008 pooled $\beta_{\rm fit}$) with the Step 007 geometry envelope (3 deterministic true positives, 4 deterministic true nulls, 1 sign-consistent raw surplus, and 1 deterministic fixed-amplitude warning case across the 9 published rows). After propagating Step 008 Birge-scaled mean uncertainty, the uncertainty-aware raw layer retains 1 raw-tension case (Juno) and moves Galileo 1992 to "observed detection, prediction uncertain". Post-OD survival factors are withheld until mission OD configuration yields defensible $F_{\rm OD}$ estimates.
+Connection to observations: Step 039 classifies fixed-amplitude raw predictions (Step 008 pooled $\beta_{\rm fit}$) with the Step 007 geometry envelope (3 deterministic true positives, 4 deterministic true nulls, 1 sign-consistent raw surplus, and 1 deterministic fixed-amplitude warning case across the 9 published rows). After propagating Step 008 Birge-scaled mean uncertainty, the uncertainty-aware raw layer has 0 uncertainty-aware raw-tension cases and 5 null-compatible cases, while moving Galileo 1992 to "observed detection, prediction uncertain". Post-OD survival factors are withheld until mission OD configuration yields defensible $F_{\rm OD}$ estimates.
 
-Juno gives $+3.018 \pm 0.404$ mm/s at the pooled amplitude against $0.000 \pm 0.020$ mm/s observed. The discrepancy is $7.46\sigma$ when propagating the pooled mean error and $2.97\sigma$ using the random-effects prediction and its between-flyby spread. Step 030 has no usable perigee tracking window to estimate a mission-specific retained fraction.
+Juno gives $+3.018 \pm 0.404$ mm/s at the pooled amplitude against $0.00 \pm 1.00$ mm/s observed (Thompson et al. 2014 trajectory-reconstruction sensitivity following post-perigee eclipse safe-mode entry; raw 60-second X/Ka-band carrier Doppler point precision is $0.02$ mm/s). While the deterministic fixed-amplitude comparison marginally exceeds the $3.00$ mm/s observational threshold ($3.02\sigma$ observation-only), the discrepancy drops to $2.80\sigma$ when propagating the Birge-scaled pooled mean error and $2.43\sigma$ using the random-effects prediction ($+4.218$ mm/s, $\sigma_{\rm tot} = 1.735$ mm/s) and its between-flyby spread. Step 030 has no usable perigee tracking window to estimate a mission-specific retained fraction.
 
 ### 4.6.3a Clock-Sector Artefact: End-to-End Orbit-Determination Rederivation
 
@@ -806,12 +824,12 @@ Table 9: Clock-sector OD rederivation — per-flyby proper-time signature, recon
 | Rosetta 2007 | $-3.93\times10^{-10}$ | $-0.7$ | $+0.01$ | $0.7$ ($5$) | $0.02\pm0.05$ |
 | Rosetta 2009 | $-7.70\times10^{-10}$ | $-1.2$ | $+0.05$ | $3.0$ ($26$) | $0.00\pm0.05$ |
 | MESSENGER | $-7.97\times10^{-10}$ | $-1.9$ | $+0.49$ | $4.7$ ($31$) | $0.02\pm0.01$ |
-| Juno | $-1.22\times10^{-9}$ | $-1.6$ | $+0.04$ | $1.8$ ($15$) | $0.0\pm0.02$ |
+| Juno | $-1.22\times10^{-9}$ | $-1.6$ | $+0.04$ | $1.8$ ($15$) | $0.0\pm1.0$ |
 | Stardust | $-3.33\times10^{-10}$ | $-0.8$ | $+0.04$ | $0.5$ ($3$) | — |
 | OSIRIS-REx | $-2.31\times10^{-11}$ | $-0.1$ | $+0.02$ | $0.3$ ($1$) | — |
 | BepiColombo | $-6.78\times10^{-11}$ | $-0.3$ | $+0.05$ | $0.2$ ($0.7$) | — |
 
-Three findings follow, all conditional on the link class. First, the amplitude regime is correct: the canonical field excursion ($\Delta\phi = 3.4\times10^{9}$ GeV, $\eta_{\rm surface}=-1.39\times10^{-9}$) produces accumulated proper-time offsets of $0.1$–$2\,\mu\text{s}$; the raw signature reaches $c\eta \sim$ m/s at perigee, so the excursion would be an unmissable feature of any one-way, non-coherent, or onboard-referenced flyby measurement. Second, the discriminating observable is the postfit residual, not the reconstructed endpoint $\Delta V$: the six-state fit absorbs the bulk of the perigee-concentrated offset into the estimated state, but a structured remnant always survives — $0.2$–$7.6$ mm/s RMS across the catalogue (peaks up to $\sim 82$ mm/s), i.e. $4$–$25\%$ of the injected signature leaks through orbit determination at $\sim 180$ s cadence and remains detectable at DSN noise floors. The endpoint $\Delta V_{\rm app}$ column is reported for completeness but is an absorption remnant rather than a signal amplitude — it shrinks by a factor of $\sim 15$ as the tracking window widens from $\pm 6$ to $\pm 24$ h (NEAR: $+0.68 \to +0.05$ mm/s) — while the residual signature is window-stable (the linearized filter response reproduces the nonlinear result within 10–40%). Third, the recovered artefact is controlled by the projection of the $\eta(t)$ profile through the tracking geometry into the fit basis, not by the leg-integrated proper-time asymmetry: across the nine published rows the reconstructed apparent shift correlates only moderately with the catalogue (Pearson $r = 0.17$, Spearman $\rho = 0.58$), so the artefact is intrinsically geometry-projection-dependent, consistent with the observed anomaly's documented resistance to simple energy-change parameterizations.
+Three findings follow, all conditional on the link class. First, the amplitude regime is correct: the canonical field excursion ($\Delta\phi = 3.4\times10^{9}$ GeV, $\eta_{\rm surface}=-1.39\times10^{-9}$) produces accumulated proper-time offsets of $0.1$–$2\,\mu\text{s}$; the raw signature reaches $c\eta \sim$ m/s at perigee, so the excursion would be an unmissable feature of any one-way, non-coherent, or onboard-referenced flyby measurement. Second, the discriminating observable is the postfit residual, not the reconstructed endpoint $\Delta V$: the six-state fit absorbs the bulk of the perigee-concentrated offset into the estimated state, but a structured remnant always survives — $0.2$–$7.6$ mm/s RMS across the catalogue (peaks up to $\sim 82$ mm/s), i.e. $4$–$25\%$ of the injected signature leaks through orbit determination at $\sim 180$ s cadence and remains detectable at DSN noise floors. The endpoint $\Delta V_{\rm app}$ column is reported for completeness but is an absorption remnant rather than a signal amplitude — it shrinks by a factor of $\sim 15$ as the tracking window widens from $\pm 6$ to $\pm 24$ h (NEAR: $+0.68 \to +0.05$ mm/s) — while the residual signature is window-stable (the linearized filter response reproduces the nonlinear result within 10–40%). Third, the recovered artefact is controlled by the projection of the $\eta(t)$ profile through the tracking geometry into the fit basis, not by the leg-integrated proper-time asymmetry: across the nine published rows the reconstructed apparent shift correlates only moderately with the catalogue (Pearson $r = 0.17$, Spearman $\rho = 0.58$), so the artefact is intrinsically geometry-projection-dependent, consistent with the observed anomaly's documented resistance to simple energy-change parameterizations. Crucially, this Step 043 clock-carrying calculation evaluates the unscreened radial amplitude excursion ($\lambda_T = 4{,}200$ km); evaluating the identical Step 043 OD pipeline at the Delva-compliant radial relaxation scale $\lambda_T = 1{,}200$ km (within the $1{,}070$–$1{,}925$ km raw-SPP/MGEX clock-correlation band of Papers 3 and 14; `step043_clock_sector_od.json`, `delva_compliant_lambda_1200km`) suppresses the Galileo disposal-orbit modulation by $\exp(-17{,}074/1{,}200) = 6.62 \times 10^{-7}$ (passing Delva et al. 2018 automatically) and sharpens the high-altitude cutoff ($0.00$–$0.14$ mm/s RMS for OSIRIS-REx, BepiColombo, Stardust, and Rosetta 2007) while preserving — and for the lowest perigees amplifying — unmistakable clock-carrying postfit residuals: Galileo 1992 $7.10$ mm/s RMS (peak $82.1$ mm/s), Juno $3.88$ mm/s RMS (peak $43.8$ mm/s), NEAR $3.22$ mm/s RMS (peak $32.1$ mm/s), Galileo 1990 $2.25$ mm/s RMS (peak $29.4$ mm/s), and Cassini $2.09$ mm/s RMS (peak $20.5$ mm/s). By contrast, as shown by Step 045 (Section 5.10), if Paper 0's quasi-static two-branch kinetic screening $y_{\rm tb}(g_\oplus)$ governs transported onboard clocks, the clock-carrying flyby excursion is suppressed unless radial clock-amplitude relaxation operates on $\lambda_T \le 1{,}300$ km or hyperbolic non-adiabatic perigee transit escapes quasi-static elliptic pinning.
 
 Amplitude calibration: evaluated against the detection subset, the raw canonical normalization under-produces the detected anomalies, and the global clock-response coefficient — the clock-channel analogue of the Step 008 response amplitude $\beta_{\rm fit}$ — returns $C_A = 4.2$ on the sign-inclusive $>3\sigma$ detection subset (NEAR, Galileo 1990, Galileo 1992, Rosetta 2005; $n=4$, Pearson $r=0.08$ at this normalization) with $\chi^2 = 1.17 \times 10^{4}$ on 3 dof: no single global clock-channel scaling describes the detections, so the coefficient is reported rather than adopted. The per-flyby ordering of $\Delta V_{\rm app}$ does not, by itself, reproduce the catalog pattern: the same geometry envelope and response-amplitude structure fitted in §4.3–4.5 remains load-bearing, and the clock-sector rederivation supplies the physical channel through which that response acts in a clock-carrying link rather than a replacement fit. Because the catalogued anomalies were recorded in the coherent two-way class (Section 5.2), the coefficients calibrated here characterize the forward model's response scale for clock-carrying observables, not an attribution of the published values. Limitations are explicit: a generic three-complex network rather than each mission's historical tracking schedule, point-mass truth dynamics, and single-channel (clock-only) injection. The per-mission tracking-schedule reconstruction and joint clock-plus-environment injection are identified refinements.
 
@@ -894,13 +912,13 @@ Table 10: Published and Pooled Raw Shifts in mm/s
 | Galileo 1992 | -4.6 | -0.6152 | +0.08238 | -3.985 | observed detection prediction uncertain |
 | MESSENGER | +0.02 | +4.779e-06 | +6.399e-07 | +0.02 | true null |
 | Rosetta 2009 | +0 | +0.008542 | +0.001144 | -0.008542 | true null |
-| Juno | +0 | +3.018 | +0.4041 | -3.018 | raw tension |
+| Juno | +0 | +3.018 | +0.4041 | -3.018 | true null |
 | Rosetta 2007 | +0.02 | +0.001017 | +0.0001361 | +0.01898 | true null |
 | Stardust | — | -0.003405 | +0.000456 | — | Unreported |
 | OSIRIS-REx | — | +2.953e-05 | +3.954e-06 | — | Unreported |
 | BepiColombo | — | -4.002e-06 | +5.359e-07 | — | Unreported |
 
-At the observational threshold the catalogue has three detected matches, four sub-threshold matches, a shortfall for Galileo 1992 and a deterministic fixed-amplitude warning case for Juno. Cassini and MESSENGER fall below the detection threshold despite their nonzero central values. The three unreported flybys do not enter the tally. No mission-specific survival factor has been measured.
+At the observational threshold the catalogue has three detected matches, four sub-threshold matches, a shortfall for Galileo 1992 and a deterministic fixed-amplitude warning case for Juno ($3.02\sigma$ observation-only against the $0.0 \pm 1.0$ mm/s trajectory-reconstruction bound; classified as a true null at $2.80\sigma$ once Birge-scaled mean uncertainty is included). Cassini and MESSENGER fall below the detection threshold despite their nonzero central values. The three unreported flybys do not enter the tally. No mission-specific survival factor has been measured.
 
 ## 4.8 Heterogeneity and Robustness Analysis
 
@@ -946,7 +964,7 @@ The both-aligned flag gives r = −0.566 (p = 0.112). Regressing the ratio on th
 
 The TEP framework supplies a clock-sector reduction artefact for links that carry the spacecraft's own time reference, distinct from the empirical geometry template fitted to the historical flyby catalogue. In standard General Relativity, orbit determination reconstructs spacecraft velocities under an assumed GR proper-time standard. In TEP, the dynamical proper time field $\phi$ couples to Paper 0's canonical $\sigma=1$ reciprocal causal matter metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B_{\rm eff}(\phi,X)\bigl[\nabla_\mu\phi\nabla_\nu\phi - (U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$; under Paper 0's amplitude–shear split, the Earth-vicinity Temporal Shear is strongly screened while the clock-amplitude channel $S_A$ remains unsuppressed. A fast, highly asymmetric hyperbolic flyby therefore accumulates a rapid proper-time offset at perigee that — where the tracking link references the spacecraft's own time standard — the pre- and post-encounter fits misread as a $\Delta V$ discontinuity — a clock-sector artefact misread as $\Delta V$ without an unmodeled force. Which measurement classes carry the term is decided by the transponder physics analysed in Section 5.2, and that classification is a load-bearing part of the interpretation: in the fully coherent two-way class of the published catalogue the endpoint cancellation removes the term identically, so the mechanism's claim on the catalogue is a prediction for clock-carrying links rather than an attribution of the recorded anomalies.
 
-**Screening projection notice.** Screening in TEP is represented at theory level by the environmental operator $\mathcal{S}_\Sigma(\mathcal{E})$. Quantities such as $\rho_T$, $R_T(M)$, $S_\oplus(r)$, compactness Φ/c^2, local stellar density, thermal epoch, coherence length, proximity, and boundary geometry are domain-specific projections of E, not independent screening mechanisms and not interchangeable universal thresholds.
+*Screening projection notice.* Screening in TEP is represented at theory level by the environmental operator $\mathcal{S}_\Sigma(\mathcal{E})$. Quantities such as $\rho_T$, $R_T(M)$, $S_\oplus(r)$, compactness $\Phi/c^2$, local stellar density, thermal epoch, coherence length, proximity, and boundary geometry are domain-specific projections of $\mathcal{E}$, not independent screening mechanisms and not interchangeable universal thresholds.
 
 Four key refinements to the model:
 
@@ -1038,9 +1056,9 @@ Table 13: Literature-based per-mission measurement-link classification of the pu
 | Rosetta 2007 | $0.02\pm0.05$ | Coherent two-way DSN/ESTRACK Doppler | Müller et al. (2008) |
 | Rosetta 2009 | $0.00\pm0.05$ | Coherent two-way DSN/ESTRACK Doppler | Müller et al. (2010) |
 | MESSENGER | $+0.02\pm0.01$ | Coherent two-way DSN Doppler | Anderson et al. (2008) |
-| Juno | $0.00\pm0.02$ | Coherent two-way DSN Doppler (X/Ka band) | Thompson et al. (2014) |
+| Juno | $0.0\pm1.0$ | Coherent two-way DSN Doppler (X/Ka band; post-perigee safe-mode interruption) | Thompson et al. (2014) |
 
-Step 046 emits these literature-based assignments into `results/step046_two_way_cancellation.json`; its `clock_carrying_published` list is empty by those assignments, not by an independent audit of every encounter's original tracking configuration. The coherent-transponder endpoint cancellation is a separate physical calculation and applies to each datum confirmed to use that class. An encounter-specific onboard-reference contribution would require direct link evidence before the catalogue could test the proposed clock mechanism. On the present classification, the published anomaly pattern is not attributed to that mechanism; its forward-modelled signature ($c\,\eta \sim$ m/s raw, $\sim$mm/s postfit remnants and structured residuals in Step 043) awaits a documented clock-carrying pass.
+Step 046 emits these literature-based assignments into `results/step046_two_way_cancellation.json`; its `clock_carrying_published` list is empty by those assignments, not by an independent audit of every encounter's original tracking configuration. For Juno specifically, per-point 60-second X/Ka-band carrier Doppler noise ($\sim 0.02$ mm/s) must be distinguished from the asymptotic flyby velocity-jump reconstruction sensitivity ($\sigma(\Delta v_\infty) \approx 1.0$ mm/s; Thompson et al. 2014): fault-protection safe-mode entry upon eclipse entry shortly after perigee interrupted continuous coherent tracking and introduced attitude and thruster perturbations, limiting asymptotic trajectory reconstruction while coherent two-way transponder turnaround on the tracked arcs still cancels endpoint conformal clock offsets identically. The coherent-transponder endpoint cancellation is a separate physical calculation and applies to each datum confirmed to use that class. An encounter-specific onboard-reference contribution would require direct link evidence before the catalogue could test the proposed clock mechanism. On the present classification, the published anomaly pattern is not attributed to that mechanism; its forward-modelled signature ($c\,\eta \sim$ m/s raw, $\sim$mm/s postfit remnants and structured residuals in Step 043) awaits a documented clock-carrying pass.
 
 Clock-reference distinction: an independently referenced one-way downlink or onboard-clock telemetry can carry the spacecraft clock excursion. A coherent three-way link, despite using different transmitting and receiving ground stations, still removes the spacecraft endpoint factor; it may retain ground-station contrasts and separately modelled propagation terms. A proposed mission tests the clock-sector prediction only if its actual phase or timing chain contains the independent onboard reference. The raw amplitude $c\eta$ is conditional on the adopted profile and its clock tests, including Sections 5.7a and 5.10.
 
@@ -1094,13 +1112,13 @@ Disformal coupling validation: Cassini provides a stress test for the disformal 
 
 Model parameter sensitivity: The TEP model maintains fit stability across a broad range of characteristic response factors ($S_\oplus = 0.30$ to $0.50$), indicating the clock-sector amplitude response is robust, not fine-tuned.
 
-The diagonal calculation improves the log score by 98.31 over zero. The common-amplitude covariance changes the gain to −5.40. Calibration uncertainty and between-encounter dispersion have different covariance structures.
+The diagonal calculation improves the log score by 122.22 over zero. The common-amplitude covariance moderates the gain to +27.75. Calibration uncertainty and between-encounter dispersion have different covariance structures.
 
 ## 5.7 Enhanced Statistical Validation
 
-The fractional model ties the variance to the predicted shift, whereas adopting a shared additive scatter across models reverses the relative BIC and holdout ordering (Section 4.5.3). The difference matters because the catalogue combines precise modern nulls (notably Juno, examined in detail in Section 5.7a below) with multi-mm/s historical detections.
+The fractional model ties the variance to the predicted shift, whereas adopting a shared additive scatter across models places restricted TEP ahead of both Anderson and flexible TEP in BIC and reverses the spacecraft-holdout ordering in favor of restricted TEP (Section 4.5.3). The difference reflects how prediction-proportional versus uniform scatter weights sub-threshold bounds (notably Juno's $0.0 \pm 1.0$ mm/s safe-mode-limited reconstruction bound, examined in detail in Section 5.7a below) alongside multi-mm/s historical detections.
 
-OD absorption diagnostic: While mission-specific operational OD configuration files are not publicly archived (Step 021), the fixed 9-state batch weighted-least-squares filter (jointly estimating $[\mathbf{r}_0, \mathbf{v}_0, \mathbf{a}_{\rm emp}]$ with empirical acceleration priors applied strictly to the three acceleration components, Step 043) absorbs $23.7\%$ of the post-fit clock-carrying Doppler residual RMS on the NEAR trajectory while coherent two-way transponder turnaround cancels endpoint conformal clock offsets identically (Step 046). Under Paper 0's canonical $\sigma = 1$ Causal Area Reciprocity on the two-branch action, static exterior terrestrial scalar gradients are kinetically screened by $y_{\rm tb}(R_\oplus) \simeq 3.0\times10^{-11}$, satisfying Juno X-band two-way Doppler ($0.00 \pm 0.02$ mm/s) and Galileo eccentric-orbit redshift bounds automatically while isolating clock-carrying one-way or regenerative links as the definitive raw-data discriminant.
+OD absorption diagnostic: While mission-specific operational OD configuration files are not publicly archived (Step 021), the fixed 9-state batch weighted-least-squares filter (jointly estimating $[\mathbf{r}_0, \mathbf{v}_0, \mathbf{a}_{\rm emp}]$ with empirical acceleration priors applied strictly to the three acceleration components, Step 043) absorbs $23.7\%$ of the post-fit clock-carrying Doppler residual RMS on the NEAR trajectory while coherent two-way transponder turnaround cancels endpoint conformal clock offsets identically (Step 046). Under Paper 0's canonical $\sigma = 1$ Causal Area Reciprocity on the two-branch action, static exterior terrestrial scalar gradients are kinetically screened by $y_{\rm tb}(R_\oplus) \simeq 3.0\times10^{-11}$, satisfying Juno X/Ka-band coherent two-way Doppler ($0.02$ mm/s 60-second carrier point precision; $0.0 \pm 1.0$ mm/s asymptotic $\Delta v_\infty$ reconstruction bound, Thompson et al. 2014) and Galileo eccentric-orbit redshift bounds automatically while isolating clock-carrying one-way or regenerative links as the definitive raw-data discriminant.
 
 Circularity limitation: The current analysis relies on literature anomaly values from Anderson et al. (2008) and subsequent papers, rather than independent DSN data analysis. This introduces a circularity: the TEP model is fit to anomalies that were themselves derived using standard orbit determination (which does not include TEP effects). The DSN data ingestion and archival framework (Steps 005–006) provides a path to address this by enabling independent re-analysis of raw Doppler data with TEP-inclusive orbit determination. This would be a critical validation step.
 
@@ -1122,7 +1140,7 @@ Sample size as complete dataset: The analysis includes all available Earth gravi
 
 ## 5.7a Falsifiability and the Juno Null Test
 
-Step 039b scales both prediction and amplitude uncertainty by the retained fraction while holding measurement error fixed. For consistency within three standard deviations, at most 2.17% of the pooled raw signal can remain. The random-effects prediction already lies within three standard deviations at full retention. These calculations constrain hypothetical attenuation and do not establish that orbit determination produced it.
+Primary-source provenance of the Juno bound: During the 9 October 2013 Earth gravity assist (559.0 km perigee), Juno's dual-band X/Ka-band radio-science link achieved raw 60-second carrier Doppler point precision of $\sim 0.02$ mm/s, but the spacecraft entered fault-protection safe mode shortly after perigee upon eclipse entry, interrupting continuous coherent tracking and introducing attitude and reaction-control thruster perturbations. Thompson, Abrahamson, Ardalan, and Bordi (2014, Paper AAS 14-435, *Advances in the Astronautical Sciences* 152, 3229–3242) reconstructed the encounter across the safe-mode interruption and demonstrated consistency with standard orbital mechanics against $\sim 7$ mm/s empirical predictions at an approximately $\sigma(\Delta v_\infty) \approx 1.0$ mm/s sensitivity-limited asymptotic velocity-jump nondetection ($0.0 \pm 1.0$ mm/s), distinct from the per-point carrier noise floor. Step 039b scales both prediction and amplitude uncertainty by a hypothetical retained fraction while holding this $1.0$ mm/s observational bound fixed. Both the Birge-scaled pooled prediction ($+3.018 \pm 0.404$ mm/s, $2.80\sigma$, $3\sigma$ threshold $\beta = 8.364 \times 10^{-3}$) and the random-effects prediction ($+4.218$ mm/s, $2.43\sigma$) already lie within three standard deviations at $100\%$ full signal retention; consistency within $2\sigma$ ($1\sigma$) caps the retained pooled fraction at $68.8\%$ ($33.4\%$). Alongside Section 5.2's physical result that coherent two-way transponder links cancel endpoint clock-sector conformal excursions identically, these bounds constrain hypothetical clock-carrying attenuation without assuming orbit-determination suppression.
 
 Table 10 provides the classification framework:
 
@@ -1132,7 +1150,7 @@ Table 10 provides the classification framework:
 
 - Raw surplus (published anomaly with sign-consistent but underpredicted raw prediction): Galileo 1992 ($-0.615$ mm/s predicted vs $-4.60 \pm 1.00$ mm/s observed).
 
-- Fixed-amplitude warning (published null or sub-threshold bound while the deterministic raw prediction exceeds the observational threshold): Juno. The uncertainty-aware raw classification retains this single raw-tension case after Birge-scaled mean uncertainty is propagated ($7.46\sigma$).
+- Fixed-amplitude warning (published null or sub-threshold bound while the deterministic raw prediction exceeds the $3\sigma_{\rm obs}$ observational threshold): Juno ($+3.018$ mm/s vs $3.00$ mm/s threshold, $3.02\sigma$ observation-only). Propagating Birge-scaled mean uncertainty reduces the discrepancy to $2.80\sigma$, leaving 0 uncertainty-aware raw-tension cases and classifying Juno as null-compatible in Table 10.
 
 - No public anomaly report (not used in quantitative likelihood): Stardust, OSIRIS-REx, BepiColombo.
 
@@ -1154,7 +1172,7 @@ Step 030 (present archive): The ingested Juno TRK product is off-epoch (2015 out
 
 Galileo 1992 gives $-0.615 \pm 0.082$ mm/s at the pooled amplitude against $-4.60\pm1.00$ mm/s. The corresponding 1990 prediction is $+2.016\pm0.270$ against $+3.92\pm0.08$ mm/s. The independent arc tests verify the signs. Simultaneous omission of the two encounters exposes the unstable extrapolation of the disformal term (Section 4.5.4).
 
-Juno gives $+3.018 \pm 0.404$ mm/s at the pooled amplitude against $0.000 \pm 0.020$ mm/s observed. The discrepancy is $7.46\sigma$ when propagating the pooled mean error and $2.97\sigma$ using the random-effects prediction and its between-flyby spread.
+Juno gives $+3.018 \pm 0.404$ mm/s at the pooled amplitude against $0.00 \pm 1.00$ mm/s observed (Thompson et al. 2014 asymptotic $\Delta v_\infty$ reconstruction bound; distinct from $0.02$ mm/s 60-second X/Ka-band carrier Doppler point precision). The discrepancy is $3.02\sigma$ observation-only, $2.80\sigma$ when propagating the Birge-scaled pooled mean error, and $2.43\sigma$ using the random-effects prediction ($+4.218$ mm/s) and its between-flyby spread.
 
 ## 5.8 PPN Constraint Satisfaction and Cassini Solar Conjunction
 
@@ -1214,7 +1232,7 @@ Null results: The TEP framework explains two distinct categories of null results
 
 Consistency test: A flyby at altitude < 1500 km with symmetric trajectory geometry showing a large anomaly (> 5 mm/s) would be inconsistent with the geometric cancellation mechanism and would require revisiting the model assumptions.
 
-Eccentric-orbit clock bound: An unscreened ($y=1$) Yukawa excursion $\psi_{\rm uns} = 2\Phi_N$ extended on $\lambda_T = 4200$ km would imply an orbit-modulated clock-rate offset $\Delta\eta \approx 2.1\times10^{-11}$ on the Galileo disposal-orbit pair GSAT-0201/0202 ($a \approx 2.8\times10^{4}$ km, $e \approx 0.162$; $r_p = 23{,}445$ km, $r_a = 32{,}510$ km), exceeding the Delva et al. (2018) anomalous eccentric-orbit redshift bound ($\alpha = (0.19 \pm 2.48)\times10^{-5}$, $2\sigma$ upper limit $\alpha < 5.15\times10^{-5}$ on $\Delta\Phi_N/c^2 = 5.27\times10^{-11}$) unless $\lambda_T \le 1.30\times10^{3}$ km. However, when evaluated under Paper 0's selected two-branch master action ($du/dr = y_{\rm tb}(g_\oplus)\,g_\oplus/c^2$, Step 045), kinetic screening at $r = 23{,}445$–$32{,}510$ km ($y_{\rm tb} \simeq 7.5\times10^{-7}$) suppresses the eccentric-orbit modulation to $\Delta u_{\rm master} = 3.93\times10^{-17}$, corresponding to $\alpha_{\rm master} = 7.45\times10^{-7}$ — passing the Delva et al. (2018) bound by a factor of $69.1\times$ with zero free parameters while leaving the lateral correlation scale $L_c \approx 4{,}200$ km and the non-integrable holonomy sector untouched.
+Eccentric-orbit clock bound: An unscreened ($y=1$) Yukawa excursion $\psi_{\rm uns} = 2\Phi_N$ extended on $\lambda_T = 4200$ km would imply an orbit-modulated clock-rate offset $\Delta\eta \approx 2.1\times10^{-11}$ on the Galileo disposal-orbit pair GSAT-0201/0202 ($a \approx 2.8\times10^{4}$ km, $e \approx 0.162$; $r_p = 23{,}445$ km, $r_a = 32{,}510$ km), exceeding the Delva et al. (2018) anomalous eccentric-orbit redshift bound ($\alpha = (0.19 \pm 2.48)\times10^{-5}$, $2\sigma$ upper limit $\alpha < 5.15\times10^{-5}$ on $\Delta\Phi_N/c^2 = 5.27\times10^{-11}$) unless $\lambda_T \le 1.30\times10^{3}$ km. However, when evaluated under Paper 0's selected two-branch master action ($du/dr = y_{\rm tb}(g_\oplus)\,g_\oplus/c^2$, Step 045), kinetic screening at $r = 23{,}445$–$32{,}510$ km ($y_{\rm tb} \simeq 7.5\times10^{-7}$) suppresses the eccentric-orbit modulation to $\Delta u_{\rm master} = 3.93\times10^{-17}$, corresponding to $\alpha_{\rm master} = 7.45\times10^{-7}$ — passing the Delva et al. (2018) bound by a factor of $69.1\times$ with zero free parameters while leaving the lateral correlation scale $L_c \approx 4{,}200$ km and the non-integrable holonomy sector untouched. By the same token, evaluating Step 043 at the Delva-compliant radial relaxation scale $\lambda_T = 1{,}200$ km (within Papers 3 and 14's $1{,}070$–$1{,}925$ km raw-SPP/MGEX clock-correlation band) attenuates the Galileo disposal-orbit modulation by $6.62 \times 10^{-7}$ while retaining $2.1$–$7.1$ mm/s RMS postfit residuals (peaks $20.5$–$82.1$ mm/s) on low-perigee clock-carrying passes and sharpening the high-altitude cutoff above $2{,}500$ km to $\le 0.14$ mm/s (Section 4.6.3a); conversely, if quasi-static kinetic screening $y_{\rm tb}(g_\oplus)$ governs transported onboard clocks on hyperbolic trajectories as well, the clock-carrying excursion is suppressed unless $\lambda_T \le 1{,}300$ km or non-adiabatic perigee transit escapes elliptic pinning. Because archived DSN `TRK-2-34` tracking files routinely log one-way (`F1`) USO-referenced Doppler passes during station acquisition and handover windows, this clock-carrying residual signature is directly testable on existing flyby archives without awaiting a dedicated mission.
 
 Testable predictions: The TEP framework makes falsifiable predictions that can be tested with additional Earth flyby data. Based on the gated fitted $\beta_{\rm fit}$ values (order $10^{-3}$), the model predicts:
 
@@ -1264,7 +1282,7 @@ A rigorous assessment of this analysis requires explicit acknowledgment of sever
 
 - *Issue:* The analysis relies on published anomaly values from Anderson et al. (2008) and companion publications rather than independent reanalysis of raw DSN tracking data.
 
-- *Impact:* Systematic errors in the original orbit determination (e.g., unmodeled spacecraft maneuvers, antenna offset corrections) would propagate directly to this analysis. The reported uncertainties (0.01–0.05 mm/s) may not fully capture all systematic contributions.
+- *Impact:* Systematic errors in the original orbit determination (e.g., unmodeled spacecraft maneuvers, antenna offset corrections) would propagate directly to this analysis. The reported uncertainties (0.01–1.00 mm/s) may not fully capture all systematic contributions.
 
 - *Mitigation:* The literature values are derived from NASA/JPL orbit determination using the same software (ODP) employed for interplanetary navigation, with established systematic error budgets. Cross-validation between independent analyses (JPL vs. ESA/ESOC for Rosetta) shows consistency at the 0.1 mm/s level.
 
@@ -1328,13 +1346,13 @@ A recovered shift under uniform minimal-OD reprocessing would likewise require m
 
 The following evidence ledger documents the core model-comparison and cross-check entries required for independent assessment:
 
-- Restricted TEP vs Null gives BIC(Null) − BIC(restricted) = +16692.8 under the fractional model. The zero model receives no extra scatter.
+- Restricted TEP vs Null gives BIC(Null) − BIC(restricted) = +16698.3 under the fractional model. The zero model receives no extra scatter.
 
-- Restricted TEP vs Anderson gives BIC(Anderson) − BIC(restricted) = -0.44 under fractional scatter and +3.60 with shared additive scatter.
+- Restricted TEP vs Anderson gives BIC(Anderson) − BIC(restricted) = +0.86 under fractional scatter and +0.55 with shared additive scatter.
 
 - External anchors: GNSS atomic-clock correlation anchors $\lambda_T = 4200$ km under the Paper 6 §2 identification (Step 016 records the bookkeeping consistency of the adopted constant with its own anchor); UCD saturation model gives $S_\oplus \approx 0.35$ (Step 010); Cassini solar conjunction constrains $|\gamma - 1|$ (Section 4.6).
 
-- Null-catalog stress test. Step 039 gives a log likelihood gain of 98.31 under diagonal weighting and −5.40 under a shared amplitude covariance.
+- Null-catalog stress test. Step 039 gives a log likelihood gain of 122.22 under diagonal weighting and +27.75 under a shared amplitude covariance.
 
 - Failure-mode accounting: velocity-template regime classification via the empirical scale $v_{\rm trans} \approx 16.8$ km/s (phenomenological ansatz, §3.5) and sign-rule consistency checks (Step 007/017).
 
@@ -1362,7 +1380,7 @@ PPN compliance is evaluated through the solar source-charge projection
 
 - PPN compliance via Temporal Topology screening: The Cassini solar conjunction experiment provides the tightest bound on the post-Newtonian light-propagation sector, measuring $\gamma = 1 + (2.1 \pm 2.3) \times 10^{-5}$. This constrains the solar-system Shapiro/light-propagation sector but does not directly test spatial clock-sector covariance, one-way residual shear, or low-density temporal-shear recovery. The fitted $\beta_{\rm fit}$ values are flyby trajectory-response amplitudes, not the Cassini source charge $\alpha_{\rm eff}^{(\odot)} = S_\Sigma^{(\odot)}\alpha_0$. Cassini PPN compliance is evaluated through Paper 0's canonical $\sigma=1$ reciprocal light-cone closure (Section 4.6.1a), where linear $\gamma_{\rm PPN}-1 = -2(1-\sigma)\beta_A^2 S_\Sigma^{(\odot)}/(1+2\beta_A^2 S_\Sigma^{(\odot)}) \equiv 0$ identically at $B_{\rm eff}=0$ and kinetically dressed disformal coupling at natural $B_0=+1$ gives $\delta\gamma_{\rm disf}=+4.62\times 10^{-8}$ at $1.6\,R_\odot$ ($498\times$ below the Cassini uncertainty). Even on the non-reciprocal $\sigma=0$ diagnostic comparator ($y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$, $\gamma_{\rm PPN}-1=-4.32\times 10^{-8}$), Paper 0's source-charge convention $S_\Sigma^{(\odot)} \sim 2\times 10^{-6}$ lies inside the $\sigma=0$ diagnostic ceiling $S_\Sigma^{(\odot)} \lesssim 1.15\times 10^{-5}$ ($5.8\times 10^{-6}$ isotropic-conformal comparator), while nested two-body kinetic screening evaluates at $\sim 10^{-15}$ along the 1 AU path. This supports the claim that TEP reduces to the GR PPN light-propagation limit in the screened solar environment while reserving its discriminating predictions for observables outside the Cassini measurement class.
 
-- The published bounds for Rosetta 2007 and 2009 are consistent with the pooled template. Juno is the sole raw tension. Step 021 withholds mission-specific survival factors. Three unreported flybys have no measured anomaly for scoring.
+- The published bounds for Rosetta 2007, Rosetta 2009, and Juno ($0.0 \pm 1.0$ mm/s safe-mode-limited trajectory-reconstruction sensitivity; Thompson et al. 2014) are consistent with the pooled template within $3\sigma$ once Birge-scaled amplitude uncertainty is propagated ($2.80\sigma$ for Juno; $3.02\sigma$ observation-only deterministic fixed-amplitude warning case). Step 021 withholds mission-specific survival factors. Three unreported flybys have no measured anomaly for scoring.
 
 - Multiple independent lines of evidence: Altitude-dependent
 anomaly pattern (see point 6), historical
@@ -1394,9 +1412,9 @@ Template-organization metrics: The quantitative validation summarizes how the re
 
 - Effect sizes: Cohen's $d$ relative to the published null population ($n_{\rm null}=3$) yields a large effect for NEAR ($d \approx 2.5$), medium for Galileo 1990 ($d \approx 0.73$), large-in-magnitude negative for Galileo 1992 ($d \approx -0.87$), and small effects for Rosetta 2005 ($d \approx 0.34$) and Cassini ($d \approx -0.38$). The coefficient of variation CV $\approx 149.7\%$ across the six gated $\beta_{\rm fit}$ fits is inflated by the near-zero-prediction members and reflects genuine geometry-dependent modulation at fixed envelope.
 
-- Flexible TEP gives the lowest BIC for nine rows under fractional scatter. The fitted disformal response has the opposite sign to the nominal contribution.
+- Flexible TEP gives the lowest BIC (21.64) for nine rows under fractional scatter, while restricted TEP (31.41) edges Anderson (32.27). The fitted disformal response has the opposite sign to the nominal contribution.
 
-- Anderson has the best fractional-scatter holdout score. Restricted TEP leads with shared additive scatter, largely through NEAR.
+- Anderson has the best fractional-scatter holdout score. Restricted TEP leads with shared additive scatter in both BIC (39.18 vs 39.72) and spacecraft holdout (−25.15 vs −34.35), largely through NEAR and Juno.
 
 - Robustness: Bootstrap resampling, leave-one-out
 recomputations, and auxiliary robust checks are reported in Step 008/013.
@@ -1413,7 +1431,7 @@ Data provenance: The analysis relies on published anomaly values from Anderson e
 
 The pooled mean is dominated by NEAR and Rosetta 2005. The four informative per-flyby amplitudes span a factor of 10.4. The dispersion limits transfer of an amplitude calibration to a new spacecraft.
 
-The reference predictions have the observed signs for both Cassini and Galileo 1992. At the pooled amplitude the predictions are −0.00087 and −0.615 mm/s, respectively, neither reproducing the central observed magnitude, while Juno remains the sole fixed-amplitude raw tension ($7.46\sigma$ pooled mean, $2.97\sigma$ random-effects; Section 5.7a) and its available public Doppler archive does not cover perigee.
+The reference predictions have the observed signs for both Cassini and Galileo 1992. At the pooled amplitude the predictions are −0.00087 and −0.615 mm/s, respectively, neither reproducing the central observed magnitude, while Juno stands as a marginal deterministic fixed-amplitude warning case ($3.02\sigma$ observation-only against the $0.0 \pm 1.0$ mm/s Thompson et al. 2014 trajectory-reconstruction bound, dropping to $2.80\sigma$ with Birge-scaled pooled mean uncertainty and $2.43\sigma$ under random-effects dispersion; Section 5.7a) whose available public Doppler archive does not cover perigee.
 
 Sample size as complete dataset: The analysis includes all accessible Earth gravity assist flybys with adequate DSN tracking between 1990–2020. The rarity of suitable flyby events (low altitude, Doppler tracking, no major maneuvers) means only a handful of literature anomalies exist; six enter the gated $\beta_{\rm fit}$ ensemble. Step 008 bootstrap 95% CI $[5.58\times10^{-3},\,1.55\times10^{-2}]$ brackets the tightly constrained fits (bootstrap median $7.84\times10^{-3}$). Additional flybys would test envelope refinements rather than restate the same $n=6$ compression.
 
@@ -1539,7 +1557,7 @@ open refinement, not a current mechanism.
 
 - Müller, J., et al. 2010, "Relativistic models for spacecraft tracking," *Acta Astronautica*, 67, 975
 
-- Thompson, P. F., Abrahamson, M., Ardalan, S., & Bordi, J. 2014, "Reconstruction of Earth Flyby by the Juno Spacecraft," *AAS/AIAA Space Flight Mechanics Meeting*, AAS 14-435 (NASA NTRS 20160008163)
+- Thompson, P. F., Abrahamson, M. J., Ardalan, S., & Bordi, J. J. 2014, "Reconstruction of Earth Flyby by the Juno Spacecraft," *Advances in the Astronautical Sciences*, 152, 3229–3242 (Paper AAS 14-435; NASA NTRS 20160008163)
 
 - Ciufolini, I., & Pavlis, E. C. 2004, "A confirmation of the general relativistic prediction of the Lense-Thirring effect," *Nature*, 431, 958
 
@@ -1597,7 +1615,11 @@ Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Unified Resolution t
 
 Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint (Kilifi). Zenodo. DOI: 10.5281/zenodo.19102061 (Paper 13)
 
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Lunar Laser Ranging and the Nordtvedt Effect*. Preprint (Lucknow). Zenodo. DOI: 10.5281/zenodo.19446028 (Paper 17)
+
 Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Covariant Alternative to Cosmic Expansion*. Preprint (Athens). Zenodo. DOI: 10.5281/zenodo.20370143 (Paper 26)
+
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Black Holes and the Temporal Horizon*. Preprint (Bahrain). Zenodo. DOI: 10.5281/zenodo.21677826 (Paper 28)
 
 ## Data Availability & Reproducibility
 
@@ -1662,6 +1684,7 @@ TEP-EFA/
 │   │   ├── step_024_systematic_error_monte_carlo.py
 │   │   ├── step_025_corrected_uncertainty.py
 │   │   ├── step_026_stable_model_comparison.py
+│   │   ├── step_026b_geometry_validation.py
 │   │   ├── step_027_claim_consistency_audit.py
 │   │   ├── step_028_dsn_processing.py
 │   │   ├── step_029_read_trk234.py
@@ -1708,7 +1731,7 @@ TEP-EFA/
 
 ### Pipeline Architecture
 
-The analysis pipeline comprises 46 numbered deterministic steps (`step_001`–`step_046`) plus the primary-source audit script `step_anderson_audit.py` (47 scripts total), organized into logical groups. Each step is a standalone Python script in `scripts/steps/` that produces JSON outputs and detailed logs in `logs/step_*.log`.
+The analysis pipeline comprises 49 numbered deterministic steps (`step_001`–`step_046`, including `026b`, `039b`, and `040b`) plus the primary-source audit script `step_anderson_audit.py` (50 scripts total), organized into logical groups. Each step is a standalone Python script in `scripts/steps/` that produces JSON outputs and detailed logs in `logs/step_*.log`.
 
 #### Complete Step Inventory & Runtime
 
@@ -1728,7 +1751,7 @@ The analysis pipeline comprises 46 numbered deterministic steps (`step_001`–`s
 | Core | 010 | `step_010_tep_first_principles.py` | UCD saturation derivation | ~10s |
 | Phase 3: Trajectory & Observational Pipeline (011-012) |  |  |  |  |
 | Traj | 011 | `step_011_trajectory_integration.py` | Numerical trajectory integration | ~5s |
-| OD | 012 | `step_012_od_filter_simulation.py` | Synthetic OD diagnostic: noise-only control, perigee state bias vs TEP truth, station/two-way sensitivity (not F_OD) | ~10s |
+| OD | 012 | `step_012_od_filter_simulation.py` | Synthetic OD diagnostic: noise-only control, perigee state bias vs TEP truth, station/two-way sensitivity (not $F_{\rm OD}$) | ~10s |
 | Phase 4: Validation & Robustness (013-016) |  |  |  |  |
 | Valid | 013 | `step_013_cross_validation.py` | Cross-validation analysis | ~5s |
 | Valid | 014 | `step_014_sensitivity_analysis.py` | Parameter sensitivity analysis | ~2s |
@@ -1743,10 +1766,11 @@ The analysis pipeline comprises 46 numbered deterministic steps (`step_001`–`s
 | OD | 021 | `step_021_mission_specific_od_absorption.py` | Mission-specific OD absorption | ~1s |
 | Env | 022 | `step_022_atmospheric_drag_simulation.py` | Atmospheric drag simulation | ~1s |
 | Env | 023 | `step_023_thermal_recoil_modeling.py` | Thermal recoil modeling | ~1s |
-| Phase 7: Statistical Analysis (024-026) |  |  |  |  |
+| Phase 7: Statistical Analysis (024-026b) |  |  |  |  |
 | Stat | 024 | `step_024_systematic_error_monte_carlo.py` | Systematic error Monte Carlo analysis | ~5s |
 | Stat | 025 | `step_025_corrected_uncertainty.py` | Corrected uncertainty analysis | ~1s |
 | Stat | 026 | `step_026_stable_model_comparison.py` | Stable model comparison | ~2s |
+| Stat | 026b | `step_026b_geometry_validation.py` | Separate-arc asymptote, coefficient-constraint, and spacecraft-holdout validation | ~2s |
 | Phase 8: Advanced Topics (027-028) |  |  |  |  |
 | Audit | 027 | `step_027_claim_consistency_audit.py` | Claim consistency audit | ~1s |
 | DSN | 028 | `step_028_dsn_processing.py` | DSN processing framework | ~1s |
@@ -1759,7 +1783,7 @@ The analysis pipeline comprises 46 numbered deterministic steps (`step_001`–`s
 | IRI | 033 | `step_033_iri_trajectory_profile.py` | Continuous IRI trajectory profiles | ~5s |
 | Holo | 034 | `step_034_covariant_holonomy.py` | Covariant temporal shear impulse | ~1s |
 | Export | 035 | `step_035_cross_corpus_export.py` | Cross-corpus parameter export | ~1s |
-| Phase 11: Reporting & Extended Validation (036-042) |  |  |  |  |
+| Phase 11: Reporting & Extended Validation (036–046 + audit) |  |  |  |  |
 | Report | 036 | `step_036_final_report.py` | Final report generation | ~1s |
 | Fig | 037 | `step_037_visualizations.py` | Publication-quality figure generation | ~3s |
 | Vec | 038 | `step_038_extract_3d_vectors.py` | Extract 3D state vectors from JPL Horizons | ~2s |
@@ -1771,7 +1795,7 @@ The analysis pipeline comprises 46 numbered deterministic steps (`step_001`–`s
 | Cosmo | 042 | `step_042_time_resolved_cosmography.py` | Time-resolved cosmography (after Horizons + optional Juno DSN sidecar) | ~2s |
 | Analysis | 043 | `step_043_clock_sector_od.py` | Clock-sector forward model: proper-time excursion and reconstructed apparent velocity on clock-carrying links | ~1s |
 | Analysis | 044 | `step_044_lense_thirring.py` | Lense–Thirring frame-dragging bound check on the flyby trajectories (auxiliary; not in CORE_STEPS) | ~2s |
-| Analysis | 045 | `step_045_eccentric_orbit_bound.py` | Eccentric-orbit clock bound on Lambda_TEP from Galileo eccentric-orbit redshift measurements | ~1s |
+| Analysis | 045 | `step_045_eccentric_orbit_bound.py` | Eccentric-orbit clock bound on $\Lambda_{\rm TEP}$ from Galileo eccentric-orbit redshift measurements | ~1s |
 | Analysis | 046 | `step_046_two_way_cancellation.py` | Coherent two-way link cancellation verification across the flyby catalogue | ~1s |
 | Audit | — | `step_anderson_audit.py` | Primary-source catalogue cross-check against Anderson et al. tabulations (auxiliary; not in CORE_STEPS) | <1s |
 
@@ -1785,12 +1809,12 @@ The analysis pipeline comprises 46 numbered deterministic steps (`step_001`–`s
 | Validation & Robustness (013-016) | 4 | ~38s |
 | Extended Physics (017-019) | 3 | ~4s |
 | Plasma & Environmental (020-023) | 4 | ~6s |
-| Statistical Analysis (024-026) | 3 | ~8s |
+| Statistical Analysis (024-026b) | 4 | ~10s |
 | Advanced Topics (027-028) | 2 | ~2s |
 | DSN Reanalysis (029-032) | 4 | ~9s |
 | Advanced Analysis (033-035) | 3 | ~7s |
-| Reporting, Primary-Source Audit & Extended Validation (036–046 + `step_anderson_audit.py`) | 12 | ~17s |
-| Total | 47 | ~2 min |
+| Reporting, Primary-Source Audit & Extended Validation (036–046 + `step_anderson_audit.py`) | 14 | ~17s |
+| Total | 50 | ~2 min |
 
 ### Reproduction Instructions
 
@@ -1848,13 +1872,13 @@ python scripts/run_all.py
 
 - `results/step032_tep_suppression_analysis.json` — Legacy empirical suppression diagnostic; superseded by Step 039 for manuscript inference
 
-- `results/step037_figure1_altitude_anomaly.png` — Altitude vs anomaly correlation
+- `results/step037_figure1_altitude_anomaly.png` — Altitude vs anomaly correlation (embedded as Figure 1 in Section 4)
 
-- `results/step037_figure2_beta_comparison.png` — Fitted β comparison by spacecraft
+- `results/step037_figure2_beta_comparison.png` — Fitted β comparison by spacecraft (embedded as Figure 2 in Section 4)
 
-- `results/step037_figure3_ppn_constraints.png` — PPN constraint analysis
+- `results/step037_figure3_ppn_constraints.png` — PPN constraint analysis (embedded as Figure 3 in Section 4)
 
-- `results/step037_figure4_screening_profile.png` — Temporal Topology profile
+- `results/step037_figure4_screening_profile.png` — Temporal Topology profile (embedded as Figure 4 in Section 4)
 
 #### Log Files
 
@@ -1917,7 +1941,7 @@ To verify successful reproduction:
 
 - Key result: Altitude-anomaly correlation $\rho$ = -0.65 ($p = 0.06$, $n$ = 9); the TEP envelope predicts near-zero for high-altitude null trajectories and large for low-altitude high-asymmetry encounters, which is the relevant test
 
-- Rosetta 2007 and 2009 agree with the pooled raw prediction at the detection threshold. Juno remains the deterministic fixed-amplitude warning case. Three flybys lack public anomaly values.
+- Rosetta 2007 and 2009 agree with the pooled raw prediction at the detection threshold. Juno remains the deterministic fixed-amplitude warning case ($3.02\sigma$ observation-only against $0.0 \pm 1.0$ mm/s; 0 uncertainty-aware raw-tension cases at $2.80\sigma$ with Birge-scaled mean uncertainty). Three flybys lack public anomaly values.
 
 ### Data Availability Statement
 

@@ -1,12 +1,12 @@
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B] LOGGER INITIALIZED: step_039b_juno_falsification_pathway (Step 039B)
-[2026-12-31 11:56:42 UTC] [DEBUG   ] [STEP 039B] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_039b_juno_falsification_pathway.log
-[2026-12-31 11:56:42 UTC] [DEBUG   ] [STEP 039B] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B] ================================================================================
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B] STEP 039B: JUNO FALSIFICATION PATHWAY
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B] ================================================================================
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B] ✓ Saved Juno falsification bounds to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step039b_juno_falsification_bounds.json
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B]   Current β = 7.8006e-03 → Juno prediction = 3.018 mm/s
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B]   Tension = 7.5σ vs published null
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B]   3σ raw tension for β > 3.1380e-03
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B]   Raw Juno residual exceeds 3σ: True
-[2026-12-31 11:56:42 UTC] [INFO    ] [STEP 039B] ✓ STEP 039B COMPLETE
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B] LOGGER INITIALIZED: step_039b_juno_falsification_pathway (Step 039B)
+[2027-01-01 17:14:03 UTC] [DEBUG   ] [STEP 039B] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_039b_juno_falsification_pathway.log
+[2027-01-01 17:14:03 UTC] [DEBUG   ] [STEP 039B] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B] ================================================================================
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B] STEP 039B: JUNO FALSIFICATION PATHWAY
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B] ================================================================================
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B] ✓ Saved Juno falsification bounds to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step039b_juno_falsification_bounds.json
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B]   Current β = 7.8006e-03 → Juno prediction = 3.018 mm/s
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B]   Tension = 2.8σ vs published null
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B]   3σ raw tension for β > 8.3640e-03
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B]   Raw Juno residual exceeds 3σ: False
+[2027-01-01 17:14:03 UTC] [INFO    ] [STEP 039B] ✓ STEP 039B COMPLETE

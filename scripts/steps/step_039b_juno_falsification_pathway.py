@@ -6,9 +6,12 @@ Step 039b: Juno Falsification Pathway
 Computes the β₀ thresholds at which the TEP model's Juno prediction
 would drop below observational significance levels.
 
-The Juno flyby (2013-10-09, altitude 559 km) is the sole raw-tension
-case: the TEP model predicts a positive Δv at universal β while the
-published bound is 0.00 ± 0.02 mm/s.
+The Juno flyby (2013-10-09, altitude 559.0 km) is a deterministic
+fixed-amplitude warning case: the TEP model predicts a positive Δv at
+universal β while the sensitivity-limited trajectory-reconstruction
+bound is 0.0 ± 1.0 mm/s (Thompson, Abrahamson, Ardalan & Bordi 2014,
+AAS 14-435, Adv. Astronaut. Sci. 152, 3229–3242; distinct from raw 60-s
+X/Ka-band carrier Doppler point precision of 0.02 mm/s).
 
 This script computes:
   1. β thresholds for 1σ, 2σ, and 3σ consistency with the null
@@ -64,9 +67,9 @@ def main():
     altitude_km = juno_pred["perigee"]["altitude_km"]
     r_perigee_m = R_EARTH + altitude_km * 1e3
 
-    # Observed bound
+    # Observed asymptotic Δv_∞ reconstruction bound (Thompson et al. 2014; 0.02 mm/s is per-point 60-s Doppler precision)
     dv_obs = juno_pred["observed"]["dv_obs_mm_s"]  # 0.0
-    sigma_obs = juno_pred["observed"]["sigma_mm_s"]  # 0.02
+    sigma_obs = juno_pred["observed"]["sigma_mm_s"]  # 1.0
 
     # Current fitted β
     beta_stats = step008["overall_analysis"]["beta_statistics"]
@@ -122,7 +125,7 @@ def main():
 
     # ------------------------------------------------------------------
     # Compute what β would be needed to explain the *upper bound* as TEP
-    # (i.e., treat 0.02 mm/s as a 1σ TEP detection)
+    # (i.e., treat sigma_obs = 1.0 mm/s as a 1σ TEP detection)
     # ------------------------------------------------------------------
     beta_explain_1sigma = compute_beta_threshold(dv_tep_ref, beta_ref, sigma_obs)
     beta_explain_2sigma = compute_beta_threshold(dv_tep_ref, beta_ref, 2 * sigma_obs)
@@ -187,7 +190,7 @@ def main():
             "Scaling law: dv_tep ∝ β (canonical linear response from Step 008).",
             "Falsification requires independent minimal-OD reanalysis with TEP-inclusive force modeling.",
             "OD survival factors (F_OD) are withheld until mission OD configuration data are available.",
-            "These bounds assume the published null (0.00 ± 0.02 mm/s) is correct and systematic-free.",
+            "These bounds use the primary-source asymptotic Δv_∞ trajectory-reconstruction nondetection (0.0 ± 1.0 mm/s; Thompson et al. 2014, AAS 14-435, Adv. Astronaut. Sci. 152, 3229–3242) following post-perigee safe-mode entry, distinct from raw 60-s X/Ka-band carrier Doppler point precision (0.02 mm/s).",
         ],
     }
 

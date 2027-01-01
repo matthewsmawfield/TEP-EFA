@@ -1,6 +1,6 @@
 {
   "name": "tep-efa-site",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Temporal Equivalence Principle: Clock-Sector Response in the Earth Flyby Anomaly",
   "main": "index.html",
   "scripts": {

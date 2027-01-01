@@ -443,9 +443,10 @@ def main():
             "canonical_sigma1_kinetic_screening_note": (
                 "Under Paper-0 canonical sigma=1 Causal Area Reciprocity on the two-branch "
                 "k-essence action, static exterior terrestrial scalar gradients are kinetically "
-                "screened by y_tb(R_earth) ~ 3.0e-11, satisfying Juno X-band coherent two-way "
-                "Doppler (0.00 +/- 0.02 mm/s) and Galileo eccentric-orbit redshift bounds "
-                "automatically; the psi(r) profile injected here represents a synthetic "
+                "screened by y_tb(R_earth) ~ 3.0e-11, satisfying Juno X/Ka-band coherent two-way "
+                "Doppler (0.02 mm/s per-point 60-s carrier precision; 0.0 +/- 1.0 mm/s asymptotic "
+                "Delta_v_inf reconstruction bound, Thompson et al. 2014) and Galileo eccentric-orbit "
+                "redshift bounds automatically; the psi(r) profile injected here represents a synthetic "
                 "unscreened clock-carrying benchmark."
             ),
             "estimator": "differential dv_detected(corrupted) - dv_detected(clean); "

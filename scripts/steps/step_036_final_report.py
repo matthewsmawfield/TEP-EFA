@@ -309,7 +309,10 @@ def generate_report(fitting_data: dict, project_root: Path) -> dict:
             f'amplitude; Cassini compliance is evaluated on the solar source-charge '
             f'projection S_Σ^(⊙) ≲ 1e-8 (Jakarta radial solution), giving '
             f'|γ-1| = {gamma_deviation:.2e}, within the bound by a factor {gamma_margin:.1e}. '
-            'Juno remains a raw tension before mission-specific orbit determination.'
+            'Juno is a deterministic fixed-amplitude warning case against its 0.0 ± 1.0 mm/s '
+            'safe-mode-limited trajectory-reconstruction bound (Thompson et al. 2014), dropping '
+            'below 3σ once pooled Birge-scaled or random-effects prediction uncertainty is '
+            'propagated before mission-specific orbit determination.'
         ),
         'random_effects_beta_summary': random_effects,
         **literature_synthesis_metadata(chi2_consistency),

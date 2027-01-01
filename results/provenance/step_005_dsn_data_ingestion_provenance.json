@@ -1,38 +1,38 @@
 {
   "step_name": "step_005_dsn_data_ingestion",
   "step_number": "005",
-  "timestamp": "2026-12-30T10:24:11.140441+00:00",
+  "timestamp": "2027-01-01T14:11:33.562758+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/data/processed/dsn_requests/step005_NASA_request_NEAR_1998.json",
       "description": "DSN request for NEAR_1998",
       "size_bytes": 1156,
-      "hash": "55689e2704e24101c6358c9576adeaa7050d608bb829c00b3995a38743e0e2d9"
+      "hash": "b1302baeea4c3c0a4c43e14a999904cee9c33cbc64c8876089e5eb710b975f6c"
     },
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/data/processed/dsn_requests/step005_NASA_request_Galileo_1990.json",
       "description": "DSN request for Galileo_1990",
       "size_bytes": 1162,
-      "hash": "65d48ce0563446d92f5ecfe5a71859861bc5c6e9ab02cff7ce5e4fbea91bf1df"
+      "hash": "0bb2a4930e596b29e3496b9c219def295c823b73d40f770b632b7f6d2763f4e0"
     },
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/data/processed/dsn_requests/step005_NASA_request_Cassini_1999.json",
       "description": "DSN request for Cassini_1999",
       "size_bytes": 1162,
-      "hash": "55fe808b2c211d327dc045218f57177252544a19f841d06d6c1373f0102c6a8e"
+      "hash": "8318445cf928ca206c5e14fb93a29b6a3e85cc8c5a326de697cecfc202455115"
     },
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/data/processed/dsn_requests/step005_NASA_request_Juno_2013.json",
       "description": "DSN request for Juno_2013",
       "size_bytes": 1156,
-      "hash": "106f6b569e7dfe79ab2c0d0fe0adee3058c972d7e1686481b9a32dbd6d0434e3"
+      "hash": "8d1bbeb668b7f889719183510ca6e2449d88fc0979dc12d2f123cb370f54fd0a"
     },
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/data/processed/dsn_requests/step005_ESA_request_Rosetta_2005.json",
       "description": "DSN request for Rosetta_2005",
       "size_bytes": 1159,
-      "hash": "cfe841f2809eb18ff16bda2610280078ab4a0d7e991315860bc223c715462a82"
+      "hash": "1422d5b3afa7f2d2ffe9d51280a8b34908bf417844ee1289a69f91971a7dc772"
     }
   ],
   "parameters": {},

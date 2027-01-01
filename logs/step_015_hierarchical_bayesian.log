@@ -1,105 +1,105 @@
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] LOGGER INITIALIZED: step_015_hierarchical_bayesian (Step 015)
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_015_hierarchical_bayesian.log
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] SECTION: BUILDING HIERARCHICAL BAYESIAN MODEL
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] Model structure:
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Level 1: Universal parameters (β_0, b_disf, σ, α_res)
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Level 2: Residual geometry modulations
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Level 3: Observations with measurement noise
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] --- PRIORS ---
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] β_0 ~ LogNormal(ln(7.801e-03), σ_ln=0.536)  # center from Step 008 (overall_analysis.recommended_beta), hierarchical_beta_prior_center=step008_recommended
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] b_disf ~ LogNormal(ln(0.05), 1.0)  # Disformal coupling strength
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] σ ~ LogNormal(ln(0.5), 1.0)  # Flyby-to-flyby scatter
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] α_res ~ Normal(0, 0.3)  # Residual geometry modulation
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] Loaded 10 flybys with observations
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] SECTION: PER-FLYBY GEOMETRY FACTOR EXTRACTION
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] G_i,eff = dv_obs / dv_grad  (reference beta_0 = 1e-4)
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] --- PER-FLYBY GEOMETRY FACTORS ---
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   NEAR           : G_eff = 108.04, alt=  539km, v=12.7km/s, asym=+0.625
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Galileo_1990   : G_eff = 158.73, alt=  960km, v=13.7km/s, asym=+0.149
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Cassini        : G_eff = 171757.14, alt= 1175km, v=19.0km/s, asym=-0.022
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Galileo_1992   : G_eff = 280.00, alt=  303km, v=14.1km/s, asym=-0.170
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Rosetta_2005   : G_eff =  56.37, alt= 1955km, v=10.5km/s, asym=+0.173
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Rosetta_2007   : G_eff = 1572.96, alt= 5301km, v=12.5km/s, asym=+0.034
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] --- TRAJECTORY CORRELATIONS ---
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   G_eff vs altitude:   r = -0.133 (p ≈ 0.817)
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   G_eff vs velocity:   r = +0.900 (p ≈ 0.011)
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   G_eff vs asymmetry:  r = -0.279 (p ≈ 0.619)
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] --- GEOMETRY FACTOR REGRESSION ---
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   log10|G_eff| = c0 + c1·alt_norm + c2·vel_norm + c3·asym_norm
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   c0 = 2.811, c1 = 0.512, c2 = 1.200, c3 = 0.029
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   R² = 0.963
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] --- SUMMARY ---
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Median G_eff = 219.37
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Mean   G_eff = 28988.88 ± 63850.06
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Range: [56.37, 171757.14]
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   If beta_0 = 1.00e-4 (theoretical reference):
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]     The effective geometry factor varies by a factor of 3046.7 across flybys.
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]     This confirms geometry-dependent TEP coupling.
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Empirically, the median implied coupling is:
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]     beta_0,implied = 1e-4 × G_eff,median = 2.19e-02
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] MCMC init: log β_0 = ln(7.800622e-03) from Step 008 (overall_analysis.recommended_beta), prior σ_lnβ = 0.5356
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] Running 2000 steps with 32 walkers...
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] --- POSTERIOR PREDICTIVE CHECKS ---
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   NEAR           : obs =   13.46, pred =   13.33 ±  1.44 mm/s, residual = +0.13 mm/s
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Galileo_1990   : obs =    3.92, pred =    2.44 ±  0.29 mm/s, residual = +1.48 mm/s
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Cassini        : obs =   -2.00, pred =   -0.00 ±  0.00 mm/s, residual = -2.00 mm/s
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Galileo_1992   : obs =   -4.60, pred =   -1.12 ±  0.51 mm/s, residual = -3.48 mm/s
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Rosetta_2005   : obs =    1.80, pred =    3.07 ±  0.40 mm/s, residual = -1.27 mm/s
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   Rosetta_2007   : obs =    0.02, pred =    0.00 ±  0.00 mm/s, residual = +0.02 mm/s
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015]   MESSENGER_2005 : obs =    0.02, pred =    0.00 ±  0.00 mm/s, residual = +0.02 mm/s
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] Likelihood profile (prior-free): max at β_0 = 9.559e-03; ΔLL(Step-008 center vs max) = -1.55
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:52 UTC] [DEBUG   ] [STEP 015] --- POSTERIOR STATISTICS ---
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] β_0 = 9.03e-03 ± 2.69e-03
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] σ = 1.32e+00 ± 5.31e-01
-[2026-12-31 11:56:52 UTC] [INFO    ] [STEP 015] α_res = 0.063 ± 0.257
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Corner plot saved to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step015_hierarchical_bayesian_corner.png
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015]   Output: step015_hierarchical_bayesian_corner.png (Hierarchical Bayesian corner plot)
-[2026-12-31 11:56:53 UTC] [DEBUG   ] [STEP 015] 
-[2026-12-31 11:56:53 UTC] [DEBUG   ] [STEP 015] ================================================================================
-[2026-12-31 11:56:53 UTC] [DEBUG   ] [STEP 015] SECTION: SAVING RESULTS
-[2026-12-31 11:56:53 UTC] [DEBUG   ] [STEP 015] ================================================================================
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Results saved to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step015_hierarchical_bayesian_results.json
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] 
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] ================================================================================
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] STEP SUMMARY: step_015_hierarchical_bayesian
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] ================================================================================
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Step Number: 015
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Status: SUCCESS
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Duration: 0.00s
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Calculations Logged: 0
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Output Files: 1
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_015_hierarchical_bayesian.log
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] 
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Generated 1 output file(s):
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015]   • step015_hierarchical_bayesian_corner.png: 223.35 KB - Hierarchical Bayesian corner plot
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] ================================================================================
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] STEP 015 COMPLETE: SUCCESS
-[2026-12-31 11:56:53 UTC] [INFO    ] [STEP 015] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/provenance/step_015_hierarchical_bayesian_provenance.json
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] 
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] ================================================================================
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] EXECUTIVE SUMMARY
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] ================================================================================
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] Step: step_015_hierarchical_bayesian (Step 015)
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] Status: SUCCESS
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] Duration: 0.00s
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] Calculations: 0
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] Output Files: 1
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] Key Outputs:
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015]   - step015_hierarchical_bayesian_corner.png (223.35 KB)
-[2026-12-31 08:56:53 UTC] [INFO    ] [STEP 015] ================================================================================
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] LOGGER INITIALIZED: step_015_hierarchical_bayesian (Step 015)
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_015_hierarchical_bayesian.log
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] Project root: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] SECTION: BUILDING HIERARCHICAL BAYESIAN MODEL
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] Model structure:
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Level 1: Universal parameters (β_0, b_disf, σ, α_res)
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Level 2: Residual geometry modulations
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Level 3: Observations with measurement noise
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] --- PRIORS ---
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] β_0 ~ LogNormal(ln(7.801e-03), σ_ln=0.536)  # center from Step 008 (overall_analysis.recommended_beta), hierarchical_beta_prior_center=step008_recommended
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] b_disf ~ LogNormal(ln(0.05), 1.0)  # Disformal coupling strength
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] σ ~ LogNormal(ln(0.5), 1.0)  # Flyby-to-flyby scatter
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] α_res ~ Normal(0, 0.3)  # Residual geometry modulation
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] Loaded 10 flybys with observations
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] SECTION: PER-FLYBY GEOMETRY FACTOR EXTRACTION
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] ================================================================================
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] G_i,eff = dv_obs / dv_grad  (reference beta_0 = 1e-4)
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] --- PER-FLYBY GEOMETRY FACTORS ---
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   NEAR           : G_eff = 108.04, alt=  539km, v=12.7km/s, asym=+0.625
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Galileo_1990   : G_eff = 158.73, alt=  960km, v=13.7km/s, asym=+0.149
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Cassini        : G_eff = 171757.14, alt= 1175km, v=19.0km/s, asym=-0.022
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Galileo_1992   : G_eff = 280.00, alt=  303km, v=14.1km/s, asym=-0.170
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Rosetta_2005   : G_eff =  56.37, alt= 1955km, v=10.5km/s, asym=+0.173
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Rosetta_2007   : G_eff = 1572.96, alt= 5301km, v=12.5km/s, asym=+0.034
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] --- TRAJECTORY CORRELATIONS ---
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   G_eff vs altitude:   r = -0.133 (p ≈ 0.817)
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   G_eff vs velocity:   r = +0.900 (p ≈ 0.011)
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   G_eff vs asymmetry:  r = -0.279 (p ≈ 0.619)
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] --- GEOMETRY FACTOR REGRESSION ---
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   log10|G_eff| = c0 + c1·alt_norm + c2·vel_norm + c3·asym_norm
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   c0 = 2.811, c1 = 0.512, c2 = 1.200, c3 = 0.029
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   R² = 0.963
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [DEBUG   ] [STEP 015] --- SUMMARY ---
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Median G_eff = 219.37
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Mean   G_eff = 28988.88 ± 63850.06
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Range: [56.37, 171757.14]
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   If beta_0 = 1.00e-4 (theoretical reference):
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]     The effective geometry factor varies by a factor of 3046.7 across flybys.
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]     This confirms geometry-dependent TEP coupling.
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] 
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]   Empirically, the median implied coupling is:
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015]     beta_0,implied = 1e-4 × G_eff,median = 2.19e-02
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] MCMC init: log β_0 = ln(7.800622e-03) from Step 008 (overall_analysis.recommended_beta), prior σ_lnβ = 0.5356
+[2027-01-01 17:13:52 UTC] [INFO    ] [STEP 015] Running 2000 steps with 32 walkers...
+[2027-01-01 17:13:53 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:53 UTC] [DEBUG   ] [STEP 015] --- POSTERIOR PREDICTIVE CHECKS ---
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015]   NEAR           : obs =   13.46, pred =   13.33 ±  1.44 mm/s, residual = +0.13 mm/s
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015]   Galileo_1990   : obs =    3.92, pred =    2.44 ±  0.29 mm/s, residual = +1.48 mm/s
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015]   Cassini        : obs =   -2.00, pred =   -0.00 ±  0.00 mm/s, residual = -2.00 mm/s
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015]   Galileo_1992   : obs =   -4.60, pred =   -1.12 ±  0.51 mm/s, residual = -3.48 mm/s
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015]   Rosetta_2005   : obs =    1.80, pred =    3.07 ±  0.40 mm/s, residual = -1.27 mm/s
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015]   Rosetta_2007   : obs =    0.02, pred =    0.00 ±  0.00 mm/s, residual = +0.02 mm/s
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015]   MESSENGER_2005 : obs =    0.02, pred =    0.00 ±  0.00 mm/s, residual = +0.02 mm/s
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015] Likelihood profile (prior-free): max at β_0 = 9.559e-03; ΔLL(Step-008 center vs max) = -1.55
+[2027-01-01 17:13:53 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:53 UTC] [DEBUG   ] [STEP 015] --- POSTERIOR STATISTICS ---
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015] β_0 = 9.03e-03 ± 2.69e-03
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015] σ = 1.32e+00 ± 5.31e-01
+[2027-01-01 17:13:53 UTC] [INFO    ] [STEP 015] α_res = 0.063 ± 0.257
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Corner plot saved to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step015_hierarchical_bayesian_corner.png
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015]   Output: step015_hierarchical_bayesian_corner.png (Hierarchical Bayesian corner plot)
+[2027-01-01 17:13:54 UTC] [DEBUG   ] [STEP 015] 
+[2027-01-01 17:13:54 UTC] [DEBUG   ] [STEP 015] ================================================================================
+[2027-01-01 17:13:54 UTC] [DEBUG   ] [STEP 015] SECTION: SAVING RESULTS
+[2027-01-01 17:13:54 UTC] [DEBUG   ] [STEP 015] ================================================================================
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Results saved to: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step015_hierarchical_bayesian_results.json
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] 
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] ================================================================================
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] STEP SUMMARY: step_015_hierarchical_bayesian
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] ================================================================================
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Step Number: 015
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Status: SUCCESS
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Duration: 0.00s
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Calculations Logged: 0
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Output Files: 1
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Log file: /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/logs/step_015_hierarchical_bayesian.log
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] 
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Generated 1 output file(s):
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015]   • step015_hierarchical_bayesian_corner.png: 223.35 KB - Hierarchical Bayesian corner plot
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] ================================================================================
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] STEP 015 COMPLETE: SUCCESS
+[2027-01-01 17:13:54 UTC] [INFO    ] [STEP 015] Provenance data saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/provenance/step_015_hierarchical_bayesian_provenance.json
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] 
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] ================================================================================
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] EXECUTIVE SUMMARY
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] ================================================================================
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] Step: step_015_hierarchical_bayesian (Step 015)
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] Status: SUCCESS
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] Duration: 0.00s
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] Calculations: 0
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] Output Files: 1
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] Key Outputs:
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015]   - step015_hierarchical_bayesian_corner.png (223.35 KB)
+[2027-01-01 14:13:54 UTC] [INFO    ] [STEP 015] ================================================================================

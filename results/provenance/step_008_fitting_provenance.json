@@ -1,14 +1,14 @@
 {
   "step_name": "step_008_fitting",
   "step_number": "008",
-  "timestamp": "2026-12-31T08:56:41.442755+00:00",
+  "timestamp": "2027-01-01T14:13:36.723640+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step008_fitting_results.json",
       "description": "TEP parameter fitting results",
-      "size_bytes": 44260,
-      "hash": "2dfba5a4255d4ff1030401b55716dbf137b4ae3f72b6a5e1748e63d7678c6195"
+      "size_bytes": 44259,
+      "hash": "b97aa556529d77d7a2a6dda4a228b23bf039d923e060516480e6e14142ef5f57"
     }
   ],
   "parameters": {},

@@ -8,7 +8,7 @@
   "derivation": "Variance decomposition analysis of fitted beta heterogeneity; \u00b150% uncertainty accounts for systematic uncertainty in parameter estimation and model assumptions",
   "recommended_action": "Validate with independent analysis and larger sample size",
   "step": "009_variance_analysis",
-  "timestamp": "2026-12-31T08:56:47.183415+00:00",
+  "timestamp": "2027-01-01T14:13:38.911089+00:00",
   "variance_decomposition": {
     "status": "underpowered_for_variance_partition",
     "warning": "With n=6 valid fits and n_sign_gated=6, formal variance decomposition is statistically meaningless. The standard error on sample variance with ddof=1 exceeds 100% of the estimate for n < 5. The analysis below uses deterministic geometry modulation across the full catalog instead.",
@@ -171,7 +171,7 @@
           "dv_pred_ref_mm_s": 0.03868423940381526,
           "dv_pred_mm_s": 3.017611361817542,
           "dv_obs_mm_s": 0.0,
-          "sigma_mm_s": 0.02,
+          "sigma_mm_s": 1.0,
           "predicted_detected": true,
           "predicted_detected_0p3_mm_s": true,
           "observed_detected": false,
@@ -294,8 +294,8 @@
         "explained_fraction": null,
         "explained_percent": null,
         "status": "underpowered",
-        "f10.7_correlation": 0.05736286353657438,
-        "f10.7_p_value": 0.9140500808922535,
+        "f10.7_correlation": 0.05537416412031049,
+        "f10.7_p_value": 0.9170236506653214,
         "note": "Use rank_correlation instead"
       },
       "stage4_residual": {

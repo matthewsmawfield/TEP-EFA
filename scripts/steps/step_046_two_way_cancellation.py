@@ -178,9 +178,11 @@ CATALOGUE_LINK_CLASSIFICATION = {
     },
     "Juno": {
         "measured_value_mm_s": 0.00,
-        "link_class": "coherent two-way DSN Doppler (X/Ka band)",
+        "measured_uncertainty_mm_s": 1.0,
+        "per_point_doppler_precision_mm_s": 0.02,
+        "link_class": "coherent two-way DSN Doppler (X/Ka band; interrupted post-perigee by eclipse safe mode)",
         "carries_clock_term": False,
-        "source": "Thompson et al. (2014)",
+        "source": "Thompson, Abrahamson, Ardalan & Bordi (2014), AAS 14-435, Adv. Astronaut. Sci. 152, 3229-3242",
     },
     "Stardust": {
         "measured_value_mm_s": None,
@@ -521,9 +523,11 @@ def main():
                 "-A_loc^2 N_GR^2 c^2 dt^2 + A_loc^-2 gamma_ij dx^i dx^j), static exterior "
                 "terrestrial scalar gradients are kinetically screened by y_tb(R_earth) ~ "
                 "3.0e-11 on the two-branch action, keeping any non-cancelling optical-path "
-                "Doppler variation 5+ orders of magnitude below Juno's 0.02 mm/s floor while "
-                "coherent transponder turnaround cancels endpoint clock-amplitude offsets "
-                "A_sc(t2)/A_sc(t2) = 1 identically."
+                "Doppler variation 5+ orders of magnitude below Juno's 0.02 mm/s per-point "
+                "60-s X/Ka-band carrier Doppler precision floor (distinct from the 0.0 +/- 1.0 mm/s "
+                "safe-mode-interrupted asymptotic Delta_v_inf flyby reconstruction bound of "
+                "Thompson et al. 2014) while coherent transponder turnaround cancels endpoint "
+                "clock-amplitude offsets A_sc(t2)/A_sc(t2) = 1 identically."
             ),
         },
         "missions": out_missions,

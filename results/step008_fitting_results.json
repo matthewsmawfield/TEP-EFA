@@ -527,7 +527,7 @@
       },
       "observed": {
         "dv_obs_mm_s": 0.0,
-        "sigma_mm_s": 0.02
+        "sigma_mm_s": 1.0
       },
       "tep_predictions": {
         "dv_tep_mm_s": 0.03868423940381526,

@@ -1,6 +1,6 @@
-v0.7 (Yogyakarta) — 31 December 2026 — Full trajectory refit, updated response scale, and revised Juno geometry
+v0.8 (Yogyakarta) — 1 January 2027 — Primary-source Juno flyby reconstruction bound and sensitivity-consistent falsification audit
 
-- Reconstructed Juno asymptotes and verified Galileo trajectory signs across unified coordinate and CMB velocity frames for all 12 flybys.
-- Refit the six-entry pooled trajectory response at 0.00780 (random-effects mean 0.01090), tightening the three-detection spread to a factor of 2.7.
-- Added heteroscedastic likelihood models, disformal sign bounds, plasma and velocity sensitivity checks, and per-spacecraft holdout tests.
-- Streamlined the results presentation and synchronized cross-paper references with Paper 0.
+- Corrected the 9 October 2013 Juno Earth flyby uncertainty from raw 60-second X/Ka-band carrier Doppler point precision (0.02 mm/s) to the published post-safe-mode asymptotic trajectory-reconstruction sensitivity (0.0 ± 1.0 mm/s; Thompson et al. 2014).
+- Re-evaluated the Juno falsification audit across the pooled response (+3.018 ± 0.404 mm/s), eliminating the artificial 7.46-sigma discrepancy and yielding 2.80-sigma consistency under Birge-scaled pooled uncertainty (2.43-sigma under random-effects dispersion; 3.02-sigma observation-only fixed-amplitude warning).
+- Recomputed the nine-flyby fractional and shared-scatter model comparisons, stabilizing full-catalogue fractional scatter at 0.409, placing restricted TEP ahead of Anderson in BIC under both fractional (31.41 vs 32.27) and shared additive (39.18 vs 39.72) scatter, and elevating the pure-geometry F_plasma = 1 comparison (BIC 22.89 vs 40.17 for Anderson, Delta BIC = -17.28; held-out Galileo 1992 prediction -2.15 mm/s).
+- Evaluated the clock-sector orbit-determination forward model at the Delva-compliant radial scale lambda_T = 1,200 km (attenuating Galileo disposal-orbit modulation by 6.62 x 10^-7 while preserving 2.1-7.1 mm/s RMS postfit residuals on low-perigee clock-carrying passes), identified archival DSN TRK-2-34 one-way F1 USO Doppler passes as an immediate test, and embedded all four diagnostic figures in Section 4.

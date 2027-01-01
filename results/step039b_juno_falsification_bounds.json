@@ -1,15 +1,15 @@
 {
   "maximum_retained_fraction_for_null": {
     "1": {
-      "pooled": 0.006687992598091591,
-      "random_effects": 0.005034008991735123
+      "pooled": 0.33439962990457955,
+      "random_effects": 0.2517004495867562
     },
     "2": {
-      "pooled": 0.013758102105066951,
-      "random_effects": 0.012807689920059597
+      "pooled": 0.6879051052533475,
+      "random_effects": 0.6403844960029799
     },
     "3": {
-      "pooled": 0.021712312656845662,
+      "pooled": 1.0,
       "random_effects": 1.0
     }
   },
@@ -19,7 +19,7 @@
   "perigee_radius_m": 6930000.0,
   "observed": {
     "dv_obs_mm_s": 0.0,
-    "sigma_mm_s": 0.02
+    "sigma_mm_s": 1.0
   },
   "reference_prediction": {
     "dv_tep_ref_mm_s": 0.038684,
@@ -31,61 +31,61 @@
     "dv_prediction_mm_s": 3.0176,
     "random_effects_prediction_mm_s": 4.21838,
     "sigma_pred_se_mm_s": 0.4041,
-    "sigma_total_mm_s": 0.4046,
-    "sigma_total_with_between_flyby_tau_mm_s": 1.418,
-    "tension_sigma": 7.46,
-    "tension_with_between_flyby_tau_sigma": 2.97,
-    "tension_obs_only_sigma": 150.88
+    "sigma_total_mm_s": 1.0786,
+    "sigma_total_with_between_flyby_tau_mm_s": 1.735,
+    "tension_sigma": 2.8,
+    "tension_with_between_flyby_tau_sigma": 2.43,
+    "tension_obs_only_sigma": 3.02
   },
   "falsification_thresholds": {
     "1sigma": {
-      "target_dv_mm_s": 0.4046,
-      "target_dv_obs_only_mm_s": 0.02,
-      "beta_threshold": 0.001046,
-      "dv_at_threshold_mm_s": 0.4046,
+      "target_dv_mm_s": 1.0786,
+      "target_dv_obs_only_mm_s": 1.0,
+      "beta_threshold": 0.002788,
+      "dv_at_threshold_mm_s": 1.0786,
       "current_beta_exceeds_threshold": true,
-      "tension_at_current_beta_sigma": 7.46,
-      "tension_obs_only_sigma": 150.88,
-      "tension_with_between_flyby_tau_sigma": 2.97
+      "tension_at_current_beta_sigma": 2.8,
+      "tension_obs_only_sigma": 3.02,
+      "tension_with_between_flyby_tau_sigma": 2.43
     },
     "2sigma": {
-      "target_dv_mm_s": 0.8092,
-      "target_dv_obs_only_mm_s": 0.04,
-      "beta_threshold": 0.002092,
-      "dv_at_threshold_mm_s": 0.8092,
+      "target_dv_mm_s": 2.1571,
+      "target_dv_obs_only_mm_s": 2.0,
+      "beta_threshold": 0.005576,
+      "dv_at_threshold_mm_s": 2.1571,
       "current_beta_exceeds_threshold": true,
-      "tension_at_current_beta_sigma": 7.46,
-      "tension_obs_only_sigma": 150.88,
-      "tension_with_between_flyby_tau_sigma": 2.97
+      "tension_at_current_beta_sigma": 2.8,
+      "tension_obs_only_sigma": 3.02,
+      "tension_with_between_flyby_tau_sigma": 2.43
     },
     "3sigma": {
-      "target_dv_mm_s": 1.2137,
-      "target_dv_obs_only_mm_s": 0.06,
-      "beta_threshold": 0.003138,
-      "dv_at_threshold_mm_s": 1.2137,
-      "current_beta_exceeds_threshold": true,
-      "tension_at_current_beta_sigma": 7.46,
-      "tension_obs_only_sigma": 150.88,
-      "tension_with_between_flyby_tau_sigma": 2.97
+      "target_dv_mm_s": 3.2357,
+      "target_dv_obs_only_mm_s": 3.0,
+      "beta_threshold": 0.008364,
+      "dv_at_threshold_mm_s": 3.2357,
+      "current_beta_exceeds_threshold": false,
+      "tension_at_current_beta_sigma": null,
+      "tension_obs_only_sigma": 3.02,
+      "tension_with_between_flyby_tau_sigma": 2.43
     }
   },
   "falsification_assessment": {
-    "raw_pooled_tension_at_3sigma": true,
+    "raw_pooled_tension_at_3sigma": false,
     "raw_random_effects_tension_at_3sigma": false,
     "raw_compatible_interval": {
-      "upper_bound": 0.003138,
-      "current_beta_fraction_of_threshold": 2.49
+      "upper_bound": 0.008364,
+      "current_beta_fraction_of_threshold": 0.93
     },
     "beta_at_observational_bounds": {
-      "beta_at_1sigma": 5.2e-05,
-      "beta_at_2sigma": 0.000103
+      "beta_at_1sigma": 0.002585,
+      "beta_at_2sigma": 0.00517
     },
-    "interpretation": "Raw fixed-effect prediction +3.0176 mm/s (7.46\u03c3 with Birge scaling). Random-effects prediction +4.2184 mm/s (2.97\u03c3 including between-flyby scatter). Both comparisons precede tracking-gap and orbit-determination corrections."
+    "interpretation": "Raw fixed-effect prediction +3.0176 mm/s (2.80\u03c3 with Birge scaling). Random-effects prediction +4.2184 mm/s (2.43\u03c3 including between-flyby scatter). Both comparisons precede tracking-gap and orbit-determination corrections."
   },
   "notes": [
     "Scaling law: dv_tep \u221d \u03b2 (canonical linear response from Step 008).",
     "Falsification requires independent minimal-OD reanalysis with TEP-inclusive force modeling.",
     "OD survival factors (F_OD) are withheld until mission OD configuration data are available.",
-    "These bounds assume the published null (0.00 \u00b1 0.02 mm/s) is correct and systematic-free."
+    "These bounds use the primary-source asymptotic \u0394v_\u221e trajectory-reconstruction nondetection (0.0 \u00b1 1.0 mm/s; Thompson et al. 2014, AAS 14-435, Adv. Astronaut. Sci. 152, 3229\u20133242) following post-perigee safe-mode entry, distinct from raw 60-s X/Ka-band carrier Doppler point precision (0.02 mm/s)."
   ]
 }

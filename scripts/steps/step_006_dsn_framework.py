@@ -20,7 +20,7 @@ Minimal OD Configuration:
 - Estimation: Initial state (6 params) + SRP coefficient (1 param) only
 
 Target Mission: Juno 2013 (priority)
-- Compare Step 039 predictions with the reported 0.00 ± 0.02 mm/s
+- Compare Step 039 predictions with the reported 0.0 ± 1.0 mm/s asymptotic Δv_∞ bound (Thompson et al. 2014; 0.02 mm/s is raw 60-s X/Ka-band Doppler point precision)
 - Modern OD pipeline used (similar to current JPL ODP)
 - Raw TRK-2-34 data available in NASA PDS archives
 - Definitive falsification test: minimal OD should recover ~2 mm/s if TEP is correct
@@ -174,9 +174,10 @@ class PDSDataInterface:
             'perigee': '2013-10-09T19:21:00',
             'primary_stations': ['DSS-24', 'DSS-25', 'DSS-54', 'DSS-34', 'DSS-63'],
             'frequency_bands': ['X-band', 'Ka-band'],
-            'tep_predicted_mm_s': 0.57,
+            'tep_predicted_mm_s': 3.02,
             'tep_observed_mm_s': 0.00,
-            'uncertainty_mm_s': 0.02
+            'uncertainty_mm_s': 1.0,
+            'tracking_precision_mm_s': 0.02
         },
         'MESSENGER_2005': {
             'collection': 'mess-e-v-h-rss-1-eds',
@@ -1226,7 +1227,7 @@ def main():
     logger.info("")
     logger.info("Target: Juno 2013 (priority mission)")
     logger.info("  - Raw prediction and uncertainty are calculated downstream in Steps 039 and 039b.")
-    logger.info("  - Observed (standard OD): 0.00 ± 0.02 mm/s")
+    logger.info("  - Observed (standard OD): 0.0 ± 1.0 mm/s asymptotic Δv_∞ bound (Thompson et al. 2014; 0.02 mm/s raw 60-s X/Ka-band Doppler precision)")
     logger.info("")
     logger.info("Falsification pathway (current implementation):")
     logger.info(

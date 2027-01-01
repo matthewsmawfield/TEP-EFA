@@ -1,14 +1,14 @@
 {
   "step_name": "step_007_tep_model",
   "step_number": "007",
-  "timestamp": "2026-12-31T08:56:40.531275+00:00",
+  "timestamp": "2027-01-01T14:13:35.759095+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step007_tep_predictions.json",
       "description": "TEP predictions",
-      "size_bytes": 8051678,
-      "hash": "b987ef34f975b62901473b18ce5509dee231beb05186ec1933f4c6d862b04d14"
+      "size_bytes": 8051677,
+      "hash": "08df4d32d42ac3e82f9273110d3800af1f2a2abd3f58fe65c8ca51e551b7774d"
     }
   ],
   "parameters": {},

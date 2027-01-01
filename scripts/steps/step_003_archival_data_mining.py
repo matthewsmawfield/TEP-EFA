@@ -382,17 +382,26 @@ class ArchivalDataMiner:
             perigee_velocity_km_s=14.93,
             dsn_tracking_available=True,
             tracking_bands=['X-band', 'Ka-band'],
+            # Raw 60-s X/Ka-band carrier Doppler point precision (distinct from asymptotic Δv_∞ reconstruction uncertainty)
             tracking_precision_mm_s=0.02,
             raw_dsn_data_location='NASA DSN Archives (2013)',
             processed_ephemeris_available=True,
             published_anomaly_mm_s=0.0,
-            published_anomaly_uncertainty_mm_s=0.02,
+            # Thompson, Abrahamson, Ardalan & Bordi (2014, AAS 14-435, Adv. Astronaut. Sci. 152, 3229–3242):
+            # safe-mode entry shortly after perigee upon eclipse entry interrupted continuous coherent tracking;
+            # ~1.0 mm/s sensitivity-limited asymptotic Δv_∞ trajectory-reconstruction nondetection against ~7 mm/s predictions
+            published_anomaly_uncertainty_mm_s=1.0,
             anomaly_reference='Thompson et al. (2014)',
             anomaly_reference_doi=None,
             altitude_classification='low',
             detection_significance='null',
             usable_for_analysis=True,
-            usability_notes='High-precision tracking; strict upper bound',
+            usability_notes=(
+                'Safe-mode entry shortly after perigee upon eclipse entry interrupted continuous coherent tracking; '
+                '~1.0 mm/s sensitivity-limited asymptotic Δv_∞ trajectory-reconstruction nondetection against ~7 mm/s '
+                'empirical predictions (Thompson, Abrahamson, Ardalan & Bordi 2014, AAS 14-435, Adv. Astronaut. Sci. 152, 3229–3242); '
+                '0.02 mm/s is raw 60-s X/Ka-band carrier Doppler point precision'
+            ),
             # Use the archived geocentric trajectory in Step 007.
             declination_in_deg=None,
             declination_out_deg=None

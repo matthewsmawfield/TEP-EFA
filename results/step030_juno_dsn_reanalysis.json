@@ -6,7 +6,7 @@
     "datetime": "2013-10-09"
   },
   "raw_reference_mm_s": 3.017611361817542,
-  "raw_classification": "raw_tension",
+  "raw_classification": "true_null",
   "reason": "PERIGEE_WINDOW_TRK_REQUIRED",
   "message": "No NJPL archive on disk overlaps the 2013 Earth-flyby window",
   "resolution": "Manual perigee-window ingest from NASA PDS (see DOWNLOAD_INSTRUCTIONS.txt)",

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "extraction_timestamp": "2026-12-31T08:51:13.938060+00:00",
+    "extraction_timestamp": "2027-01-01T14:10:52.975875+00:00",
     "total_entries": 14,
     "usable_entries": 12,
     "sample_size_notes": "Expanded beyond canonical n=3 to include marginal and null detections"
@@ -252,14 +252,14 @@
       "declination_out_deg": null,
       "cos_asymmetry": null,
       "published_anomaly_mm_s": 0.0,
-      "published_anomaly_uncertainty_mm_s": 0.02,
+      "published_anomaly_uncertainty_mm_s": 1.0,
       "anomaly_reference": "Thompson et al. (2014)",
       "anomaly_reference_doi": null,
       "predicted_tep_anomaly_mm_s": null,
       "altitude_classification": "low",
       "detection_significance": "null",
       "usable_for_analysis": true,
-      "usability_notes": "High-precision tracking; strict upper bound"
+      "usability_notes": "Safe-mode entry shortly after perigee upon eclipse entry interrupted continuous coherent tracking; ~1.0 mm/s sensitivity-limited asymptotic \u0394v_\u221e trajectory-reconstruction nondetection against ~7 mm/s empirical predictions (Thompson, Abrahamson, Ardalan & Bordi 2014, AAS 14-435, Adv. Astronaut. Sci. 152, 3229\u20133242); 0.02 mm/s is raw 60-s X/Ka-band carrier Doppler point precision"
     },
     {
       "mission_name": "Stardust",

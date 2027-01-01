@@ -1,14 +1,14 @@
 {
   "step_name": "step_003_archival_data_mining",
   "step_number": "003",
-  "timestamp": "2026-12-31T08:51:13.935916+00:00",
+  "timestamp": "2027-01-01T14:10:52.974658+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step003_archival_flyby_catalog.json",
       "description": "Archival flyby catalog with metadata",
-      "size_bytes": 14623,
-      "hash": "dc2a8d4a66d5205648c9a201bce7514ad563e925da59d6e5de91ee61e5e4030d"
+      "size_bytes": 14974,
+      "hash": "59bb30c18f608e9fde7bbfcc1544ca7cc263b9d3239a10c509ef27fb39b0e0c8"
     }
   ],
   "parameters": {},

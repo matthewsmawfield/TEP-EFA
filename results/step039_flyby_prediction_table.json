@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "039_flyby_prediction_table",
-    "timestamp": "2026-12-31T10:18:17.072231+00:00",
+    "timestamp": "2027-01-01T14:14:03.060896+00:00",
     "beta_pooled_step008": 0.007800622187029295,
     "beta_uncertainty": 0.0010445680328726144,
     "beta_formal_weighted_uncertainty": 6.291612128242237e-05,
@@ -24,8 +24,8 @@
     },
     "raw_uncertainty_aware_classification_summary": {
       "true_positive": 3,
-      "true_null": 4,
-      "raw_tension": 1,
+      "true_null": 5,
+      "raw_tension": 0,
       "raw_surplus": 0,
       "observed_detection_prediction_uncertain": 1
     },
@@ -34,16 +34,16 @@
   },
   "falsifiability_criterion": {
     "description": "Uncertainty-aware raw pooled-amplitude tension cases (observed null where the scaled TEP prediction exceeds the 3-sigma combined observation+prediction threshold) define model stress tests independent of OD survival factors. The deterministic raw_classification column is retained only as a fixed-amplitude diagnostic. Post-OD false negatives are counted only when mission-specific F_OD is available.",
-    "raw_tensions_found": 1,
+    "raw_tensions_found": 0,
     "fixed_amplitude_raw_tensions_found": 1,
     "false_negatives_found": 0,
     "threshold_sigma": 3.0
   },
   "full_catalog_raw_likelihood": {
     "shared_beta_sensitivity": {
-      "chi2_null": 10563.43332914837,
-      "chi2_tep": 10574.228064007455,
-      "delta_log_score": -5.397367429542101
+      "chi2_null": 1442.997785596574,
+      "chi2_tep": 1387.4972067575545,
+      "delta_log_score": 27.750289419509727
     },
     "description": "Raw fixed-amplitude (Step 008 pooled beta) full-catalog stress test over published rows with explicit raw TEP predictions including Rosetta 2009; excludes unobserved rows without a published value.",
     "n_rows": 9,
@@ -58,12 +58,12 @@
       "Juno",
       "Rosetta 2007"
     ],
-    "log_likelihood_null": -158.84212138922456,
-    "log_likelihood_tep_raw": -60.52806200006391,
-    "delta_log_likelihood_tep_minus_null": 98.31405938916065,
+    "log_likelihood_null": -159.8226556962318,
+    "log_likelihood_tep_raw": -37.60665330846726,
+    "delta_log_likelihood_tep_minus_null": 122.21600238776455,
     "chi2_null": 327.9878052275523,
-    "chi2_tep_raw": 131.35968644923108,
-    "delta_chi2_null_minus_tep": 196.62811877832124,
+    "chi2_tep_raw": 83.55580045202328,
+    "delta_chi2_null_minus_tep": 244.43200477552904,
     "notes": [
       "This is a raw-layer stress test, not a post-OD mission likelihood.",
       "Juno and Cassini remain explicit stress cases in this likelihood.",
@@ -144,8 +144,8 @@
         "flyby": "Juno",
         "observed": 0.0,
         "raw_prediction": 3.017611361817542,
-        "sigma_total": 0.40457784339767344,
-        "sigma_obs": 0.02,
+        "sigma_total": 1.0785560863340915,
+        "sigma_obs": 1.0,
         "signed_shift": 0.4040831985721658,
         "tep_residual": -3.017611361817542,
         "null_residual": 0.0
@@ -309,12 +309,12 @@
       "altitude_km": 559.0,
       "cos_asymmetry": 0.1975719169474418,
       "observed_dv_mm_s": 0.0,
-      "observed_sigma_mm_s": 0.02,
+      "observed_sigma_mm_s": 1.0,
       "raw_tep_prediction_mm_s": 3.017611361817542,
       "raw_tep_uncertainty_mm_s": 0.4040831985721658,
       "pooled_beta_residual_mm_s": -3.018,
       "raw_classification": "raw_tension",
-      "raw_classification_uncertainty_aware": "raw_tension",
+      "raw_classification_uncertainty_aware": "true_null",
       "f_od": null,
       "f_od_uncertainty": null,
       "post_od_prediction_mm_s": null,

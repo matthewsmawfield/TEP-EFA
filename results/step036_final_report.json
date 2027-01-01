@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-31T08:56:56.778681+00:00",
+  "report_date": "2027-01-01T14:22:50.405304+00:00",
   "uncertainty": null,
   "uncertainty_fraction": null,
   "uncertainty_absolute": null,
@@ -145,7 +145,7 @@
         "Extreme between-flyby heterogeneity requires reporting random-effects scatter alongside the formal inverse-variance mean",
         "Hierarchical Bayesian pooled \u03b2\u2080 median (Step 015) is 9.03e-03; per-flyby \u03b2 scatter remains large relative to this pooled scale"
       ],
-      "physical_interpretation": "The fixed-effect pooled \u03b2 = 7.80e-03 is a flyby-response amplitude; Cassini compliance is evaluated on the solar source-charge projection S_\u03a3^(\u2299) \u2272 1e-8 (Jakarta radial solution), giving |\u03b3-1| = 4.00e-08, within the bound by a factor 5.8e+02. Juno remains a raw tension before mission-specific orbit determination.",
+      "physical_interpretation": "The fixed-effect pooled \u03b2 = 7.80e-03 is a flyby-response amplitude; Cassini compliance is evaluated on the solar source-charge projection S_\u03a3^(\u2299) \u2272 1e-8 (Jakarta radial solution), giving |\u03b3-1| = 4.00e-08, within the bound by a factor 5.8e+02. Juno is a deterministic fixed-amplitude warning case against its 0.0 \u00b1 1.0 mm/s safe-mode-limited trajectory-reconstruction bound (Thompson et al. 2014), dropping below 3\u03c3 once pooled Birge-scaled or random-effects prediction uncertainty is propagated before mission-specific orbit determination.",
       "random_effects_beta_summary": {
         "mean": 0.010904655971770011,
         "uncertainty": 0.0018216215410952739,
@@ -166,7 +166,7 @@
       "trajectory_source": "NASA JPL Horizons ephemeris system",
       "anomaly_source": "Peer-reviewed literature (Anderson et al. 2008)",
       "measurement_method": "DSN Doppler tracking + JPL ODP",
-      "acquisition_date": "2026-12-31T08:56:56.777794+00:00"
+      "acquisition_date": "2027-01-01T14:22:50.404366+00:00"
     }
   },
   "raw_data": {
@@ -698,7 +698,7 @@
         },
         "observed": {
           "dv_obs_mm_s": 0.0,
-          "sigma_mm_s": 0.02
+          "sigma_mm_s": 1.0
         },
         "tep_predictions": {
           "dv_tep_mm_s": 0.03868423940381526,

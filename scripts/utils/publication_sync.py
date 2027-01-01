@@ -669,19 +669,25 @@ def _sync_step039_prose(text: str, step039: dict[str, Any]) -> str:
     beta_tex = _latex_beta()
 
     def _replace_connection_paragraph(_match: re.Match[str]) -> str:
+        unc_clause = (
+            f"{uncertainty_raw_tension} raw-tension case (Juno)"
+            if uncertainty_raw_tension == 1
+            else f"{uncertainty_raw_tension} uncertainty-aware raw-tension cases"
+        )
         return (
             "<p>\n"
             " Connection to observations: Step 039 classifies\n"
             f" fixed-amplitude raw predictions (Step 008 pooled {beta_tex}) with the Step 007 geometry envelope\n"
             f" ({true_positive} deterministic true positives, {true_null} deterministic true nulls, "
             f"{raw_surplus} sign-consistent raw surplus, and {raw_tension} deterministic fixed-amplitude warning case across the 9 published rows). "
-            f"After propagating Step 008 Birge-scaled mean uncertainty, the uncertainty-aware raw layer has {uncertainty_raw_tension} raw-tension case (Juno) and {uncertainty_true_null} null-compatible cases. Post-OD survival\n"
+            f"After propagating Step 008 Birge-scaled mean uncertainty, the uncertainty-aware raw layer has {unc_clause} and {uncertainty_true_null} null-compatible cases. Post-OD survival\n"
             " factors are withheld until mission OD configuration yields defensible\n"
             " $F_{\\rm OD}$ estimates.\n"
             "</p>"
         )
 
     def _replace_summary_paragraph(_match: re.Match[str]) -> str:
+        unc_noun = "case remains" if uncertainty_raw_tension == 1 else "cases remain"
         return (
             "<p>\n"
             " Summary: At the Step 008 inverse-variance pooled $\\beta$, Step 039\n"
@@ -689,7 +695,7 @@ def _sync_step039_prose(text: str, step039: dict[str, Any]) -> str:
             " 1990, Rosetta 2005). "
             f"{true_null} published null or bound cases (Cassini, MESSENGER, Rosetta 2007, Rosetta 2009) are consistent with fixed-amplitude Step 039 predictions "
             f"(Step 008 pooled {beta_tex}) under the Step 007 geometry envelope; Galileo 1992 is a sign-consistent raw surplus, and {raw_tension} deterministic fixed-amplitude warning case remains (Juno). "
-            f"When Birge-scaled mean uncertainty is propagated into the prediction uncertainty, {uncertainty_raw_tension} uncertainty-aware raw-tension case remains. "
+            f"When Birge-scaled mean uncertainty is propagated into the prediction uncertainty, {uncertainty_raw_tension} uncertainty-aware raw-tension {unc_noun}. "
             "Rosetta 2009 is a published null/bound case included in the Step 039 prediction table ($n = 9$ published rows) via Horizons-reconstructed asymptotic geometry, while Stardust, OSIRIS-REx,\n"
             " and BepiColombo lack public anomaly reports and are not\n"
             " used in quantitative likelihood.\n"
@@ -697,11 +703,12 @@ def _sync_step039_prose(text: str, step039: dict[str, Any]) -> str:
         )
 
     def _replace_key_result_li(_match: re.Match[str]) -> str:
+        unc_noun = "case remaining" if uncertainty_raw_tension == 1 else "cases remaining"
         return (
             "\n        <li>Key result: "
             f"{true_null} published null or bound cases (including Rosetta 2009 via Horizons-reconstructed asymptotic geometry) are consistent with "
             f"fixed-amplitude Step 039 predictions (Step 008 pooled {beta_tex}) under the Step 007 geometry envelope; "
-            f"{raw_tension} deterministic fixed-amplitude warning case remains (Juno), with {uncertainty_raw_tension} raw-tension case remaining after Birge-scaled mean uncertainty; "
+            f"{raw_tension} deterministic fixed-amplitude warning case remains (Juno), with {uncertainty_raw_tension} uncertainty-aware raw-tension {unc_noun} after Birge-scaled mean uncertainty; "
             "3 flybys (Stardust, OSIRIS-REx, BepiColombo) have no public anomaly report</li>"
         )
 

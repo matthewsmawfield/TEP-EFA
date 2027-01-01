@@ -1,32 +1,32 @@
 {
   "step_name": "step_037_visualizations",
   "step_number": "037",
-  "timestamp": "2026-12-31T08:56:56.943683+00:00",
+  "timestamp": "2027-01-01T15:11:32.099660+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step037_figure1_altitude_anomaly.png",
       "description": "Altitude vs Anomaly figure",
-      "size_bytes": 429939,
-      "hash": "21ee09faa0f3994a92c54fb9179160a5f11deb5aca8b31bcc81306418b45f689"
+      "size_bytes": 574321,
+      "hash": "03034906a2481e3b15b391a9dc47bba8715229b7b70b739cba71b9abf5fae296"
     },
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step037_figure2_beta_comparison.png",
       "description": "Fitted beta comparison figure",
-      "size_bytes": 180136,
-      "hash": "3aa02164326abb10d5a04c86871460d090fa8c8829a4107350b3a53e56e07094"
+      "size_bytes": 289000,
+      "hash": "0063465d0ce6bc19334cf3e6f324c9f1efa626ac5fba74d940da6454b4bf044f"
     },
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step037_figure3_ppn_constraints.png",
       "description": "PPN constraint figure",
-      "size_bytes": 186737,
-      "hash": "4cb04030a25261b3de78162cf59ff72cbf6746e32d6a6a58d2aa1000ca9c74fe"
+      "size_bytes": 340189,
+      "hash": "c0fcd44eaae5eaee43c8fe7194da9c732f2484bda1850c34ac13a5406ae3d572"
     },
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step037_figure4_screening_profile.png",
       "description": "Screening profile figure",
-      "size_bytes": 251056,
-      "hash": "6532f217f74aee92e57aa58cd021e684e54af27711f938c2496cbd2886909f19"
+      "size_bytes": 375165,
+      "hash": "fa25ac6af7227e859698e1b8c43535d5df8ebe5f066c48d2f6a877fe7102e1b3"
     }
   ],
   "parameters": {},

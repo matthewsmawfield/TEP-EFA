@@ -1,14 +1,14 @@
 {
   "step_name": "step_036_final_report",
   "step_number": "036",
-  "timestamp": "2026-12-31T08:56:56.775154+00:00",
+  "timestamp": "2027-01-01T14:22:50.401431+00:00",
   "input_files": [],
   "output_files": [
     {
       "path": "/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-EFA/results/step036_final_report.json",
       "description": "Final comprehensive report",
-      "size_bytes": 55439,
-      "hash": "b6e12fc5899b0df9c70e31f49d0d063fd918694c5d5c3da10da2510af86034d6"
+      "size_bytes": 55673,
+      "hash": "83de161c93a8ececea9541dfd6bc74cc5ba86fa4abe3276649d365822ec5a98f"
     }
   ],
   "parameters": {},

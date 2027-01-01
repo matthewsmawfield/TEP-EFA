@@ -103,7 +103,7 @@
  <td>559</td>
  <td>14.93</td>
  <td>0.00</td>
- <td>0.02</td>
+ <td>1.00</td>
  <td>Published null/bound</td>
  </tr>
  <tr>
@@ -136,7 +136,7 @@
  </tbody>
 </table>
 
-<p><em>Note:</em> $\Delta v_{\rm obs}$ values for the published anomaly and published null/bound classes are from Anderson et al. (2008) and companion papers. Stardust, OSIRIS-REx, and BepiColombo have no public anomaly report; em-dashes indicate that no published measurement or bound exists. These three flybys are not used in quantitative likelihood but are listed for geometry and predicted-null context. Rosetta 2009 is a published null (Müller et al. 2010); the archival catalogue assigns $\sigma = 0.05$ mm/s in the same null/bound precision class as Table&nbsp;1, so the automated gate classifies it as below the headline S/N threshold rather than as a missing-uncertainty row. Perigee values are altitudes above Earth's surface; $v_\infty$ is the hyperbolic excess velocity. The Galileo 1992, Cassini, and MESSENGER entries follow the Anderson et al. (2008) Table I primary-source values (−4.60 ± 1.00, −2 ± 1, and +0.02 ± 0.01 mm/s respectively), confirmed against the mission declination reconstruction in Table 2.</p>
+<p><em>Note:</em> $\Delta v_{\rm obs}$ values for the published anomaly and published null/bound classes are from Anderson et al. (2008) and companion papers. Stardust, OSIRIS-REx, and BepiColombo have no public anomaly report; em-dashes indicate that no published measurement or bound exists. These three flybys are not used in quantitative likelihood but are listed for geometry and predicted-null context. Rosetta 2009 is a published null (Müller et al. 2010); the archival catalogue assigns $\sigma = 0.05$ mm/s in the same null/bound precision class as Table&nbsp;1, so the automated gate classifies it as below the headline S/N threshold rather than as a missing-uncertainty row. For the 9 October 2013 Juno encounter (559.0 km perigee), the spacecraft entered fault-protection safe mode shortly after perigee upon eclipse entry, interrupting continuous coherent tracking and introducing attitude and thruster perturbations; Thompson et al. (2014) demonstrated consistency with standard orbital mechanics against $\sim 7$ mm/s empirical predictions at an approximately $\sigma(\Delta v_\infty) \approx 1.00$ mm/s sensitivity-limited trajectory-reconstruction nondetection ($0.00 \pm 1.00$ mm/s), distinct from raw 60-second X/Ka-band carrier Doppler point precision ($0.02$ mm/s). Perigee values are altitudes above Earth's surface; $v_\infty$ is the hyperbolic excess velocity. The Galileo 1992, Cassini, and MESSENGER entries follow the Anderson et al. (2008) Table I primary-source values (−4.60 ± 1.00, −2 ± 1, and +0.02 ± 0.01 mm/s respectively), confirmed against the mission declination reconstruction in Table 2.</p>
 
 <h2>2.2 Data Sources and Provenance</h2>
 
@@ -150,7 +150,7 @@
 <ul>
  <li>Primary reference: Anderson, J. D., et al. (2008). "Anomalous Orbital-Energy Changes Observed during Spacecraft Flybys of Earth." <em>Physical Review Letters</em>, 100(9), 091102.</li>
  <li>Rosetta analysis: Morley, T., &amp; Budnik, F. (2007). "Rosetta Navigation at its First Earth-Swingby." <em>Proceedings of the 20th International Symposium on Space Flight Dynamics</em>.</li>
- <li>Juno analysis: Thompson, P. F., Abrahamson, M., Ardalan, S., &amp; Bordi, J. (2014). "Reconstruction of Earth Flyby by the Juno Spacecraft." <em>AAS/AIAA Space Flight Mechanics Meeting</em>, AAS 14-435 (NASA NTRS 20160008163).</li>
+ <li>Juno analysis: Thompson, P. F., Abrahamson, M. J., Ardalan, S., &amp; Bordi, J. J. (2014). "Reconstruction of Earth Flyby by the Juno Spacecraft." <em>Advances in the Astronautical Sciences</em>, 152, 3229–3242 (Paper AAS 14-435; NASA NTRS 20160008163).</li>
 </ul>
 
 <h2>2.3 Data Quality Assessment</h2>
@@ -160,7 +160,7 @@
 </p>
 
 <p>
- Ensemble gates (Steps 008 and 026) are applied mechanically: a flyby enters the restricted likelihood only if it carries a published $(\Delta v, \sigma)$ pair, satisfies $|\Delta v|/\sigma &gt; 2$, and shows sign agreement between $\Delta v_{\rm obs}$ and the TEP prediction at the pre-specified reference coupling. Rows that fail a gate are retained in the JSON audit trail with an explicit machine-readable reason (<code>missing_observation</code>, <code>snr_below_threshold</code>, <code>sign_mismatch</code>, etc.) and, where available, the Step&nbsp;003 archival reference string, so exclusions are reviewable rather than tacit.
+ Ensemble gates (Steps 008 and 026) are applied mechanically: a flyby enters the restricted likelihood only if it carries a published $(\Delta v, \sigma)$ pair, satisfies $|\Delta v|/\sigma \ge 2$, and shows sign agreement between $\Delta v_{\rm obs}$ and the TEP prediction at the pre-specified reference coupling. Rows that fail a gate are retained in the JSON audit trail with an explicit machine-readable reason (<code>missing_observation</code>, <code>snr_below_threshold</code>, <code>sign_mismatch</code>, etc.) and, where available, the Step&nbsp;003 archival reference string, so exclusions are reviewable rather than tacit.
 </p>
 
 <p>
